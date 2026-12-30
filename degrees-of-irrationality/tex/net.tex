@@ -1,0 +1,96 @@
+\topic{Products with a hyperelliptic curve}\label{sec:net}
+Let $B$ be smooth of gonality $a\ge2$ and $D$ smooth hyperelliptic of genus $g\ge2$. Write
+\[
+        r=\max\{h^0(B,L)-1:\deg L\le 2a-1\}.
+\]
+One always has $r\le a$: removing $r-1$ points from a series of dimension $r$ leaves at least a pencil.
+
+\begin{theorem}\label{th:six}
+If $g>r$ or $r\le2$, then
+\[
+              C(B\times D)=2,\qquad U(B\times D)=S(B\times D)=I(B\times D)=2a.
+\]
+In particular the conclusion holds for arbitrary $B$ if $g>a$. For \emph{every} $g\ge2$ it holds if $a=2$, if $a=3$, or if $a=4$ and $g(B)\ge6$.
+\end{theorem}
+
+For $a=3$, the genus of $B$ is at least three and Riemann--Roch and Clifford give $h^0\le3$ in degrees at most five. In the tetragonal case, suppose a bundle of degree at most seven had four independent sections. Remove base points and choose four sections giving a nondegenerate map to $\PP^3$. Its image lies on an irreducible quadric, because the square of the bundle has at most nine sections by Riemann--Roch and Clifford. On a smooth quadric the two ruling degrees on $B$ sum to at most seven. On a cone a plane through the vertex cuts two rulings, so twice the moving ruling degree is at most seven. Both contradict $a=4$.
+
+This proves the product formula in \arx{2509.03783v1}{Chen--Martin, Conjecture 4.1, p.~18} for pairs of genera $(2,j)$ with $j=2,3,4,6$, among other cases. Here we use the usual gonality of a general curve (\arx{1001.2774}{Brill--Noether theorem, Cools et al., p.~1}). For $a=2$ the value of $I$ alone is also known from \arx{2111.08194v1}{Chen--Martin, Theorem A, p.~1} for hyperelliptic factors and \arx{2608.27895v1}{Lee--Zhang, Theorem 4.3, p.~12} for an elliptic factor.
+
+\subsection*{Two canonical evaluations}
+Assume a correspondence over the plane of degree $k<2a$ as in \cref{th:two}, and write the local branches as $(x_i,y_i)$ for $1\le i\le k$. All have rank two. The reduced sum on $B$ has a base-point-free linear system by trace, hence degree at least $a$. The multiplicities are uniform, so the $x_i$ are all distinct. Their sum moves in a fixed complete system $|L|$ because the Abel map of this family is a rational map from the plane to a Picard variety and hence constant.
+In local coordinates the canonical evaluation matrix $M$ on $B$ has columns indexed by $x_i$ and rows indexed by a basis of forms. Riemann--Roch gives $\dim\ker M=h^0(L)-1\le r$.
+
+\clearpage
+Trace of exterior products puts the vectors
+\[
+                         (dx_i\wedge y_i^*\eta)_{i=1}^k,\qquad \eta\in H^0(D,K_D)
+\]
+in $\ker M$ after trivializing the plane two-forms. Their rank is the canonical evaluation rank on the $y_i$, since every Jacobian is nonzero. Write $h:D\to\PP^1$ for the double cover. The canonical map of $D$ factors through the degree-$(g-1)$ Veronese map on the base. With $s$ distinct $h(y_i)$ we obtain
+\begin{equation}\label{eq:netrank}
+                 \min(g,s)\le h^0(L)-1\le r.
+\end{equation}
+
+If $s\le g$ the contributions of distinct $h$-values in the one-form trace on $D$ separate by linear independence. Each value must have both sheets represented, since a single point would contribute a positive multiple of a nonzero derivative. The reduced $D$-projection is therefore the union of $s$ full fibers with exactly the $s$ independent zero-sum conditions on canonical values. The proof of \eqref{eq:rows} with $B,D$ reversed applies. For $s\ge2$ the union of any two rows has size at most $2k/(2s)<a$, while for $s=1$ each row has size $k/2<a$. Both are impossible by that proof.
+
+We have proved the result if $g>r$. Otherwise the only case left under the hypotheses is $g=2$, $s>2$, $h^0(L)=3$.
+
+\subsection*{The plane net}
+The map from the parameter plane to $|L|$ has rank two. Otherwise take analytic coordinates $(u,v)$ in which each $x_i=x_i(u)$, with $x_i'\ne0$ by the branch ranks. The kernel of $M\operatorname{diag}(x_i')$ is two-dimensional and contains the all-ones vector by trace of one-forms on $B$. By the two-form trace, the vectors $(y_i^*\eta(\partial_v))_i$ lie in this kernel, and trace of one-forms on $D$ puts them in the zero-sum hyperplane. They therefore have rank at most one. Since $dy_i(\partial_v)\ne0$ for every branch, this contradicts canonical rank two.
+
+Thus the divisors vary over an open of the complete base-point-free net. Let $\Gamma$ be the plane image of $B$, let $e$ be its degree and $b$ the degree of $B\to\Gamma$, so $be=k$. Here $e\ge2$ by nondegeneracy. The normalization of $\Gamma$ cannot be rational since $b\le k/2<a$. In particular $e\ge3$.
+
+Use affine lines $v=\ell u+m$ as coordinates on the dual plane, hence locally on the parameter plane. Write $u_i$ for the abscissa of the image of $x_i$ on $\Gamma$. There are $e$ distinct abscissae, each used $b$ times. Put $V_i=\partial_\ell-u_i\partial_m$. They annihilate $x_i$ and $u_i$ since varying the line in this direction keeps the intersection point fixed. By trace the two columns of coefficients of $(dx_i)_i$ span $\ker M$, using rank-two variation. Thus there is a unique common one-form $\beta_\eta$ satisfying
+\[
+                       dx_i\wedge(y_i^*\eta-\beta_\eta)=0\quad\text{for all }i .
+\]
+Indeed the map $\beta\mapsto(dx_i\wedge\beta)_i$ identifies the cotangent space with the kernel. The solution is rational on the original plane by uniqueness, since permuting the algebraic branches leaves the equations unchanged.
+
+\clearpage
+\subsection*{An identity of binary sextics}
+Write the genus-two curve as $w^2=F(1,h)$ with $F$ a squarefree binary sextic. Choose the basis $\eta_1=dh/w$, $\eta_2=h\,dh/w$. For formal homogeneous variables $p,q$ put
+\[
+ V=p\partial_\ell-q\partial_m,\qquad
+ Q=\beta_{\eta_1}(V),\quad R=\beta_{\eta_2}(V),\quad G=Q\,VR-R\,VQ .
+\]
+The operator $V$ differentiates the coefficients only. The forms $Q,R$ are linear in $p,q$ and independent since the vectors of traced wedge evaluations have rank two. At $(p,q)=(1,u_i)$ the preceding relation gives
+\[
+             h(y_i)=R/Q,\qquad V_i(h(y_i))=w(y_i)Q .
+\]
+All these evaluations are at general points with $Q\ne0$, by the branch ranks. Since $V_i u_i=0$, differentiation also gives $G=Q^3 w(y_i)$ there. Thus $G$ is a nonzero homogeneous cubic and the binary sextic
+\[
+                            P=G^2-F(Q,R)
+\]
+vanishes at the $e$ distinct abscissae. It cannot vanish identically, since $F(Q,R)$ is squarefree. Thus $e\le6$. The two identities also show that branches over a given abscissa have the same $y_i$, while distinct abscissae give distinct $h$-values since $Q,R$ are independent.
+
+\step{The cubic case} If $e=3$ the normalization of $\Gamma$ is elliptic. Collapse the $b$ identical pairs on $\Gamma\times D$ and divide the traces by $b$. Each remaining branch still has rank two. The three $D$-points have canonical evaluation matrix of rank two. By one-form trace both derivative columns $(dy_i)_i$ lie in its one-dimensional kernel. Choose a nonzero tangent vector $v$ annihilating all $dy_i$ and a transverse vector $u$. Every $dy_i(u)$ is nonzero. For a nonzero elliptic differential with pullbacks $\omega_i$, two-form trace puts $(dy_i(u)\omega_i(v))_i$ in that same kernel. Thus the three $\omega_i(v)$ are equal and their sum is zero. This contradicts rank two.
+
+\step{Four to six intersections} Let $H=H_\Gamma(p,q,\ell q+mp)$ restrict the equation of $\Gamma$ to the varying line. Then $H\mid P$, $VH=0$, and $H$ is coprime to $G$ since general $y_i$ avoid the branch points. The roots of $P/H$, counted with multiplicity, define a rational map from the parameter plane to $\sym^{6-e}D$ by
+\[
+                   [p:q]\longmapsto [Q:R:G]
+\]
+in the weighted sextic model of $D$. Indeed the coefficients are rational, including their derivatives in the local coordinates $(\ell,m)$, and $Q,R$ have no common zero.
+
+\clearpage
+This residual cycle is constant. Its Abel class is fixed and the only moving system of degree at most two on $D$ is the hyperelliptic pencil. Distinct roots give distinct hyperelliptic values, so they cannot give a fiber. A doubled point in a fiber would be a branch point with only finitely many choices.
+
+\subsection*{Differentiating the residual identity}
+Write $z=(Q,R)$. Constancy gives $P=cH L_0(z)$ with $L_0$ a fixed binary form of degree $6-e$ and $c$ a nonzero function. Rescale $z$ locally by $\lambda$ with $\lambda^e=c^{-1}$. This multiplies $G$ by $\lambda^3$ since the derivative of $\lambda$ cancels in $\det(z,Vz)$. In the rescaled notation,
+\[
+                 G^2-F(z)=H L_0(z),\qquad G=\det(z,Vz).
+\]
+Write $A=\gcd(F,L_0)$, $t=\deg A$, $J=L_0/A$, $F_0=F/A$ and $G_0=G/A(z)$. At every common root of $F,L_0$, in the $z$ coordinates, $G$ vanishes. This is a simple zero of $G^2-F(z)$ since $F$ is squarefree. Consequently $A$ is coprime to $J,F_0$, and
+\begin{equation}\label{eq:resnet}
+         J(z)H=A(z)G_0^2-F_0(z),\qquad \gcd(G_0,J(z)F_0(z))=1 .
+\end{equation}
+For the last coprimality, a common root with $J$ would also be a root of $F_0$, and one with $F_0$ would have to be a root of $J$ or of $H$. Both alternatives are excluded by construction and $\gcd(H,G)=1$.
+
+Differentiate \eqref{eq:resnet} using $VH=0$, and reduce modulo $G_0$. Suppressing evaluation at $z$, this gives $J\,VF_0-F_0\,VJ\equiv0$. Multiply by $z_i$. Since $z_iVz_j\equiv z_jVz_i$ and $\deg F_0-\deg J=e$, Euler's formula gives
+\[
+                       eJF_0\,Vz_i\equiv0\pmod {G_0}.
+\]
+Thus $G_0\mid Vz_i$ for both entries. For $t=0$ this is impossible because $G_0$ is cubic, $Vz_i$ quadratic and $\det(z,Vz)\ne0$. Otherwise put $Vz=G_0 W$. The entries of $W$ have degree $t-1$ and $\det(z,W)=A(z)$. Differentiating \eqref{eq:resnet} and dividing by $G_0$ yields
+\[
+       H\nabla J\cdot W=(\nabla A\cdot W)G_0^2+2A\,VG_0-\nabla F_0\cdot W .
+\]
+At each of the $t$ distinct roots of $A(z)$ write $W=\mu z$ by the determinant identity. Since $HJ=-F_0$ there, Euler's formula gives $e\mu F_0=0$, whence $\mu=0$. Both entries of $W$ vanish at $t$ roots, impossible in degree $t-1$. This excludes the final case. The upper bound comes from the product of the two pencils.\hfill$\square$

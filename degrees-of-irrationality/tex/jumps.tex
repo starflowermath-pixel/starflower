@@ -1,0 +1,66 @@
+\topic{Independent changes of the two invariants}\label{sec:jumps}
+\begin{theorem}\label{th:jumps}
+There exist smooth projective families of surfaces over smooth pointed curves with arbitrarily large drops of either $C$ or $I$ on specialization while the other stays constant. More precisely:
+\begin{enumerate}
+\item For each $b\ge3$ one can have $C=2$ throughout and $U=S=I$ dropping from $2b$ to four.
+\item For each positive integer $m$ and $b\ge3m$ one can have $T=U=S=I=b$ throughout and $C$ dropping from $3m$ to $2m$.
+\end{enumerate}
+\end{theorem}
+We give the construction for all $m$, including composite degrees. The families may be restricted to an open neighborhood of the marked point.
+
+\subsection*{Keeping covering gonality fixed}
+Choose $g=2b-2$. Deform a smooth hyperelliptic genus-$g$ curve to a general curve of genus $g$ in a smooth family over a curve. We only need to meet the open set of gonality $b$ from Brill--Noether. Here one may use a smooth versal chart at the special curve and cut a curve through that point meeting the dense open. Irreducibility of the moduli space follows for instance from \href{https://www.dam.brown.edu/people/mumford/alg_geom/papers/1969c--IrredModCurves-Deligne-Numdam.pdf\#page=34}{Deligne--Mumford, (4.16), (5.13), pp.~102, 107--108}, taking trivial level. The excluded lower gonality locus is closed by the relative Picard variety and semicontinuity of sections.
+
+Take the product with a fixed hyperelliptic curve of genus $>2b-2$. All the varying curves have gonality $c\le b$ by the existence part of Brill--Noether. By \cref{th:two} the product has $U=S=I=2c$, while $C=2$ by \eqref{eq:prod}. This proves the first assertion. Also $T$ drops by at least $b-4$ when $b>4$, since it is at least $b$ on the general and at most four on the special fiber.
+
+\subsection*{Two systems of genus-three curves}
+For the other assertion first construct a rational surface $Y$ with a base-point-free system of genus-three curves with general gonality three, containing a base-point-free subsystem with general gonality two.
+
+\clearpage
+Blow up seven points of the nine-point grid $\{0,1,2\}^2$ in the affine plane. The anticanonical system of cubics through them is a free net on this blowup. Indeed the cubics $\prod_{i=0}^2(x-i)$ and $\prod_{j=0}^2(y-j)$ meet transversely in the grid. Evaluation of cubics on the nine points has rank eight. The monomials with both exponents at most two and sum at most three give eight independent evaluations by interpolation. The tensor product of two second differences gives a relation with no zero coefficient. Thus the seven conditions are independent and a further cubic through the seven misses the other two. Transversality removes the base points on the blowup.
+
+Write $H=-K_Y$. Then $H^2=2$, so the net defines a generically finite map $Y\to\PP^2$ of degree two. The full system $|2H|$ is free, as is the subsystem pulled back from conics. A general member of either system is smooth integral by Bertini and has genus three with canonical bundle $H|_A$ by adjunction. The net restricts to the full canonical system since its three sections remain independent. The conic subsystem therefore gives hyperelliptic curves. The full system has at least $28-7\cdot3=7$ sections by counting sextics with seven double points, while pullbacks of conics give six. If a member has canonical image a conic, it must equal its pullback by class and effectiveness. Thus a general member of the full system is a plane quartic in its canonical model and is trigonal.
+
+\subsection*{Multiplying both gonalities}
+For $m=1$ keep $Y$. Otherwise choose a generically finite rational cover of degree $m$ with rational source by adjoining a root
+\[
+                    w^m=\frac{x+y^l-c}{x+y^l-c'}
+\]
+for large $l$ and distinct general constants. Indeed the new function field is $\CC(y,w)$ by solving for $x$, and the degree is $m$ since $x+y^l$ is a coordinate together with $y$. Let $\widehat Y\to Y$ be a smooth projective model resolving the map, and pull back both systems.
+
+\clearpage
+For a general member $A$ of either original system let $e$ be the degree of $x+y^l$ on $A$. This can be made larger than $3m$ for both. Its pole degree is at least $l\deg(y|_A)-\deg(x|_A)$ by bounding the possible cancellations. Choose $c,c'$ so both fibers consist of $e$ simple points on general members in both systems. This is an open condition, nonempty for general constants by first fixing general members. The general pullback is smooth integral by Bertini, and its function field is the indicated cyclic extension of $\CC(A)$ of degree $m$ by the simple zeros.
+
+For every $r\mid m$ let $A_r\to A$ be the intermediate cover of degree $r$. The genus is
+\[
+                        g(A_r)=2r+1+e(r-1)
+\]
+by Riemann--Hurwitz. We claim $\gon(A_r)=r\gon(A)$ by induction on $r$. If a pencil of degree $s<r\gon(A)$ and the cover give a birational map onto their image in $A\times\PP^1$, its arithmetic genus gives
+\[
+                       g(A_r)\le 3r+(r-1)(s-1),
+\]
+impossible since $e>3m$. Otherwise the pencil factors through a proper intermediate $A_{r'}$ with $r'<r$, by cyclicity, contradicting induction. The reverse inequality uses composition. Thus the two systems on the same rational surface $\widehat Y$ have general gonalities $3m$ and $2m$.
+
+\subsection*{The surface fibers}
+Fix a curve $B$ of gonality $b\ge3m$ and a gonal pencil $[s_0:s_1]$. In $B\times\widehat Y$ take the family
+\[
+                         s_0 F_t+s_1 G_t=0 ,
+\]
+where $F_t,G_t$ interpolate linearly from a general pair in the conic subsystem at zero to a general pair in the full pulled-back system at one. Both systems of surfaces are base-point-free with three-dimensional image, so the special and general surfaces are smooth integral by Bertini. Keep a smooth open of the parameter line containing zero and one. The projection to $\widehat Y$ has degree $b$ on each surface, since a general point prescribes a value of the gonal map. Conversely the map onto $B$ gives $T\ge b$. Hence $T=U=S=I=b$.
+
+\clearpage
+On the general surface the general fiber over $B$ is a curve of gonality $3m$, and on the special one it has gonality $2m$. Indeed a general element of a general pencil in either system is general for the properties proved above. By \eqref{eq:fib} these are the covering gonalities since $b\ge3m$. This proves \cref{th:jumps}.\hfill$\square$
+
+\subsection*{Dense loci of smaller values}
+The behavior on a dense set of parameters can differ from that at a very general parameter. Here are two concrete examples, with the classical topology on the bases.
+
+\step{Degree one versus two} For smooth bidegree $(2,2)$ hypersurfaces in $\PP^2\times\PP^3$, \arx{1603.09262v1}{Hassett--Pirutka--Tschinkel, Theorem 1 and pp.~1--2} give a smooth family where rational members are dense and the very general member is stably irrational. Keeping the $\PP^3$ coordinate and projecting the plane from a general point gives degree two onto $\PP^1\times\PP^3$, by the binary quadratic on a general line. Thus
+\[
+              S=I=2\quad\text{very generally},\qquad
+                 S=I=1\quad\text{on a dense set}.
+\]
+In particular the sublevel sets for these measures need not be closed, even though rationality itself specializes in smooth families.
+
+\step{Covering gonality} In the moduli of principally polarized abelian varieties of dimension $g\ge3$ take full level at least three, so that there is a universal family. The isogeny class of a fixed product of elliptic curves is dense. Indeed on the Siegel space of compatible complex structures the group $\mathrm{Sp}_{2g}(\mathbb R)$ is transitive. Rational symplectic matrices are dense by the rational Cayley chart near the identity and connectedness. Conjugation by such a matrix identifies the rational Hodge structures and clearing denominators gives an isogeny. Pass to the level quotient. Thus $C=2$ on a dense set, while $C\ge\lceil(g+3)/2\rceil$ very generally by \cref{sec:av}. The difference is unbounded with $g$.
+
+These examples distinguish specialization from a very general member from closedness of a sublevel set on a parameter space. Neither example gives a jump upward from the very general value.

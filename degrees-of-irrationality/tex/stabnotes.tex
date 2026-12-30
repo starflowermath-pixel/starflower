@@ -1,0 +1,14 @@
+\topic{Two details of the stabilization argument}\label{sec:stabnotes}
+Here are alternative checks for \cref{th:stable}, avoiding the choice of general lines in the middle of the proof.
+
+\step{Fixing one mark} Use the notation of \cref{sec:stable}. The projected graph in $\PP^{a+2}\times Y$ is integral, has degree $r$ over its first factor and dominates $Y$. Thus $U(Y)\le r$ by \cref{th:maps}. For a general $y_i=y$, the parameter $J_y$ of cycles through $y$ is dominated by $\PP^a$. Over its good open the residual incidence of a second mark is finite \'etale of degree $r-1$. Each component is dominated by a component $Z$ of its pullback to this rational parametrization. Hence $I(Z)\le r-1$. Write $W$ for the closure of its evaluation image in $Y$. It has positive dimension since $K_i\ne K_j$. By \cref{th:maps},
+\[
+                        T(W)\le T(Z)\le I(Z)\le r-1 .
+\]
+Consequently $W\ne Y$. Every partner moves on a curve of gonality at most $r-1$, so the joint rank of $y_i,y_j$ for $i\ne j$ is three.
+
+These curves are the components of general first-projection fibers of the finitely many pair-image closures in $Y\times Y$. Labeling components after finite base change and shrinking gives finitely many covering Chow families, since every branch at general parameters dominates $Y$ as all data vary. Each family is one-dimensional since $T(Y)\ge r$. A general mark is smooth on every such curve containing it, since singular marks in any one-parameter family sweep at most a curve.
+
+\step{Counting the elliptic curves} Write $J$ for the incidence with one distinguished mark, and $H\to J$ for a component recording an unordered triple containing it, giving the chosen family. Its degree is at most $(r-1)/2$. The map $H\rat\mathcal E$ recording the curve and the distinguished mark dominates, since its composite to $Y$ dominates and $\dim\mathcal E=2$. The evaluation cover remains integral of degree $e$ at the generic point after pulling back by $J\to Y$ since the latter has geometrically integral generic fiber. Thus $e\le\deg(H/J)$. Finally $\nu_*\nu^*R=eR$ bounds the degree on every component dominating $R$, even when $R$ lies in the branch locus.
+
+\step{Descent in both arguments} The equal-base subcycle containing the mark is algebraic on the incidence. The exact vanishing used for its Abel class is $\operatorname{Br}(\CC(B))=0$ by \href{https://stacks.math.columbia.edu/tag/03RF}{Stacks, Lemma 59.67.11}. The number of sections of the descended line bundle is unchanged by field extension.

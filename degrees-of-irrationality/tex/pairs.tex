@@ -1,0 +1,61 @@
+\input{preamble}
+\thispagestyle{empty}
+\begingroup
+{\sffamily\large\bfseries\color{teal}BIRATIONAL GEOMETRY\hfill RESEARCH NOTES}\par
+\vspace{13mm}
+{\fontsize{32}{35}\selectfont\bfseries Covering gonality\\[3pt] and degree of irrationality\par}
+\vspace{3mm}
+{\Large\color{muted}A construction for every pair\par}
+\vspace{5mm}
+{\color{teal}\hrule height 1.25pt}
+\vspace{5mm}
+\stated{\textbf{The pair classification.} In each dimension $n\ge2$, the pairs realized by smooth complex projective varieties are exactly
+\[
+                    \boxed{\ (a,b)\in\ZZ^2\quad\text{with}\quad 1\le a\le b\ } .
+\]
+For curves the answer is exactly $(a,a)$. In dimension at least two, fixing either entry places no additional restriction on the other.}
+\vspace{3mm}
+
+\step{One equation} For a surface realizing $(a,b)$, take a smooth projective model of
+\[
+                        z^b-(y^a-x^{a+1})^{b+1}=1 .
+\]
+Forgetting $z$ gives degree $b$. Recording $z$ and $y^a-x^{a+1}$ exhibits a fibration over a curve of gonality $b$, with general fiber of gonality $a$. Any covering curve either lies in a fiber or must dominate the base. This proves both lower bounds and explains why the two numbers can be separated so freely.
+
+\step{Higher dimensions} Repeating the construction realizes any prescribed nondecreasing sequence of degrees for covering subvarieties of dimensions $1,\ldots,n$. This also avoids introducing rational curves when raising the dimension. The full argument starts on \hyperref[sec:real]{page~\pageref*{sec:real}}.
+
+\step{Generality} No moduli assumption occurs in this construction. In the surface case with $a\ge2$, the last page gives a second construction for which the surface is of general type.
+
+\vfill
+{\small\color{muted}
+This note contains the proof of the realization statement. The longer report treats the computations in specific classes and the variation problems.}\par
+\endgroup
+
+\clearpage
+\markboth{Conventions and basic inequalities}{}
+\phantomsection\pdfbookmark[1]{Conventions and basic inequalities}{overviewdefs}
+{\LARGE\bfseries Conventions and basic inequalities\par}
+\medskip
+All varieties here are complex, projective and integral, of positive dimension unless indicated otherwise. We work on smooth projective models. For an integral curve, gonality means the least degree of a nonconstant map of its smooth model to $\PP^1$. The degree of a dominant generically finite rational map means the degree of the function field extension.
+
+\renewcommand{\arraystretch}{1.19}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\toprule
+$C(X)$ & Covering gonality. Minimize gonality over curves through a general point of $X$.\\
+$T(X)$ & Connecting gonality. Require the same integral curve to contain two general points. More generally $C_l$ uses $l$ general points.\\
+$U(X)$ & Degree of uni-irrationality. Minimize $I(Y)$ among $n$-folds $Y$ dominating $X$, where $n=\dim X$.\\
+$S(X)$ & Stable degree of irrationality, the minimum of $I(X\times\PP^m)$ over integers $m\ge0$.\\
+$I(X)$ & Degree of irrationality. Minimize the degree of a dominant rational map $X\rat\PP^n$.\\
+\bottomrule
+\end{tabularx}
+\renewcommand{\arraystretch}{1}
+
+General means on a nonempty Zariski open subset. Very general means outside a countable union of proper closed subsets of the parameter space. The covering and connecting conditions can equivalently be stated by requiring a family whose evaluation with one or two marks is dominant. Use countably many spaces of graphs to pass to such a family, then use constructibility. An estimate proved for independently very general curves refers to a very general pair in the product of moduli spaces.
+
+\stated{\[
+                       1\le C\le T\le U\le S\le I .
+\]}
+See \arx{1603.05543v2}{Bastianelli, Remark 2.1 and Lemma 2.2, pp.~4--5}. For $T\le U$ pull back a general line under a map realizing $U$, on a resolution. The general inverse curve is integral by iterated Bertini for a generically finite map, stopping while the image has dimension at least two. Two general points upstairs determine such a line by their images. Map the curve down to $X$ and use the norm argument of \cref{sec:real}. In dimension one simply use that argument. For $U\le S$ pull back a general $n$-plane by a stable map of degree $k$ from $X\times\PP^m$. The inverse image dominates $X$ because the image of the projective factor over a general point of $X$ has dimension $m$ and meets a general $n$-plane in its good open. There a component dominating $X$ has degree at most $k$ over the plane. The other two comparisons are immediate. These proofs use only the generic points, so the quantities are birational invariants. On a curve they all equal gonality.
+
+\input{realization}
+\end{document}

@@ -1,0 +1,32 @@
+\topic{Irregularity and the cubic limit}\label{sec:limits}
+\begin{theorem}\label{th:q2}
+In a smooth projective family of surfaces with $I_{\rm vg}\le3$, a jump to $I_0>3$ requires
+\[
+               I_{\rm vg}=3,\quad I_0=4,\quad q=2
+\]
+and maximal Albanese dimension. The elliptic morphism $\pi:X_0\to B$ arising in \cref{th:special} has connected fibers and cannot extend to a morphism to a family of elliptic curves, even after base change.
+\end{theorem}
+
+We can suppose $d=3$ by \cref{th:special}. We have $q\ge1$, so by \cref{th:cusps} assume $q\ge2$. Write $s:B\to X_0$ for the residual morphism, so $\pi s(b)=c-2b$. If the degree-two ruled map had disconnected general fiber over $B$, its Stein factor curve would be a double cover of $B$ dominated by $s$ and therefore elliptic. The surface would be ruled over this curve, giving $I_0=2$. Moreover the geometric generic fiber over $B$ has positive genus, since a connected genus-zero fibration over the elliptic curve is ruled over it by the function-field theorem for complex curves, giving $I_0=2$. Thus the residual point in the limit cycle is $s(b)$, independent of the pencil coordinate. Indeed if it varied with this coordinate, it would sweep rational curves in general fibers of $\pi$. The proof with the plane of triples excludes any deformation of $\pi$.
+
+Write $\alpha:X_0\to A=\Alb(X_0)$. Its image is a surface. Otherwise the normalization of the image would have genus at least $q$ since it generates $A$, yet be dominated by $B$ via $s$. Maximal Albanese dimension persists on nearby fibers by openness of the rank condition. The common-image assertion of \cref{th:minimal} applies to the generic plane map of degree three. All three branches have the same tangent plane in the Lie algebra of the relative Albanese. Specialize along the valuation of \cref{sec:family}, separating branches after finite extension. A branch tending to a general $x\in X_0$ fixes the limiting plane to be $E_x$. Hence
+\[
+                     d\alpha(T_{s(b)}X_0)\subset E_x,\qquad b=\pi(x).
+\]
+Indeed containment of the image in the tautological subbundle on the Grassmannian is closed, even at lower rank.
+
+\clearpage
+Now $\alpha s$ is a translate of a nonconstant homomorphism from $B$ onto an elliptic subgroup $H$ of $A$. Its tangent line is fixed, so the composite of $\alpha$ with $A\to A/H$ has rank one generically. The normalization $\Gamma$ of its image is a curve of genus $g\ge q-1$ since it generates the quotient.
+
+\subsection*{A pencil that persists}
+If $g\ge2$ this contradicts the generic cubic map. Here are the details, avoiding any deformation assumption on the special elliptic quotient. Transport
+\[
+                   W=H^1(\Gamma,\CC)\ \subseteq\ H^1(X_0,\CC)
+\]
+in the cohomology local system over a small disk. The inclusion is by pullback, injective for instance by restriction to a multisection. Cup products on $W$ are a nondegenerate alternating form of rank $2g$ times a single transported class in degree two. Taking $(2,0)$ parts on each fiber, the wedges of the $(1,0)$ projections of $W$ are therefore this same pairing times one holomorphic two-form. The equality is an equality of forms by the Hodge identification. At every point, evaluation of a wedge of one-forms on a surface has alternating rank at most two as a form on $W$. Thus that two-form is zero.
+
+Since $W$ is preserved by conjugation its $(1,0)$ projection has dimension at least $g$. Two independent holomorphic one-forms with zero wedge give a map onto a curve of genus at least two by Castelnuovo--de Franchis. On a nearby very general fiber this contradicts \cref{sec:alb}, which gives $U\ge4$ for such a surface of maximal Albanese dimension. Hence $g=1$ and $q=2$ as asserted.\hfill$\square$
+
+\stated{\textbf{Implication.} For $I_{\rm vg}\le3$ the specialization inequality holds, in particular, for every smooth family of surfaces with $q\ne2$. For general degree the quadratic estimate of \cref{th:special} does not require any restriction on $q$.}
+
+\smallnote{There is an important distinction between the two elliptic directions here. The residual point runs on a translate of $H$. The kernel of the morphism $A\to B$ induced by $\pi$ is another elliptic curve $E$, complementary to $H$ up to isogeny, since $\pi s$ has degree four.}

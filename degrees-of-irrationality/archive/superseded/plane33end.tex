@@ -1,0 +1,39 @@
+\topic{Stabilizers of length-eight divisors}\label{sec:plane33end}
+We conclude the proof of \cref{pr:plane33}. The stabilizer obtained in \cref{sec:plane33bis} has dimension at least two, since $s\mapsto T_s$ has rank two.
+
+\begin{lemma}\label{le:stab8}
+Let $B$ be a very general plane quartic. No length-eight divisor $Y$ on $B$ which is on no conic has two independent projective fields preserving it as a subscheme, if the fields do not fix a line pointwise.
+\end{lemma}
+Here the last hypothesis means there is no line on which both fields vanish. This is exactly the property proved in \cref{sec:plane33} for $j\ge2$.
+
+\begin{proof}
+Each support point is fixed. Moreover at a support point of multiplicity $m$ each field has normal component on the curve of order at least $m$, by differentiating preservation of the ideal. For $m\ge2$ this includes preservation of the tangent line. We use that $B$ has no hyperflex and no flex tangent passes through another flex. For the latter, choose the two points and the second tangent in dimension five. Asking order three on the two indicated lines imposes six independent conditions, as is seen by restricting to the union of the lines. The two lines are different by B\'ezout. On their union the restrictions are arbitrary quartics agreeing at the node by the plane equation sequence. The node is the second marked point.
+
+There are at most three support points by the line and algebra arguments of \cref{sec:plane33}. If three, they are noncollinear and the fields must span the entire Lie algebra of the diagonal torus in the corresponding frame. At a multiplicity of at least two the tangent must be a side of the triangle. The contact with that side must be at least the multiplicity, as is seen by applying a field scaling the transverse coordinate alone. Thus each multiplicity is at most three, forcing $3,3,2$. The three tangencies have to use different sides by B\'ezout. This is impossible for a general quartic. With six parameters for a triangle, the conditions impose eight independent linear equations on the quartic. On its three sides impose the three vertex values, then the higher vanishing orders at the designated vertices independently on the different sides. Again all compatible restrictions lift by the plane equation sequence.
+
+\clearpage
+\step{High multiplicity at an ordinary point} Assume a point of multiplicity at least five is not a flex. It has a unique conic with contact at least five. Indeed in coordinates with tangent $y=0$ the plane monomials $1,x,x^2,xy,y^2$ have orders $0,1,2,3,4$. This conic is smooth, since a reducible conic has contact at most four. Thus the group preserving the divisor has to preserve the conic and its marked point. This group of conic automorphisms fixing a point has dimension two, and acts faithfully on the conic. If there is another support point, the subgroup fixing it has dimension at most one. In fact the group has no other fixed point in the plane, by its action on the unordered pairs of the conic, including double points, or by the upper triangular action on binary quadratics.
+
+If the divisor is supported on this one point, the conic has contact $r$ with $5\le r<8$ since no conic contains the entire scheme. In coordinates with conic equation $y=x^2$ the group contains $(x,y)\mapsto(t x,t^2 y)$. It does not preserve the next term of order $r$ of the curve as $t$ varies. Hence the entire two-dimensional group is impossible.
+
+\step{Local calculation at a flex} At a flex use affine coordinates with expansion $y=x^3+O(x^5)$, removing the order-four term by adding a multiple of $y$ to $x$ after scaling. A field fixing the origin and its tangent has the form
+\[
+          (A x+B y-C x^2-D xy,\quad E y-C xy-D y^2).
+\]
+Normal order at least four forces $E=3A$. Order at least five further gives $C=0$. For order six the degree-five term determines $B$ in terms of $A$, and for order seven the degree-six term determines $D$. Indeed substitute $y=y(x)$ in the second coordinate minus $y'$ times the first. The coefficients of $C,B,D$ in the successive conditions are $2,-3,2$. In particular the single support case is excluded.
+
+Suppose the flex has multiplicity at least five and there is another support point. For $C=0,E=3A$ evaluation at a point off the tangent has rank two, using the shearing field from $B$ and the field from $A$ in an affine chart, or the field from $D$ on the line at infinity. More intrinsically the $B,D$ fields in homogeneous coordinates $[x:y:z]$ add multiples of $y$ to $x,z$ independently. Thus the kernel has dimension at most one.
+
+\clearpage
+At a second point on the tangent, fixing it forces $A=0$, leaving $B,D$. We may take the point finite by the initial chart choice. If the flex has multiplicity at least six, the next condition gives $B=0$. Otherwise the other point has multiplicity three. Its tangent is transverse to the first by B\'ezout, and preserving it excludes at least one dimension among the fields adding multiples of $y$ to $x,z$.
+
+\step{Two points of multiplicity four} If both are flexes, neither is on the other's tangent. The four-dimensional field space for the first flex has evaluation of rank two at the second as above. In the remaining kernel, take the rank-one matrix with image the first point and kernel the joining line. Its field has normal order at least four at the first point, since radial projection there gives order three and the linear factor adds one. At the second point the tangent is transverse to the joining line, so this field fails to preserve it. This leaves at most one dimension.
+
+Finally let one of the two points be ordinary. Take $y=x^2+O(x^4)$, again by a shear. In the same field formula normal order four gives $E=2A$, $C=2B$. The three-dimensional space has evaluation rank two off the tangent. In coordinates $[x:y:z]$ the generators there are represented by
+\[
+                        (x,2y,0),\quad (y,0,2x),\quad (0,0,y)
+\]
+modulo $(x,y,z)$, which proves this assertion also at infinity. At a second point on the tangent, the condition of fixing that point is one independent equation. The field from $D$ in its kernel has normal order less than four there. Indeed choose the second point $(u,0)$ finite with $u\ne0$. If transverse, the order is one. If tangent, the contact is exactly two by B\'ezout, and $y(x y'-y)$ has order three there. This completes the proof.
+\end{proof}
+
+The fixed residual divisor satisfies the hypotheses of \cref{le:stab8}. This contradiction proves \cref{pr:plane33}. In particular a putative smaller correspondence of degree eight has two, and only two, independent bilinear relations on its paired plane points. These do not identify the planes by a projectivity.

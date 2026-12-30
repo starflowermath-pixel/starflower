@@ -1,0 +1,68 @@
+\topic{Maps, fibrations and products}\label{sec:maps}
+\begin{theorem}\label{th:maps}
+For a dominant rational map $f:Y\rat X$ of positive-dimensional varieties,
+\[
+                              T(Y)\ge T(X),\qquad U(Y)\ge U(X).
+\]
+If $f$ is generically finite of degree $m$, then
+\[
+ \begin{aligned}
+      F(X)&\le F(Y)\le m F(X) &&(F=C,T,U),\\
+               F(Y)&\le m F(X) &&(F=S,I).
+ \end{aligned}
+\]
+Both omitted reverse inequalities can fail for finite \'etale maps.
+\end{theorem}
+
+\step{Dominance} A connecting curve on $Y$ through two general points maps to a curve through the corresponding general points on $X$. Gonality cannot increase under such an image by the norm argument of \cref{sec:real}. This also works for covering curves if $f$ is generically finite.
+
+For $U$, choose a variety $Z$ dominating $Y$ with a rational map to $\PP^N$ of degree $k=U(Y)$, $N=\dim Z=\dim Y$. Resolve so both maps $a:Z\to X$, $b:Z\to\PP^N$ are morphisms. A general linear subspace $\Lambda\simeq\PP^{\dim X}$ has a component of $b^{-1}(\Lambda)$ dominating $X$ of degree at most $k$ over $\Lambda$. Indeed over a dense open $V$ the map $b$ is finite \'etale. The image of $a^{-1}(x)\cap b^{-1}(V)$ in $V$ has dimension $N-\dim X$ for general $x$. A general complementary plane meets that image, since it meets its projective closure and avoids the boundary. Incidence and constructibility give the conclusion for general $\Lambda$ and general $x$. On $V$ a component has the correct dimension and dominates $\Lambda$. This proves $U(X)\le k$.
+
+\step{Finite degree} Composition gives the upper bounds for $S,I$, using the same projective factor for $S$. For $U$ take a component of the fiber product with a witness for $U(X)$. Over the generic point both maps to $X$ are finite, so the component dominates $Y$ and has degree at most $m$ over the witness. This gives $U(Y)\le mU(X)$. For $C$ pull back a covering curve and take a component through a general lift. The composite with a pencil on the curve has degree at most $mC(X)$. Failure of monotonicity of $S,I$ follows from the abelian surface examples in \cref{sec:av}.
+
+\clearpage
+For $T$ it matters that two lifts lie on one component. Work on an open where $f$ is finite \'etale and pull back a connecting family. Allow all pairs of points of a \emph{single} component of a pullback curve, varying the component as well. This gives a constructible set after shrinking the base and parameterizing the finitely many components by a finite base change. Its image in $X^2$ is dense since every component under consideration maps onto an open in the original curve. As $Y^2\to X^2$ is generically finite here, this set is dense in $Y^2$ by dimension. A general pair therefore lies on such a component, with gonality at most $mT(X)$.\hfill$\square$
+
+\subsection*{Positive-dimensional fibers}
+Suppose $f$ has integral general fiber of positive dimension on a smooth projective model. Write $F$ for a very general fiber. Then
+\begin{equation}\label{eq:fib}
+             \min\{C(F),C(X)\}\le C(Y)\le C(F).
+\end{equation}
+The upper bound uses curves in fibers. For the lower bound take a covering family and distinguish curves constant over the base from those mapping onto curves in $X$. In the former case they cover the very general fiber and in the latter their images cover $X$. The usual countability of graph families justifies passing between the general point and these covering families. The same argument for generically finite maps on a fiber is valid after taking a Stein factorization when necessary.
+
+The lower bound for $C$ under finite maps fails for maps of positive relative dimension, already for $X\times\PP^1\to X$ when $C(X)>1$. No uniform upper bound in terms of the base alone can control any of the five measures, as follows by using products with curves of arbitrarily large gonality for $T,U,S,I$ and by \cref{th:sequence} for $C$ over a rational base. In the latter example compose a degree-$a$ plane map for $(a,a)$ with projection to a line and take a general pencil.
+
+\subsection*{Upper and lower bounds on products}
+For $X,Y$ of positive dimensions,
+\begin{equation}\label{eq:prod}
+\begin{aligned}
+ C(X\times Y)&=\min\{C(X),C(Y)\},\\
+ \max\{F(X),F(Y)\}\le F(X\times Y)&\le F(X)F(Y) && (F=T,U),\\
+ \max\{U(X),U(Y)\}\le F(X\times Y)&\le F(X)F(Y) && (F=S,I).
+\end{aligned}
+\end{equation}
+For $C$ apply \eqref{eq:fib} twice. For the other lower bounds use projections and $U\le S\le I$. For $I$ and $U$ take products of the witnessing maps, using rationality of a product of projective spaces. For $S$ do this after adjoining the witnessing projective factors, of total dimension their sum.
+
+\clearpage
+\step{Connecting curves on products} Take two general points in $X\times Y$ and connecting curves on each factor through the respective projected pairs. Use the smooth models $B,D$ of these curves. Pencils of degrees $a=T(X)$ and $b=T(Y)$ would give a curve of degree $ab$ by taking their fiber product. To ensure the two marks lie on an integral such curve we address the choice of pencils and marks.
+
+Take a connecting family in each factor with pencils, as in \cref{sec:prod}. The two marks can be taken general on their member, since the two-point evaluation dominates. In particular the two images of the marks under either pencil are distinct regular values. Match the two pairs on the target lines by a projective automorphism. A one-parameter freedom remains and the branch loci can be made disjoint: with marks at $0,\infty$ one avoids finitely many nonzero scalings.
+
+The two function fields over the common rational function field are linearly disjoint. Indeed their Galois closures have disjoint branch loci, so the intersection is a connected unramified extension of the projective line and is trivial by Riemann--Hurwitz. The fiber product of the two finite flat covers is integral, contains the desired pairs and has a degree-$ab$ map to the line. Its image in $X\times Y$ has gonality at most $ab$. This proves the remaining inequality of \eqref{eq:prod}.
+
+\subsection*{Products with projective space}
+For $r\ge1$ the formulas take the especially useful form
+\[
+ \begin{array}{rl}
+ C(X\times\PP^r)&=1,\\
+ F(X\times\PP^r)&=F(X)\quad(F=T,U,S),\\
+ S(X)\ \le\ I(X\times\PP^r)&\le I(X).
+ \end{array}
+\]
+Indeed $T,U$ follow from \eqref{eq:prod} and $S$ by definition since the nonincreasing positive integers $I(X\times\PP^r)$ eventually stabilize at their minimum. For a curve $B$ this gives
+\[
+             (C,T,U,S,I)(B\times\PP^r)=(1,b,b,b,b),\quad b=\gon B .
+\]
+Thus even a rational fiber does not force $I$ to be small. Conversely a stable but nonrational variety $X$ in the sense of stable rationality has $I(X)>1$ but $I(X\times\PP^r)=1$ for some $r$. See \arx{1603.05543v2}{Bastianelli, p.~2 and references there}.
+
+\step{Sharpness} For a degree-$m$ map from a curve of gonality $m$ to the line, all five upper bounds in \cref{th:maps} are equalities. The examples in \cref{sec:prod} attain multiplicativity in all four upper bounds of \eqref{eq:prod}. Two elliptic curves give strict inequality for $T,U,S,I$ simultaneously.

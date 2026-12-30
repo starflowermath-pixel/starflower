@@ -1,0 +1,105 @@
+\topic{Very general hypersurfaces}\label{sec:lines}
+Let $X=X_d\subset\PP^{n+1}$ be a very general hypersurface. Put
+\[
+ b_n=\left\lfloor\frac{\sqrt{16n+1}-1}{2}\right\rfloor
+     =\max\{h:\tbinom{h+1}{2}\le 2n\}.
+\]
+\stated{\textbf{Literature and scope.} \arx{1707.07252v2}{Bastianelli--Ciliberto--Flamini--Supino (BCFS), Theorem 1.1, p.~2} give
+\[
+ d-\left\lfloor(\sqrt{16n+9}-1)/2\right\rfloor\le C(X)\le d-b_n
+ \qquad (d\ge2n+2).
+\]
+These agree except for $n=4u^2+3u$ or $4u^2+5u+1$, $u\ge1$. Their Theorem 2.9, p.~10, gives the upper bound already for $d\ge2n$. The proof below is a research argument for their Conjecture 1.3, including the exceptional dimensions and the two additional degrees.}
+
+\begin{theorem}[Covering gonality]\label{th:hyp}
+For $n\ge2$ and $d\ge2n$, the value is $C(X)=d-b_n$.
+\end{theorem}
+
+The two issues are distinct. First we keep both parts of a line section to show that $r=d-C(X)$ satisfies $\binom{r+1}{2}\le 2n+1$. This avoids assuming that the residual intersection is already concentrated at one point. At equality the calculation forces that concentration. We then count points on rational curves among the directions at a variable center, including centers with special Taylor coefficients.
+
+\subsection{Forms and families of rational curves}
+Here is the obstruction used in both steps. Let a smooth variety $W$ contain the closure $Y$ of the image of a morphism $\psi:M\times\PP^1\to W$ varying nontrivially on the general $\PP^1$, with $M$ smooth irreducible. Put $k=\operatorname{codim}_W Y$ and $s=\dim Y$. A regular $s$-form on $W$ cannot restrict nontrivially at a general smooth point of $Y$. Indeed its pullback would be nonzero on some $s$-tuple containing the ruling tangent by generic smoothness. Every regular form on $M\times\PP^1$ is pulled back from $M$, by the splitting of differentials and $H^0(\PP^1,\Omega^1)=0$.
+
+Under $\bigwedge^k T_W\otimes K_W\simeq\Omega_W^s$, nonzero restriction means nonzero determinant in $Q=T_W/T_Y$ at the point. We can also use local forms whose pullbacks agree on overlaps. For a proper birational model of $Y$, the evaluation lifts rationally and is defined off codimension at least two by the valuative criterion on the smooth source. The indeterminacy locus projects to a closed subset of dimension at most $\dim M-1$, so the lift exists over all of $M'\times\PP^1$ after shrinking. This proves the same obstruction for a regular top form there.
+
+For a finite-type family of projective varieties over an open set, morphisms from $\PP^1$ into its fibers are parameterized by countably many finite-type spaces, using graphs of bounded degree. We take evaluation images of irreducible components and close them, shrinking the component to a smooth dense open for the argument above. A connected group acting on these maps preserves each component. These observations also apply to quasi-projective total spaces, restricting to maps with image in the indicated open.
+
+\clearpage
+\subsection{Recording the two factors of a line section}
+Assume $n\ge4$. Write $c=C(X)$ and $r=d-c$. By \arx{1511.01359v2}{BDE, Theorem A} and BCFS, Theorem 2.9,
+\[
+             n\le d-n\le c,\qquad 3\le b_n\le r\le n,\qquad c\ge r.
+\]
+For $n=2,3$ the two bounds already agree. A very general $X$ has no lines, since a line imposes $d+1>2n$ conditions. For a covering family with gonal maps of degree $c$, the $c$ distinct points of a general pencil fiber are collinear by \arx{1707.07252v2}{BCFS, Proposition 2.11, p.~12}. Indeed $d\ge n+3$ and $c\le d-3\le2d-2n-3$.
+
+Put $G=\operatorname{Gr}(2,n+2)$ with tautological rank-two bundle $U$. Write $L=\det U^*$, $E_j=\sym^j U^*$, $S_d=H^0(\PP^{n+1},\cO(d))$ and $N=\dim S_d$. Projective bundles here parameterize sublines. Set
+\[
+ Z=\PP(E_c)\times_G\PP(E_r),\qquad
+ A\subset E_c,\quad B\subset E_r,\qquad \alpha=A^*,\quad\beta=B^*.
+\]
+We suppress pullbacks and use additive notation for line bundles. The product $AB$ is a line subbundle of $E_d$. On $Z$ form the kernel bundle of
+\[
+                       S_d\otimes\cO_Z\longrightarrow E_d/(AB).
+\]
+Let $R$ be its total space restricted to forms $F$ with smooth line-free hypersurface. Thus $0\ne F|_\ell\in AB$ and a point records the line, two binary factors up to scalars, and $F$. The variety $R$ is smooth of dimension $N+2n$ and is projective over the indicated open in $S_d$. On $R$, $F|_\ell$ trivializes $AB$, so $\alpha+\beta=0$.
+
+Adjunction and $\det E_j=\binom{j+1}{2}L$ give
+\begin{align*}
+ K_Z&=-\left(n+2+\tbinom{c+1}2+\tbinom{r+1}2\right)L-(c+1)\alpha-(r+1)\beta,\\
+ K_R&=K_Z+\det(E_d/(AB))=(cr-n-2)L-c\alpha-r\beta .
+\end{align*}
+
+After slicing and base change choose the pencils over a smooth irreducible base $T$ of dimension $n-1$ as in BCFS, pp.~11--12. They give a rational map $T\times\PP^1\rat R_F$, regular on the product after shrinking $T$. Its factors cut out the $c$ points and their residual divisor with multiplicities. The map is algebraic on a dense open by symmetric functions and extends by properness. The line is nonconstant since it meets $X$ in finitely many points. The swept locus has dimension at least $n$, since its lines cut out points covering $X$ with finite choices on each line. This gives a family in one relative Hom component. We need only consider evaluation closures $Y\subset R$ of codimension $k\le n$. Indeed the rest have fibers of dimension $<n$ or empty over a very general $F$, and cannot cover the indicated locus. All these closures are invariant under $\GL(n+2)$.
+
+\clearpage
+\subsection{A determinant calculation on the incidence}
+Fix one such $Y$. At a general smooth point, $T_{R/G}\to Q=T_R/T_Y$ is onto, because $T_Y$ maps onto the tangent space of $G$ by transitivity. There is an exact sequence
+\[
+ 0\longrightarrow D\longrightarrow T_{R/G}
+    \longrightarrow T_A\oplus T_B\longrightarrow0,\qquad
+ T_A=A^*\otimes(E_c/A),\quad T_B=B^*\otimes(E_r/B).
+\]
+Here $D=M_d\oplus\cO F$ with $M_d=\ker(S_d\otimes\cO_G\to E_d)$, by the nonzero restriction of $F$ to $\ell$. Put $m=\rk(D\to Q)$. In $Q/\operatorname{im}D$, take the full image of $T_A$, of rank $a$, then $b=k-m-a$ independent additional vectors from $T_B$. Thus $a\le c$, $b\le r$, and $m+a+b=k\le n$.
+
+If the bundle
+\begin{equation}\label{eq:wedgeb}
+ \bigwedge^m D\otimes\bigwedge^a T_A\otimes\bigwedge^b T_B\otimes K_R
+\end{equation}
+is globally generated, take a section with nonzero determinant in $Q$ at this point. Locally split the sequence and wedge the lifts to obtain a form of degree $\dim Y$ on $R$. Differences on overlaps involve at least $m+1$ vectors in $D$, so have zero determinant in $Q$ generically along $Y$. Their pullbacks to the smooth parameter space times $\PP^1$ vanish identically by density. Thus the forms glue \emph{after pullback}, yielding the contradiction in the preceding obstruction.
+
+The following generation facts determine when this happens.
+\begin{itemize}
+\item $D(L)$ is generated. Contracting a constant alternating three-form with a Pl\"ucker bivector gives a linear form vanishing on the line, and these span its linear ideal in degree one. Multiply by forms of degree $d-1$ to generate $M_d(L)$. The other summand is $L$.
+\item $\bigwedge^a E_c\otimes L^{-\binom a2}$ is generated. Alternating multihomogeneous polynomials of degree $c$ in each of $a$ binary vectors are divisible by the product of the pairwise determinants. Indeed they vanish on proportional pairs and the irreducible determinants are pairwise relatively prime. The quotient is symmetric of degree $c-a+1$ in each vector. Equivariantly this identifies the twisted bundle with $\sym^a(\sym^{c-a+1} U^*)$. Use the same calculation for $b,r$ and take exterior powers of the quotient maps.
+\item $\alpha+cL$ and $\beta+rL$ are generated since $E_c^*\otimes L^c\simeq E_c$ and likewise for $r$.
+\end{itemize}
+Consequently, writing $u=a-b-c+r$ and using $\alpha+\beta=0$, generation of \eqref{eq:wedgeb} follows if
+\begin{equation}\label{eq:budget}
+       cr-n-2\ \ge\ m-\tbinom a2-\tbinom b2+\max\{cu,-ru\}.
+\end{equation}
+Indeed after the first two steps the remaining twist has $\alpha$-coefficient $u$. Use the last step with $\alpha$ if $u\ge0$ and with $\beta$ otherwise.
+
+\clearpage
+\subsection{What happens at the boundary}
+Using $m\le n-a-b$, the part of the right hand side of \eqref{eq:budget} with $cu$ is at most
+\[
+             c(n-c+r)-\tbinom n2 .
+\]
+Indeed the expression after this substitution is nondecreasing in $a$ up to $n$ since $c\ge n$, and decreases in $b$. Evaluate it at $(a,b)=(n,0)$. This is at most $cr-n-2$ since $\binom n2+c(c-n)\ge n+2$ for $n\ge4$.
+
+The part with $-ru$ is at most
+\[
+ n+cr-\tbinom{r+1}{2}-\tbinom{r-b}{2}-\tbinom{a+1}{2}-ra .
+\]
+Thus $\binom{r+1}{2}\ge2n+2$ would imply \eqref{eq:budget}, a contradiction. If $\binom{r+1}{2}=2n+1$, the only possible failure has
+\[
+                           a=0,\qquad b\ge r-1 .
+\]
+
+In this last case the residual binary form $B$ must be a pure power at a general point of $Y$. To see this, consider the surjection from $T_B$ to $Q$ modulo the images of $D$ and $T_A$, of rank $b$ by construction. The stabilizer of the line in the ambient linear group induces the full projective linear group on that line. Its orbit directions in $T_B$ are killed by this surjection, since the simultaneous change of the two factors and of $F$ is tangent to $Y$. A binary divisor supported at two or more distinct points has orbit of dimension at least two, as a stabilizer must preserve those points up to a finite permutation. This would give $b\le r-2$. The pure-power condition is closed.
+
+Consequently, at equality a general pencil in the covering family has its residual divisor supported at a single point $p$ of $X$ for general pencil value. Its support is a rational function of the parameter with values in $X$, by the inverse of the pure-power embedding. Thus $p$ is constant along this pencil. Indeed equality with $n\ge4$ starts at $n=7$, and $X$ contains no rational curve in that range by \arx{2602.13083v1}{Bastianelli--Pacienza, Theorem A, p.~2}, applied in ambient dimension $n+1$, codimension and subvariety dimension one, with twist zero and $d\ge 2n$.
+
+The lines in the pencil now give a nonconstant rational curve of directions at $p$ with contact at least $r$. As the pencil varies, the pairs $(p,\text{direction})$ sweep dimension at least $n$, by the same finite-intersection count. The next section will exclude this.
+
+\smallnote{The argument for concentration here uses the stabilizer of the residual divisor. It does not apply the conclusion of BCFS, Proposition 2.12, below its hypothesis $d\ge2n+2$. In that smaller degree range only Proposition 2.11 was used for collinearity.}

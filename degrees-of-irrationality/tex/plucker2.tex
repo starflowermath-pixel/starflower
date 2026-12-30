@@ -1,0 +1,130 @@
+\topic{Two units left in the ramification inequality}\label{sec:plucker2}
+\begin{theorem}\label{th:twounits}
+For fixed $n\ge5$ and all sufficiently large $d$ depending on $n$, every smooth hypersurface $X\subset\PP^{n+1}$ satisfies
+\[
+                              I(X)\ge d-n+3 .
+\]
+In particular $I\ge d-2$ in dimension five, without any generality assumption on the equation.
+\end{theorem}
+
+The proof occupies this section and the next three. The statement is asymptotic. We use estimates tending to zero and do not specify an effective threshold. The key point is that a large vanishing order along a center of high degree forces almost the same order on a larger subvariety of bounded degree. In particular a center of codimension three can impose almost the same conditions as one of codimension two.
+
+Assume counterexamples with $d\to\infty$, after fixing $n$. Use the notation of \cref{sec:plucker}. By \cref{co:pluckerplus} it suffices to consider
+\[
+               d-\delta=n-2,\qquad \sum_i e_i(r_i-v_i)=2.
+\]
+There are only finitely many numerical patterns for the orders, codimensions and degrees $e_i$, so pass to subsequences freely. Write $o(1)$ for a quantity tending to zero along the sequence and use $o(k)$ after multiplying by the Pl\"ucker degree. A bound in this argument is uniform if it depends only on $n$ and fixed bounds on degrees of auxiliary varieties.
+
+\step{Centers on $X$} For codimension two the contribution $e_i b_i/k$ is $o(1)$ by \eqref{eq:cdtwo}. Every center of codimension three in the ambient space lying in $X$ has degree at least $d$, by integral weak Lefschetz. We shall use the latter statement repeatedly.
+
+\step{Orders and ordinary multiplicity} For a center on $X$ of positive dimension, put $l=r-v-c+2\ge0$. Suppressing the index, if $m$ is the order at the center then
+\begin{equation}\label{eq:lmult}
+                       b\le (l+1)m+(v-1)(k-m)/(d-1).
+\end{equation}
+In the proof of \eqref{eq:smoothweight}, the derivative cost is at most $v+l$ for the first coordinate and $1+l$ for each other normal coordinate. Thus if $b>(1+l)m$ the leading form is divisible by the tangent equation to power at least $(b-(1+l)m)/(v-1)$, with strict excess impossible for $v=1$. The same degree comparison proves \eqref{eq:lmult}.
+
+\clearpage
+\subsection*{Concentration of multiplicity}
+Here and below we also use the following observation on projective models in a fixed projective space of bounded dimension and degree. Work on a smooth open of such a model $P$. Suppose forms of degree at most $K$ have no common divisor there and order at least $m$ along an integral codimension-three locus $S$ meeting the open. Degrees always mean degrees of closures. If $\deg S\to\infty$ and $m/K$ stays bounded below by a positive constant, there is a codimension-two locus $V\supset S$ of bounded degree where the common order is at least $m-o(K)$.
+
+Indeed use derivatives up to order $\lceil m-\epsilon K\rceil-1$, for $\epsilon=(\deg S)^{-1/4}$. On a chart containing a general point of $S$, operators spanning the tangent space can be chosen polynomial of uniformly bounded degree. To see this, at a smooth point of a projective variety of degree $D$ its conormal space is spanned by gradients of equations of degrees at most $D$. Project to a hypersurface by a general linear center. The center can avoid the union of the secants from that point including tangent limits, so the projected image is locally smooth there with a single preimage. The pulled-back normal hyperplane can be made to omit any specified direction off the tangent space, by ordinary linear projection in tangent spaces. The degree of the image is at most $D$. Taking minors of the Jacobian of independent equations on an affine chart now gives the operators. Iterating at most $K$ times raises the degrees to at most a fixed multiple of $K$.
+
+If $S$ were a component of the common zero set of the derivatives, three general combinations would cut it properly at its generic point with multiplicity at least $(\epsilon K)^3$, impossible by B\'ezout. Here use the regular local ring of dimension three at that point, where three general elements of a primary ideal give a parameter system. The intersection multiplicity is at least the product of the orders, for instance by the multiplicity bound for an ideal contained in a power of the maximal ideal. The B\'ezout upper bound for isolated components follows by discarding common components away from that generic point at each successive cut, homogenizing to a common degree. Thus a codimension-two component $V$ contains $S$. The derivatives give the asserted order on $V$ and B\'ezout with two original members gives its bounded degree.
+
+\clearpage
+\subsection*{Reduction to the centers using the two units}
+If all assigned lines meet a fixed codimension-two linear space we are in \cref{sec:linear2}. We may therefore suppose no such space exists. In particular no horizontal center is contained in such a space. The orders $b_i/k$ are bounded by one by \eqref{eq:pldeg}. We distinguish the following possibilities, always ignoring contributions $o(1)$ from codimension-two centers on $X$.
+
+\step{One unit per mark} If each remaining $r_i-v_i=1$, count $e_i$ marks for each such divisor. A mark is on an outside codimension-two center with $r=1$, or on an inside codimension-three center with $r=v+1$. After discarding contributions tending to zero and passing to a subsequence, each mark gives an integral codimension-two variety $V$ containing its center, of bounded degree, with
+\[
+                            m_V/k\ge b_i/k-o(1).
+\]
+For an outside center use the center itself. For an inside center use \eqref{eq:lmult} and concentration. The varieties are nonlinear by our assumption. Moreover $m_V/k\le1/2$, since otherwise the secant argument in \cref{sec:pluckerplus} makes $V$ linear. Thus there must be two marks, each with $b_i/k\to1/2$. In particular the other centers all have $r_i=v_i$.
+
+By \eqref{eq:bezpl}, either both marks belong to the same auxiliary $V$ of degree three or four (a quadric would place two marks in the same hyperplane), or they belong to two distinct quadrics $V_1,V_2$ in hyperplanes. In the latter case the hyperplanes must differ since a general ruling meets each in only one point. The restrictions of the quadrics to the intersection of the hyperplanes are proportional. Indeed choose a Pl\"ucker coordinate not divisible by the first hyperplane equation. On that hyperplane divide by the first quadric to power $m_{V_1}$. There is degree only $o(k)$ left. Thus every point of $V_2$ on the first hyperplane lies in $V_1$, since the vanishing order there is at least $m_{V_2}$. Reverse the roles, and use that two quadrics with the same support are proportional. The restrictions to the intersection are nonzero by integrality.
+
+\clearpage
+The distinct quadrics therefore lie in the base of a pencil of quadrics consisting of their common extension and the product of the two hyperplanes. On a general assigned line the two quadrics of the pencil restrict proportionally, with two distinct common roots. The base has no linear component of codimension two. We will return to the single degree-three or degree-four variety in \cref{sec:quad2}.
+
+\step{Both units on one mark} Necessarily $e=1$ and $b/k\to1$. If its center has codimension three off $X$, or four on $X$, then $m/k\to1$ by \eqref{eq:pldeg} or \eqref{eq:lmult}. This would put its span in the base locus. Indeed choose at most $n+2$ points spanning the center's linear span. Successively joining points costs at most $k-m$ in vanishing order at each step, by restriction to lines of all derivatives of sufficiently low order. Equivalently in vector coordinates from independent points each variable can occur with exponent at most $k-m$ on the span. This contradicts the assumption excluding a linear space of codimension two through the center.
+
+Only two cases remain. The center is outside $X$ of codimension two with $r=2$, or inside $X$ of codimension three with $r=v+2$. Again $m/k\ge1/2-o(1)$ by the derivative estimates. In the first case take $V$ to be the center, in the second use concentration. In both cases $V$ has codimension two, degree at most four and $m_V/k\to1/2$.
+
+\subsection*{A preliminary polar argument}
+We will use the following fact about any three-dimensional or larger integral $S\subset X$. The gradient of the equation of $X$ cannot generically belong to the span of at most three given vectors of forms of bounded degree on $S$, for $d$ sufficiently large. The same assertion with two vectors holds in dimension two.
+
+Indeed take $a$ generically independent vectors spanning that space, and use $a$ general constant linear functionals. The corresponding $a$ polars on $S$ are sections of $\cO_S(d-1)$ from the finite Gauss map. They cut a reduced scheme at general points of the expected dimension. The determinant of the same functionals evaluated on the $a$ vectors vanishes there, since the nonzero gradient is in their span.
+
+\clearpage
+Successive sections until dimension one are integral by Bertini since the Gauss map is finite. No component of the successive cuts lies in a prescribed proper closed subset for general choices. Thus the determinant, of bounded degree, vanishes identically on $S$. Indeed at the last cut compare degrees on the preceding integral variety, then repeat backwards. This contradicts the general choice of functionals.
+
+Consequently in the inside case $S\subset V$ the general point of $S$ is smooth on $V$ and $X$ is transverse to $V$ there. Smoothness follows also by the degree bound on the singular locus of a variety of bounded degree. More explicitly the gradients of equations of bounded degree span the conormal at smooth points as seen above. Their rank-drop locus on $V$ is cut out by minors of bounded degree, so its codimension-one components have bounded degree, unlike $S$. Transversality follows from the polar argument for two vectors. This observation applies to all the codimension-three centers on $X$ inside a codimension-two $V$ of bounded degree.
+
+\subsection*{The second order above $V$}
+Continue with both units on one mark. Blow up $V$ over its smooth locus, writing $D$ for the exceptional divisor and $P$ for this new ambient model. Work generically near the center of our valuation. The order of the ideal of $V$ is one, since otherwise the two normal parameters of $V$ would have orders at least two. In the outside case this would require $r\ge3$. In the inside case take $X$ as a third parameter by transversality to get $r\ge v+3$. Thus on $P$ the new discrepancy and the order for the transformed Pl\"ucker system are
+\[
+                 r'=r-1,\qquad b'=b-m_V=(1/2+o(1))k .
+\]
+The formulas are local at the valuation. One can resolve the graph of the lift without changing its generic point on $W$.
+
+In the outside case the new center $V'\subset D$ has codimension two since $r'=1$ and $b'>0$. Indeed the transformed system has no fixed divisor. Thus its ordinary order $m_{V'}\ge b'$. In the inside case write $S'$ for the new center, which dominates $S$ in the projective line bundle over $V$.
+
+\clearpage
+\step{Bounded coordinates on the blowup} Take two general equations $P_1,P_2$ of the same bounded degree in the ideal of $V$, cutting it transversely at the generic point of $S$. They can be chosen to cut a reduced complete intersection consisting of $V$ and possible other components. Indeed forms of degree $\deg V$ through $V$ have no base points outside it by the hypersurface projections used above. Apply Bertini there and use generic transversality on $V$ and unmixedness. On the chart $P_2=uP_1$ this gives the blowup on the required open. We can make the first generator general so the new center meets this chart.
+
+There is an equation $C$ of bounded degree through the other components and nonzero at general points of $S$ and $V$. Use projections once again, since those components miss the generic point of $S$. For any degree-$k$ Pl\"ucker equation $G$, $C^{m_V}G$ belongs to $(P_1,P_2)^{m_V}$. Indeed it does at each generic point, and every graded piece for the regular sequence is free over the reduced quotient, as in \eqref{eq:cipler}. Thus on the chart, up to a unit, the transformed system is polynomial of degree $O(k)$ in the ambient coordinates and $u$, by substituting $P_2=uP_1$ and dividing by $P_1^{m_V}$. Use the projective closure of this affine chart for degree estimates.
+
+\step{Spreading above $S$} If $S'$ had codimension two, its degree would be at least $\deg S\ge d$ by projection to the original space. Its order would be at least $b'/r'$ by \eqref{eq:pldeg}. This is impossible by two-member B\'ezout. Hence it has codimension three and maps generically finitely to $S$. Now $r'=v+1$ and the transformed order $m'$ along $S'$ is at least $b'/v$. Apply the concentration argument on this chart. We get a codimension-two $V'$ of bounded degree containing $S'$, with order at least $m'-o(k)$. It lies in $D$, since otherwise intersecting it with the bounded-degree exceptional equation would make $\deg S'$ bounded. It dominates $V$, since projecting a bounded-degree variety cannot have image $S$ of unbounded degree. Moreover $\deg S'=O(d)$, by intersecting $V'$ with the pulled-back equation of $X$, which does not contain it.
+
+\clearpage
+\step{The derivative estimate upstairs} We claim that $m'\ge b'-o(k)$. This is automatic for $v=1$. Otherwise suppose $b'-m'\ge\epsilon k$ for fixed $\epsilon>0$ along a subsequence. The pullback of $X$ is smooth at the general point of $S'$ by transversality. Since $r'=v+1$, the leading degree-$m'$ forms there of the transformed system are divisible by the tangent equation of this pullback to power
+\[
+                    j\ge (b'-m')/(v-1)\ge\epsilon k/n .
+\]
+Here the local part of \eqref{eq:smoothweight} needs only generic smoothness.
+
+On a smooth projective model of $S'$ let $B$ be the hyperplane class of the chart closure, $A$ the class from the original space. Make both maps morphisms. These classes are nef and $B-A$ is effective by linear projection. Write $s=\dim S'=n-2\ge3$. We have
+\[
+                     d\le A^s\le B^s=O(d).
+\]
+Use a polynomial tangent frame of bounded degree on the smooth chart at a general point of $S'$, from the equation $P_2-uP_1=0$. The frame values of the differential of the pulled-back equation of $X$ give a rational projective map. Resolve this map too and denote its moving line bundle by $L$. In this frame the coefficients of a nonzero leading form as above are polynomials of degree $O(k)$ on $S'$. Indeed iterated frame differentiation computes the leading form because lower derivatives vanish, and each step increases degree by a bounded amount. Divisibility implies $O(k)B-jL$ has a nonzero section, where $O(k)$ here denotes some integer bounded by a constant times $k$. Locally divide by the $j$-th power of the linear form specified by the base-point-free coordinates of $L$, using a unit coefficient. Hence
+\begin{equation}\label{eq:updeg}
+                   L A^{s-1}\le L B^{s-1}=O(d).
+\end{equation}
+
+On the original affine space the differential of $X$ is recovered from these coordinates modulo the two differentials of $P_1,P_2$. Indeed the frame projects onto a space containing $T_p V$. Solve on this subspace by minors and clear denominators of bounded degree. In homogeneous notation the gradient of $X$ thus belongs generically to the span of the two gradients of $P_1,P_2$ and a vector of sections of $L+O(1)B$.
+
+\clearpage
+For the homogeneous lift use that the value of every gradient on the position vector is zero. These three vectors are generically independent by transversality. Apply the three-vector polar argument on our smooth model. The determinant is a section of $L+O(1)B$ and has degree $O(d)$ against $A^{s-1}$ by \eqref{eq:updeg}. Each polar has degree $(d-1)A^s\ge d(d-1)$ against the same class. The argument still works for the generically finite map here: successive general polars through the penultimate cut are integral by Bertini, and their intersection with the last polar is reduced generically with no component confined to the exceptional locus. If the determinant is not identically zero on the penultimate cut, it contains that last divisor, impossible by intersecting with the remaining powers of $A$ and cancelling equal factors of $d-1$. Repeat backwards to conclude as before. This contradiction proves the claim.
+
+\subsection*{A pencil from the second order}
+We now have in both cases a codimension-two center $V'$ on the blowup, dominant over $V$, with transformed multiplicity $m_{V'}\ge (1/2-o(1))k$. Cut by a general plane in the original space. Its lift is locally the blowup of the $\deg V$ transverse intersection points. On each exceptional line the center $V'$ gives $a\ge1$ points, where $a$ is its generic degree over $V$. The plane two-member intersection bound becomes
+\[
+                        k^2\ge\deg V\,(m_V^2+a m_{V'}^2).
+\]
+Indeed at each point subtract the product of the original orders and use the intersection of the proper transforms at the infinitely near points. A general member has order exactly $m_V$ on this transverse plane. Therefore $\deg V=2$, $a=1$ and $m_{V'}/k\to1/2$.
+
+Write $V=(h,Q)$ with $h$ linear and $Q$ quadratic. Over a general point of $V$, $V'$ specifies a direction in the normal plane, so we obtain a rational slope $t=Q/h$ on the exceptional divisor along $V'$, homogeneous of degree one. This slope is finite since the actual ruling is not in the fixed hyperplane. In the inside case the valuation center $S'$ lies in $V'$, so the same finiteness holds generically on $V'$.
+
+\clearpage
+Put $m=m_V$ and take a general degree-$k$ member of the original system. Its leading form along $V$ is
+\[
+                 \sum_{j=0}^l c_j Q^j h^{m-j},
+          \qquad c_l\ne0,\qquad c_j\in H^0(V,\cO_V(k-m-j)).
+\]
+Use the two-generator calculation of \eqref{eq:cipler} to obtain this expression. As a polynomial in the slope on the exceptional lines it has root $t$ with multiplicity at least $m_{V'}$, by restricting the transformed system to the exceptional divisor. Hence $l\ge m_{V'}$ and $k-m-l=o(k)$. A pole divisor of $t$ would force $c_l$ to vanish there to order at least $m_{V'}$. Indeed over the corresponding DVR trivialize the line bundles and use multiplicativity of the content of a polynomial after separating the monic factor with this root. The degree of $c_l$ excludes such a pole. The integral quadric is normal, so $t$ extends and lifts to a linear form $\widetilde t$ on projective space.
+
+Thus the assigned lines have contact at least two with $Q-\widetilde t h=0$ at their mark on $V$. In particular for the inside case the direction agrees also over $S$, since $V'$ is the closure of the graph of this regular slope on the smooth locus of $V$. We get a pencil
+\[
+                              \langle h^2,Q-\widetilde t h\rangle
+\]
+whose ratio is constant on every general assigned line and whose base has no linear component of codimension two.
+
+\subsection*{The alternatives obtained}
+In summary it suffices to exclude:
+\begin{enumerate}
+\item a general assigned line meeting a fixed codimension-two linear space,
+\item two marked points on one nondegenerate variety of degree three or four and codimension two, with $m_V/k\to1/2$,
+\item a pencil of quadrics with base consisting of two quadrics in distinct hyperplanes or supported on one integral quadric, with the general assigned line lying in a pencil member.
+\end{enumerate}
+All bounds used to get here were independent of $d$ except for the displayed quantities tending to zero or tending to infinity.

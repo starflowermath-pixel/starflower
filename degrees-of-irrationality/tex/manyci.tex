@@ -1,0 +1,75 @@
+\topic{Several points on a complete intersection}\label{sec:manyci}
+We continue with the notation of \cref{sec:ci}. In particular $s\ge1$, $X=Y\cap X_d$ is very general, $\dim X=n\ge2$, and $d\ge 2n$. For clarity,
+\[
+       e=\sum_i(m_i-1),\qquad M=\sum_i\binom{m_i+1}2,\qquad
+       v(h)=e+h-1,\quad f(h)=n-v(h).
+\]
+The hypothesis $M\le n+s+1$ below means exactly that adjunction on the variety of lines of $Y$ gives a negative canonical bundle.
+
+\begin{theorem}\label{th:manyci}
+Fix $\ell\ge2$, and put $b=1-e+\lfloor n/\ell\rfloor$.
+\begin{enumerate}
+\item If $C_\ell(X)=d-h<d$, then $h\le b$. If also $t=M+\binom h2-n-s-1\ge0$, then
+\begin{equation}\label{eq:manyci}
+                    2t+\ell\le n-\ell v(h).
+\end{equation}
+\item One has $C_\ell(X)\le d$ if $M\le n+s+1$. For every $1\le h\le b$ satisfying $M+\binom h2\le n+s$, one has $C_\ell(X)\le d-h$.
+\end{enumerate}
+Thus when $M\le n+s$ we have $C_\ell(X)=d$ exactly for $\ell>n/e$. For $b\ge1$ and $M+\binom b2\le n+s$ the exact answer is $d-b$.
+\end{theorem}
+
+\step{Examples} On a quadric the answer is $d-\lfloor n/\ell\rfloor$ whenever $\binom{\lfloor n/\ell\rfloor}{2}\le n-2$. In particular a surface of type $(2,d)$ has
+\[
+                C=T=d-1,\qquad C_\ell=d\quad(\ell\ge3).
+\]
+For type $(3,d)$ the answers for $T$ in dimensions $4,5,6$ are respectively $d,d-1,d-2$. For $n=4$ the value $d-1$ is ruled out by \eqref{eq:manyci}. In all three examples $C_\ell=d$ for $\ell>n/2$.
+
+\clearpage
+\subsection*{A pencil lies on a cone}
+Suppose that $C_\ell=d-h<d$. As in \cref{sec:ci} each general fiber of the gonal pencil consists of collinear points with common line in $Y$. The canonical bound gives $1\le h\le n-e$. The residual cycle of degree $h$ on the line is fixed on each general pencil.
+
+Indeed slice the family of curves down to $n-1$ parameters while retaining dominant evaluation. Over their product with the pencil line, consider an integral component of the residual incidence of degree $l$ whose points move with the pencil value. Its image $Z\subset X$ has dimension $j>0$, and $C(Z)\le l$. To see this, hold the $n-1$ parameters fixed and vary the value. Some component of the resulting finite cover of the open pencil line has nonconstant evaluation, and these curves cover $Z$. Equivalently use irreducibility and generic smoothness to see that the differential in the ruling direction is nonzero at the general point of a moving component. Now \eqref{eq:subci} gives $l\ge e+j$. If $j=n$ this already contradicts $l\le n-e$. Otherwise ramification of the evaluation of the universal line over the sliced family gives
+\[
+                        n-e\ge l(n-j)
+\]
+as in \cref{sec:ci}, which is again impossible. This argument on a general slice suffices, since movement is a generic condition. Two distinct fixed residual points would fix the entire line. Thus the residual cycle is concentrated at one center $z\in X$.
+
+Let $V_z$ be the cone of lines contained in $Y$ with contact at least $h$ with $X_d$ at $z$. Write $\Lambda_z\subset\PP^{n+s}$ for their directions. Its Taylor equations have degrees
+\[
+        (1,\ldots,m_1),\ldots,(1,\ldots,m_s),\quad 1,\ldots,h-1 ,
+\]
+where the last list is empty if $h=1$. The whole curve lies in $X\cap V_z$. Its pencil gives a nonconstant rational curve in $\Lambda_z$. We have $\dim (X\cap V_z)=\dim\Lambda_z$ since no line lies in $X$ and each meets the last equation in positive degree. This dimension statement uses the projective dimension theorem on each cone component, also if a zero-dimensional direction component only contributes the vertex.
+
+\clearpage
+\subsection*{Centers with excess dimension}
+Set $v=v(h)$, $f=f(h)\ge1$. The locus of centers in $X$ with $\dim\Lambda_z=f+j$, $j\ge1$, has codimension at least
+\[
+                       B_j=\sum_{i=1}^j\binom{f+i+2}2 .
+\]
+Indeed at a fixed marked center all the Taylor rows are independent after imposing membership in $X$. The linear rows have full rank by smoothness of $Y$ and $X$. On their common subspace the remaining rows are still arbitrary. Track components through successive intersections in a chain ending in a component of dimension $f+j$. At a proper cut the dimension drops by one. At exactly $j$ steps a polynomial vanishes identically on a component. At the $i$th such step its dimension is at least $f+i$, by counting the proper cuts. Vanishing there costs at least $\binom{f+i+2}2$ conditions by restricting forms in coordinates of a dominant linear projection onto $\PP^{f+i}$. The polynomial has degree at least two. At each stage there are only finitely many components to choose from. These counts add by successive fiber dimension, or by working over the generic point of each projected tuple locus, where components can be selected after a finite field extension. Finally allowing the center to move and imposing membership leaves exactly $n$ parameters besides the equations. This gives the claim on very general fibers.
+
+As $B_j>f+j$, the sections at all these centers have union of dimension at most $n-B_j+f+j<n$. Thus even a single general mark excludes every excess case. At the remaining centers the incidence dimension is $n+\ell f$, forcing $\ell v\le n$ and $h\le b$. A mark equal to the center cannot occur for a general tuple since $n+(\ell-1)f<\ell n$.
+
+\subsection*{The additional obstruction}
+Assume $t\ge0$. Put $\nu=n+s$ and let $N$ be the dimension of the space of Taylor tuples above. The rational curves give an $\ell$-mark image of dimension at least $N+(\ell-1)n$ in the incidence of Taylor tuples and directions. Indeed the same count as in \cref{sec:multi} applies. Besides the Taylor tuple, the choice of center and the remaining coefficients gives $n$ more parameters than the difference of equation-space dimensions. The intersection on each chosen line offers only finitely many choices for the corresponding point of $X$.
+
+\clearpage
+If the rational curve is a line, a marked line count gives at most
+\[
+   N+2\nu-2-(t+\nu+1)-(\nu-f)+\ell=N+f-3-t+\ell
+\]
+parameters, too few. Otherwise take one component of maps as in \cref{sec:directions}. Write $m$ for the codimension of the parameter image in the Taylor space and $r$ for the codimension of its general one-mark sweep in the dimension-$f$ intersection. The expected dimension $f$ holds there by semicontinuity, since it holds for the centers which occur. The extension of \cref{pr:marked} to these degrees in \cref{sec:ci} and the $\ell$-point count give
+\[
+                       m+r\ge2t+1,\qquad m+\ell r\le n-\ell v.
+\]
+Here $m\le f-(\ell-1)v<f$. After eliminating independent linear rows the remaining Taylor equations have degrees at least two and arbitrary coefficients on that linear space. The singularity count of \cref{sec:multi} therefore applies directly. Corank at least two costs $f+4$ conditions and corank one with quadratic rank at most two costs at least $1+f(f-1)/2\ge f$. In our case $f\ge2$, since $f=1$ would imply $v=1$, $n=2$, $t<0$. Thus the complete intersection is normal and its dualizing forms extend to a resolution by the local calculation there. As the canonical exponent is $t\ge0$, no component is uniruled. Hence $r\ge1$ and \eqref{eq:manyci} follows.
+
+\subsection*{Families giving the two upper bounds}
+First assume $M\le n+s+1$. The space of lines in $Y$ is smooth of expected dimension for general equations. Indeed on the Grassmannian of lines in $\PP^{n+s+1}$ the restriction bundles $\sym^{m_i}\mathcal S^*$ for the tautological rank-two bundle $\mathcal S$ are generated by the equations. Apply generic smoothness to the universal zero locus. These lines cover $Y$ since the number of Taylor rows for $Y$ is $e+s\le n+s$. Here $M-s=e+\sum_i\binom{m_i}{2}\ge e+1$. Adjunction gives canonical class $(M-n-s-2)$ times the Pl\"ucker class on every component.
+
+\clearpage
+Take a component covering $Y$. It is smooth Fano, hence rationally connected. In its universal line the intersection with $X$ is finite of degree $d$ over this component since $X$ has no lines. Some integral component of the intersection dominates $X$, and also dominates the line space by finiteness and pure dimension. Its degree is at most $d$. By \arx{2609.20716v1}{Chen--Lazarsfeld--Moretti, Lemma 2.2, p.~15}, as used in \cref{sec:multi}, we obtain $C_\ell(X)\le d$. In this application lift the general marks independently to general points of the incidence component and take the image of the resulting integral curve. Its image is nonconstant since the marks are distinct.
+
+Next fix $1\le h\le b$ with $t<0$. For general $z\in X$ the directions $\Lambda_z$ form a smooth complete intersection of dimension $f\ge1$ by freedom of the Taylor coefficients. It is connected by the complete intersection property, and Fano by adjunction. For a general pointed tuple the section $X\cap V_z$ is integral on reduction. After fixing the earlier equations and the Taylor rows of degrees below $h$, on this cone the last equation ranges over the degree-$d$ forms of order at least $h$ at $z$. Off the vertex they have no base points and give a birational map to their image since $d>h$. Apply Bertini on the integral cone of dimension $f+1$. Projection from $z$ has degree $d-h$ to the directions by exact general contact. By the same lemma, $\ell$ general points on this section lie on an integral curve of gonality at most $d-h$.
+
+To see that these marks can be general on $X$, fix general $x_1,\ldots,x_\ell$. Each requires $v$ equations of positive degree on $z\in X$. These are the mixed polars of each earlier equation and the first $h-1$ polars of the last, expanding at $z$ toward $x_i$. The common locus has dimension at least $n-\ell v\ge0$. The excess centers have been excluded even for one mark. On the remaining locus the incidence of centers and $\ell$ marks has dimension $n+\ell f$ and its bad part has smaller dimension, by the open general-center and general-mark argument of \cref{sec:multi}. Hence over general marks the bad part has dimension less than $n-\ell v$, leaving a good center. This proves the theorem.\hfill$\square$

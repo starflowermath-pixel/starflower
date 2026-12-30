@@ -1,0 +1,86 @@
+\topic{Covering gonality of abelian fourfolds}\label{sec:prym}
+\begin{theorem}\label{th:prym}
+Every complex abelian fourfold contains a generating integral curve of geometric genus nine and gonality four. In particular it has covering gonality at most four. For a very general polarized abelian fourfold, of any fixed type, it is exactly four.
+\end{theorem}
+The lower bound for a very general fourfold is \arx{1906.11309v1}{Colombo--Martin--Naranjo--Pirola, Corollary 1.2, p.~3}. We give a construction for the upper bound. It suffices to produce curves of gonality at most four on a dense open of the moduli space of principally polarized fourfolds. Isogenies and the variation of periods will give the result for all fourfolds.
+
+\subsection*{A family of double covers}
+On a smooth genus-five curve $B$ write $D=p+q$, $E=r+s$ for disjoint reduced divisors. Require
+\[
+           \operatorname{div} f=2D-2E,
+          \qquad \eta=\cO_B(D-E)\ne\cO_B.
+\]
+The connected \'etale double cover $\widetilde B$ given by adjoining $\sqrt f$ has genus nine and a degree-four function $\sqrt f$, by counting poles. Its Prym $A$ is a principally polarized fourfold. The Abel--Prym map to $A$ obtained by composing an Abel map with $1-\iota$ for the deck involution $\iota$ is nonconstant, since the anti-invariant differentials have dimension four. Thus the image curve has gonality at most four and its translates cover $A$.
+
+Pairs $(B,\eta)$ of this kind occur in the study of the nonembedding locus of the Prym-canonical map, see \arx{1903.05702v4}{Ciliberto--Dedieu--Galati--Knutsen, Lemma 2.1, p.~2}. We need dominance onto the moduli of fourfolds. The dimension of a parameter space alone would not suffice.
+
+\subsection*{An explicit point}
+Take a plane quintic with a single ordinary node $o$. Arrange that two lines $l,m$ through a smooth point $t$ cut the divisors
+\[
+                        2p+2q+t,\qquad 2r+2s+t .
+\]
+Choose the points so $o,p,q,r,s$ lie on a smooth conic $\Omega$ with no three collinear, and $o$ is off $l,m$. For existence, first choose the conic and the five points, then use the two secants and their intersection $t$. Prescribe nonzero quintic restrictions on the lines with the indicated zeros. They agree at $t$ and extend to the plane. Adding $lm$ times a cubic permits arbitrary two-jets at $o$. Impose a double point there. The remaining cubic variations through $o$ twice are base-point-free off $o$, so Bertini gives smoothness off the lines and $o$. At the four tangencies the normal derivative can be varied, and at $t$ the restrictions have simple zeros. A general member has just the one ordinary node. B\'ezout excludes reducibility.
+
+\clearpage
+Let $B$ be the normalization, $H$ the line class and $N$ the preimage of $o$. The formula $K_B=2H-N$ gives genus five. Projection from $o$ has degree three. A degree-two map as well would give a birational image of arithmetic genus two in $\PP^1\times\PP^1$, impossible. Thus $\eta$ is nontrivial, and we take $f=l/m$.
+
+\subsection*{The period differential}
+We first show injectivity of the cotangent map for the ordinary Prym map at this point, namely multiplication
+\begin{equation}\label{eq:prym-mult}
+ \mu:\sym^2 H^0(K_B+D-E)\longrightarrow H^0(2K_B),
+                         \qquad \alpha\beta\longmapsto f\alpha\beta .
+\end{equation}
+We view the sections as meromorphic differentials. For the identification, a deformation of $B$ pulls back to the \'etale cover. The variation of holomorphic one-forms on the cover is cup product with the pulled-back Kodaira--Spencer class. Pairing on the anti-invariant part by Serre duality multiplies the two anti-invariant forms and traces down to $B$. These forms are $\sqrt f\,\alpha$, giving \eqref{eq:prym-mult} up to a nonzero scalar. See \href{https://www.numdam.org/item/ASENS_1977_4_10_3_309_0.pdf\#page=74}{Beauville, Proposition 7.5, pp.~380--383} for the \'etale formula.
+
+The four-dimensional space in \eqref{eq:prym-mult} contains the three-dimensional $W=H^0(K_B-E)$ of conics through $o,r,s$. Their products are independent. In coordinates with these three points the coordinate vertices they are the six distinct products of $xy,xz,yz$, and no quartic vanishes on the plane quintic. Choose $\tau$ completing $W$ to a basis. It has simple poles at both $p,q$ with opposite residues. A quadratic relation would have the form
+\[
+                   a\tau^2+\tau\alpha+\beta=0,
+                 \qquad \alpha\in W,\quad \beta\in\sym^2 W .
+\]
+The double poles give $a=0$, the simple poles give $\alpha(p)=\alpha(q)=0$. Hence $\alpha$ is a multiple of the differential $\omega$ cut out by $\Omega$. A nontrivial relation would imply $\tau\omega$ is a product sum from $W$.
+
+Represent $l\tau$ by a cubic $G$ through $o$. Indeed cubics through $o$ give all sections of $K_B+H$ by degree and Riemann--Roch. The cubic passes through $r,s$. If $\tau\omega$ were such a sum then
+\[
+                       G\Omega-l\,Q=c\,F
+\]
+for a quartic $Q$ in the products above and the quintic equation $F$. At $r$ the left side vanishes at least twice in the plane, but $F$ is smooth. So $c=0$. Then $l\mid G$, as $\Omega$ is smooth. This makes $\tau$ regular, a contradiction. This proves injectivity.
+
+\clearpage
+\subsection*{Keeping the two special fibers}
+Here is the restriction of that differential to the marked locus. Put $M=D+E$ and $K=K_B$. Work locally in a smooth deformation chart of the pointed curve, or add level to avoid automorphisms. Its tangent space is $H^1(T_B(-M))$. The differential at the trivial bundle of the condition $\cO_B(2D-2E)=\cO_B$ is induced by
+\[
+                  T_B(-M)\longrightarrow\cO_B,\qquad
+                   v\longmapsto v(f)/f .
+\]
+Indeed glue pointed charts by $1+\epsilon v$ with $\epsilon^2=0$. The local functions $f$ with the prescribed divisor then differ by the factor $1+\epsilon v(f)/f$ up to the choice of sign of the gluing. This computes the first-order difference from the trivial bundle. The marked points ensure regularity. The dual map is
+\[
+             H^0(K)\longrightarrow H^0(2K+M),\qquad
+                       \gamma\longmapsto\gamma\,df/f .
+\]
+It is injective. Consequently the marked locus is smooth here and its conormal space is exactly this image. The two-torsion class deforms uniquely on the underlying curve, so the period cotangent map before restriction is \eqref{eq:prym-mult} followed by inclusion in $H^0(2K+M)$.
+
+The regular quadratic differentials in the conormal space form just the line generated by $\omega\,df/f$. Indeed $df/f$ has simple poles at all four marks and $H^0(K-M)$ consists of the conics through the five points. This line misses $\operatorname{im}\mu$. To see it, divide the quadratic differentials by $f$. Products of two sections in \eqref{eq:prym-mult} have \emph{equal} double-pole coefficients at $p,q$, as each section has opposite residues at the two possible poles. But
+\[
+                          \frac{\omega}{f}\,\frac{df}{f}
+\]
+has \emph{opposite, nonzero} double-pole coefficients. The residues of $\omega/f$ at $p,q$ are opposite and nonzero, since the conic is transverse to the tangent line there and these are the only poles. The residues of $df/f$ are both two.
+
+The ten-dimensional cotangent space of the fourfold moduli therefore still injects on restriction. This proves dominance. Work with local markings on both spaces, so this is a submersion to Siegel space itself. Shrink to keep $B$ nonhyperelliptic and $\mu$ injective.
+
+\smallnote{There are $3\cdot5-3+4=16$ parameters for the marked curve. The principal-divisor condition has rank five, leaving eleven parameters. The period map on this locus has rank ten. The double-pole comparison is what ensures it retains that rank.}
+
+\clearpage
+\subsection*{Passing to every isogeny class}
+For any complex abelian $g$-fold the principally polarized period points in its isogeny class are dense in Siegel space $\mathfrak H_g$. Indeed a polarization gives a rational symplectic vector space with a compatible complex structure. Choose a rational symplectic basis. The lattice it spans over $\ZZ$ is commensurable with the original one and gives a principal polarization. Changing this basis by $\mathrm{Sp}_{2g}(\mathbb Q)$ gives points in the same isogeny class. The rational symplectic group is dense in the real one. For instance, the Cayley transform of the symplectic Lie algebra gives rational points dense in a neighborhood of the identity, and the real group is connected. The real group acts transitively on $\mathfrak H_g$. This proves the assertion. One can also choose isogenies in either direction by clearing denominators.
+
+Apply this with $g=4$ and the analytic open supplied by the submersion. For every prescribed fourfold $A'$ there is an isogeny $u:A\to A'$ from one of the Pryms just constructed. We verify that the map
+\[
+          \widetilde B\longrightarrow A\xrightarrow{u} A'
+\]
+is birational onto its image.
+
+First the Prym-canonical map defined by $K_B+\eta$ is birational. This system has no base point, as a base point $p'$ would give $\eta=\cO_B(p'-q')$ by Riemann--Roch, contradicting nonhyperellipticity and nontrivial two-torsion. If its map has degree at least two, the image has degree at most four. On the normalization of the image the pulled-back $\cO(2)$ has at most nine sections by degree. The ten quadrics of $\PP^3$ would then give a relation in $\ker\mu$, impossible.
+
+The differentials pulled back from $A'$ span exactly the anti-invariant space on $\widetilde B$, since an isogeny induces an isomorphism on differentials. Thus the image generates $A'$ up to translation. The projective map of these differentials is the composite of $\widetilde B\to B$ and the Prym-canonical map. It has degree two. It factors rationally through the normalization of the image curve in $A'$, since all the differentials come from that curve and their ratios descend. If the degree to this normalization were two, its function field would equal that of $B$ inside $\CC(\widetilde B)$. This would make the differentials invariant, a contradiction.
+
+Finally $\widetilde B$ has gonality exactly four. It cannot be hyperelliptic since it dominates the nonhyperelliptic $B$. A trigonal pencil would be unique up to target automorphisms by the bidegree-$(3,3)$ genus bound and primitivity. The involution would preserve it and stabilize a fiber, since every automorphism of $\PP^1$ has a fixed point. An invariant divisor of odd degree is impossible for a fixed-point-free involution. This completes \cref{th:prym}.\hfill$\square$

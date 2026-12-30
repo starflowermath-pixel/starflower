@@ -1,0 +1,62 @@
+\topic{Trace, equality and stabilization}\label{sec:alb}
+Let $X$ be smooth projective of dimension $n$ and of \emph{maximal Albanese dimension}. This means that $n$ global one-forms are independent at a general point. With $V=H^0(X,\Omega_X^1)^*$ write $E_x\subset V$ for the image of $T_xX$ under evaluation against all one-forms. At general $x$ this is an $n$-plane. The map $x\mapsto E_x$ is the Gauss map used here.
+
+\begin{theorem}\label{th:minimal}
+One has $U(X)\ge n+1$. Suppose an integral variety $Z$ dominates $X$ and maps generically finitely with degree $n+1$ to $\PP^N$, $N=\dim Z$. Then the projected inverse cycles in $\sym^{n+1}X$ vary in dimension exactly $n$. For a general cycle all $n+1$ points have the same $E_x$.
+
+If $S(X)=n+1$, there is a generically finite rational map from $X$ to a unirational $n$-fold, of degree exactly $n+1$. In dimension two this implies $I(X)=3$.
+\end{theorem}
+
+The first bound is familiar from the theory of cycles on abelian varieties. The determinant argument below gives both the inequality and constraints at equality. One may use any smooth projective parameter variety without regular forms in degrees $1,\ldots,n$ for the first paragraph of the theorem.
+
+\subsection*{A multilinear trace calculation}
+Work at a general point of the parameter space $\PP^N$, with tangent space $W$. On the $k$ local inverse branches followed by projection to $X$, take the differentials and compose with evaluation. This gives $L_i:W\to V$ of rank $n$, with images $E_i=E_{x_i}$. Dominance gives the ranks, including for $N>n$. The zero trace of wedge products of one-forms (\cref{sec:prod}) gives
+\[
+                  \sum_{i=1}^k\bigwedge^p L_i=0
+             \quad\text{in }\Hom(\wedge^p W,\wedge^p V),\quad 1\le p\le n .
+\]
+For arbitrary $w_j\in W$ and $u_j\in V$, expansion now gives
+\begin{equation}\label{eq:trdet}
+ \sum_{i=1}^k\bigwedge_{j=1}^n(u_j-L_i w_j)
+                 = k\,u_1\wedge\cdots\wedge u_n .
+\end{equation}
+Every term using a nonempty set of the $L_iw_j$ vanishes after summing. If $k\le n$, take $u_j=L_jw_j$ for $j\le k$ with the $u_j$ independent, then extend to $n$ independent vectors. Each chosen image has dimension $n$, so this is possible. The left side is zero and the right side is nonzero. This proves the bound for $U$.
+
+\clearpage
+\subsection*{Common kernels and common images}
+Let $k=n+1$. Taking $u_j=L_jw_j$ leaves just
+\begin{equation}\label{eq:trdet2}
+ \bigwedge_{j=1}^n(L_j-L_k)w_j
+                     = k\,\bigwedge_{j=1}^n L_jw_j .
+\end{equation}
+Project $V$ linearly to $\CC^n$ by a map $\pi$ injective on each $E_i$. If $\pi(L_j-L_k)w_j=0$, the other arguments can be chosen freely, so $\pi L_jw_j=0$. Thus $\ker\pi(L_j-L_k)\subseteq\ker L_j$. The left side has codimension at most $n$, the right side exactly $n$. The kernels coincide, and $\ker L_j\subseteq\ker L_k$. Consequently all the kernels coincide, and every difference $L_i-L_j$ for distinct indices has rank $n$ by reindexing. In particular the projected points are distinct. The ordered cycle has differential of rank $n$, so its image has dimension $n$ by generic smoothness. Ordering is a finite change and does not affect the answer.
+
+For $n=1$ common images follow by trace. For $n\ge2$, suppose $E_1\ne E_2$ after reindexing. Take a general $w_1$ with $u_1=L_1w_1\notin E_2$. For general $w_2,\ldots,w_n$, the two nonzero wedges in \eqref{eq:trdet2} define the same $n$-plane, so $L_kw_1$ belongs to $\Span(u_1,L_2w_2,\ldots,L_nw_n)$. The intersection of these planes, for fixed $u_1$, is exactly $\CC u_1$. Indeed for any $v$ independent of $u_1$ choose $L_3w_3,\ldots,L_nw_n$ successively independent modulo $u_1,v$. The resulting span including $u_1,v$ has dimension $n$, contains $u_1$, and hence cannot contain $E_2$. Choose $L_2w_2$ outside it. This avoidance condition is open.
+
+It follows that $L_kw_1$ is proportional to $L_1w_1$ for general $w_1$, hence $E_k=E_1$. Switching 1 and 2 gives $E_k=E_2$, a contradiction.
+
+\subsection*{Descending the cycle}
+For $Z=X\times\PP^m$ let $L$ be the image closure in the symmetric power. Incidence of a support point is finite over $L$. Since $\dim L=n$, a general $x\in X$ belongs to only finitely many cycles in $L$. The map $X\times\PP^m\rat\PP^{n+m}\rat L$ therefore factors through $X$, by constancy on the general $\PP^m$. The resulting $X\rat L$ has degree at most $k$ because its general fiber lies in the support of the corresponding cycle. Conversely all $k$ general sheets map back to the cycle, so the degree is exactly $k$. The parameter space dominates $L$. For surfaces, Castelnuovo's rationality theorem makes $L$ rational. This proves \cref{th:minimal}.\hfill$\square$
+
+\clearpage
+\subsection*{Two further consequences}
+If $n\ge2$ and $X$ of maximal Albanese dimension also dominates a curve of genus at least two, then
+\[
+                              U(X)\ge n+2.
+\]
+Indeed, at equality $k=n+1$ in the first bound, the common image $E$ projects onto the same canonical line for each of the $k$ points on the curve. A canonical fiber contains at most two points. Two of the projected germs therefore agree, after choosing general local branches. The nonzero projection on $E$ would kill the surjective difference $L_i-L_j$, which is impossible.
+
+Here is a useful linear description at equality. On the common quotient $W/\ker L_i$ let $A_i$ denote the isomorphisms induced by $L_i$ to the common image $E$. The inverses $A_i^{-1}$ lie on a single affine line in $\Hom(E,W/\ker L_i)$. Indeed \eqref{eq:trdet2} reads
+\[
+              \bigwedge_{j=1}^n(1-A_k A_j^{-1})u_j
+                    =k\bigwedge_{j=1}^n u_j.
+\]
+All factors on the left are invertible. Setting two arguments equal and varying the others gives proportional images of each vector under the corresponding two factors. Two invertible maps with this property are proportional, as follows on a basis and pairwise sums. Thus the $A_j^{-1}-A_k^{-1}$ are scalar multiples of a common map. The inverses are distinct by the difference ranks.
+
+\subsection*{Other small stable degrees on surfaces}
+\begin{proposition}\label{pr:stable}
+A smooth complex projective surface $X$ with $S\le2$ has $I=S$. If its canonical map is generically finite onto its image and $S=3$, then $I=3$ as well.
+\end{proposition}
+For unirational surfaces use Castelnuovo's theorem. For uniruled ones the ruled surface formula gives $I=S$, the gonality of the base curve. Otherwise, if $S=2$, take the involution of the degree-two extension for $X\times\PP^m\rat\PP^{2+m}$. It descends to $X$, since a nonconstant projection to $X$ on general $\PP^m$ fibers would supply covering rational curves. The descended involution is nontrivial, since otherwise projective space would dominate $X$. Its quotient is unirational and thus rational, proving $I=2$.
+
+For a degree-three stabilized map, write the trace equation for two-forms as $\sum_{i=1}^3 q_i\otimes\omega_i=0$ with $q_i$ the canonical evaluation vectors and $\omega_i$ the nonzero pullbacks of local volume forms. If the $q_i$ span at least two dimensions, they have just one relation, so the $\omega_i$ are proportional. Their kernels, those of the branch differentials, coincide. If the $q_i$ span one dimension, the three canonical images agree as germs. Generic finiteness gives the same kernel conclusion. In both cases the image of the cycles has dimension two and the descent proof gives $I\le3$.\hfill$\square$

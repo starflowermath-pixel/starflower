@@ -1,0 +1,103 @@
+\topic{A further test for the surface limit}\label{sec:torsor}
+We continue under the hypothesis of a jump from three to four. This section gives additional restrictions on the special Albanese morphism. In particular the computation does not just assume that its elliptic quotient varies with the family.
+
+\begin{theorem}\label{th:double}
+If the general fiber $F$ of $\pi:X_0\to B$ has genus at least two, it must have genus two. The Albanese morphism is generically of degree two onto a product $B\times D$ of elliptic curves with first projection $\pi$. The second projection on $F$ is a double cover. Over a fixed point of $D$ the two points of a general $F$ are exchanged by its hyperelliptic involution. As $F$ varies they give an elliptic bisection, unramified over $B$ on normalization.
+\end{theorem}
+
+\subsection*{The plane calculation still applies on the special fiber}
+Keep the notation of \cref{sec:cubic} for the valuation $w$, the last rational target component $Y$, and its positive-genus center $C$. Resolve the map to the relative symmetric cube of the original smooth family over a neighborhood of the generic point of $C$. We may include the extraction of $w$ and use further smooth blowups. On the resulting special components project the inverse triples to $B$ using $\pi$ on the special surface. Along all exceptional ruling curves over a general point of $C$ the projected triple is constant. This is exactly the ruled residue argument of \cref{sec:cubic}. It uses the map on the special surface alone. Connectedness now gives the same triple on all the components there, including the limiting value on the strict transform of $Y$.
+
+It follows that $C$ is birational to $B$ by the repeated point of the projected triple at $w$. The induced map $h$ from a resolution of $Y$ to $|L|\simeq\PP^2$ has all the properties used in the plane and cusp calculations. In particular it is dominant, $C$ maps birationally onto the discriminant and
+\[
+                         m=\operatorname{ord}_C h^*\Delta\le2 .
+\]
+The last step with a discriminant in the \emph{total} plane from \cref{sec:cubic} is unavailable. We use instead the first order at which the elliptic quotient fails to deform.
+
+\clearpage
+We also need to know where the points of the triple at a general point of $Y$ go in $A$. The degree-three incidence over $Y$ marking one of the projected points is irreducible. Otherwise there is a degree-one component giving a map from the rational $Y$ to $B$, hence a constant which contradicts dominance of $h$. Since its three marks are distinct, the specialized inverse cycle identifies this incidence birationally with the residue cover over $Y$. Indeed the sum of residue degrees with multiplicities is three. In particular its map to $A$ is well defined rationally.
+
+The general fiber over $B$ consists of $l$ rational curves in the notation of the plane calculation. Its Stein factor curve $B'$ on a smooth projective model thus has degree $l$ over $B$. The map to $A$ factors through $B'$. The inequalities $A_{\rm odd}+2l\le6$ and $l\le A_{\rm odd}$ imply $l\le2$, where $A_{\rm odd}$ denotes the sum called $A$ in that calculation.
+
+If $l=2$, equality holds throughout the ramification inequality as $A_{\rm odd}=2$ and all $m_j\le2$. There is no branching in the finite model outside $\Delta$, and all local generic ramification indices there divide two. Pull back to the plane's ordered-root cover
+\[
+                  \{(b_1,b_2,b_3)\in B^3:b_1+b_2+b_3=c\}\simeq B^2
+\]
+and normalize. Every component is unramified in codimension one by the transverse double cover along each diagonal, hence finite \'etale by purity. A component dominates the incidence by retaining a marked root. Thus $B'$ is dominated by an abelian surface and has genus one, for instance by the independence of invariant differentials and the zero wedge on a curve. In either case $B'\to B$ is an isogeny after choosing origins. The two Albanese values above the coalescing $B$-marks when approaching $C$ therefore differ by a fixed torsion point, possibly zero. Indeed the map from $B'$ to $A$ is a translated homomorphism, and the two limiting points lie over the same $b$.
+
+\subsection*{The transverse surface}
+Take a general analytic surface slice on the target transverse to $C$ at a general $b$. Use coordinates $t,z$, with $Y$ given by $t=0$ and the center by $t=z=0$. Take the normalization in the cubic extension, locally near the point. It splits into a linear part and a double part. The latter contains the two sheets with $\pi$-value $b$ in the limit. This statement concerns the normalization over the surface germ, in addition to the splitting over the completion at $w$.
+
+\clearpage
+Indeed on the resolved target above the transverse origin the third point has $\pi$-value $c-2b\ne b$. Choose disjoint neighborhoods in the original total family of the two compact inverse fibers on $X_0$. By properness over the origin, after shrinking, the moving triples split into a pair and a singleton in the respective neighborhoods. This gives the claimed splitting by marking a point. The double part is connected since over the component for $w$ it has the connected residue cover $F\to\PP^1$. This argument can also be made on a small neighborhood of a general open piece of $C$ before taking the slice.
+
+On a smooth resolution $M$ of the double part use both marked maps to the original family, interchanged by the involution. Include the extraction of $w$ on the target. Arrange a normal crossings central divisor, equivariantly, and write
+\[
+                T=\operatorname{div}(t)=T_{\rm out}+\sum_i n_i G_i .
+\]
+Here $G_i$ are the compact exceptional curves over the transverse origin and $T_{\rm out}$ consists of the branches over $Y$. The latter are reduced since over the generic point of $Y$ the three distinct projected points account for degree three. The following properties will be used.
+\begin{enumerate}
+\item Among the $G_i$ there is $F$, with multiplicity one, mapping with degree two to the line of $w$, with the original involution $\iota$. All other $G_i$ are rational.
+\item Every path from $F$ to $T_{\rm out}$ through the other exceptional curves leaves $F$ over $\infty$ on that line. The point $\infty$ denotes its attachment towards $Y$.
+\end{enumerate}
+To check the first assertion resolve the algebraic marked-source model dominating the extraction before slicing, using a local parameter \'etale along $C$ for the slice. Take a general value so all relevant strata are generically smooth over $C$. The finite normalization of the target in the original field is birational to the original family. Its resolved exceptional surfaces over that family are ruled by the same blowup argument as before. Those dominating $C$ therefore have rational components in a general fiber over $C$. The unique nonexceptional divisor over $C$ on the double part is $X_0$, with multiplicity one and map to $C$ given by $\pi$. Locally the double part inherits this resolution. Further surface resolutions only add rational curves. Equivariant resolution on the slice can be taken to dominate it. For the second assertion, the target exceptional curves form a tree, and $w$ comes from a sequence of point blowups, the last exceptional line meeting the preceding chain at $\infty$. The source is finite before resolution, with just one component over that last line in the double part. Further contracted curves over its other points cannot connect to $T_{\rm out}$ without returning to $F$.
+
+\clearpage
+\subsection*{A principal-parts bound}
+The kernel $E$ of $A\to B$ is connected by connectedness of $\pi$. Consider the difference of the two Albanese maps into the relative Albanese surface. On $F$ it is
+\[
+                 f(x)=\alpha(x)-\alpha(\iota x)\in E .
+\]
+This is nonconstant. The sum is fixed on $F$ by the residual point and $\alpha$ is generically finite. On the entire exceptional set the difference takes values in $E$ by the limiting $\pi$-values.
+
+Locally uniformize the relative abelian surfaces by their Lie algebras, trivializing the period lattice. Use linear coordinates varying holomorphically with $t$. Take a linear functional $b_t$ extending the linear projection to $B$ at zero, killing one of two basis periods of $E$ throughout. Its value on the second has some finite positive order $r$. Otherwise the quotient extends to an elliptic quotient over the disk, contrary to the plane calculation. Indeed the other two projected periods then form its lattice, and the resulting projection deforms $\pi$. The proof with the local discriminant works analytically as well, or one can use the relative Hilbert scheme of elliptic subgroups. An analytic subgroup varying over the disk lies on a dominating component with discrete fibers by rigidity, giving the algebraic base change by normalization.
+
+Apply $b_t$ to local logarithms of the difference map near the exceptional set, choosing the logarithms at $t=0$ in the line of $E$ there. The resulting local functions $u_i$ agree modulo $t^r$ since their period differences come only from $E$. They are odd under the involution with compatible logarithms. After division by $t^r$ the leading transition constants are those of a nontrivial additive torsor $\mathcal P$ on $E$. In fact their values on the two chosen periods are zero and a nonzero constant. An additive coboundary would give an entire function with those increments, whose derivative would be elliptic and entire, hence constant. This is impossible for these two increments. One may use the algebraic torsor corresponding to the same class in $H^1(E,\cO_E)$ by projective comparison.
+
+On the outer branches, the orders at the exceptional set of $u_i$ reduced modulo $t$ have sum $m\le2$. This follows by taking the difference of the two projected roots. Its square is a local discriminant equation up to a unit, so a branch of degree $e_\nu$ contributes order $me_\nu/2$. The degrees sum to two.
+
+\clearpage
+Let $j$ be the smaller of $r$ and the generic order along $F$ of the local functions. It is at least one. Put
+\[
+       D_0=\sum_i a_i G_i,\qquad
+          a_i=\min\{j n_i,\operatorname{ord}_{G_i}u\},
+\]
+which is well defined by the transitions. If $a_i<j n_i$, the cut-down functions after removing $D_0$ give a nonzero global section of $\cO_{G_i}(-D_0)$, since the transition errors vanish there after division. If $a_i=j n_i$, then $-D_0G_i=(jT-D_0)G_i\ge0$ since $TG_i=0$ and $jT-D_0$ is effective without $G_i$. In all cases $-D_0G_i\ge0$. Therefore
+\[
+         \sum_i n_i(-D_0G_i)=D_0 T_{\rm out}\le m\le2 .
+\]
+The inequality uses the orders of $u$ on the outer branches. In particular on $F$, where $a_F=j$, the leading functions $u_i/t^j$ have poles bounded by the intersection with $jT-D_0$, of degree at most two.
+
+These poles can occur only above $\infty$. Indeed every adjacent curve contributing a pole has $a_i/n_i<j$, taking this ratio to be zero on the outer branches. It must connect to an outer branch by a path avoiding $F$. Otherwise the minimum of the ratios on that part of the graph would be strictly below the boundary value $j$. At a minimum, the identity
+\[
+       D_0 G_i=\sum_{\nu\ne i} n_\nu
+           \big(a_\nu/n_\nu-a_i/n_i\big)G_\nu G_i\le0
+\]
+forces equality of all neighboring ratios, a contradiction by propagation. Include the outer branches with $n_\nu=1$, $a_\nu=0$ in the formula.
+
+If $j<r$ the leading term on $F$ would be a nonzero odd meromorphic function. Its polar divisor is invariant. With two points over infinity the pole orders must be equal. With one point the pole order is at most two. Thus the poles are bounded by a fiber of the double map, whose space of functions consists entirely of invariant functions since $g(F)\ge1$. This is impossible. Consequently $j=r$ and the leading term gives a meromorphic section of $f^*\mathcal P$ on $F$. It is equivariant for inversion, using negation of the logarithms. It has a pole, since the nontrivial torsor stays nontrivial by trace under a finite map of curves. A single pole at a fixed point is simple, by oddness in an equivariant local trivialization. Otherwise there are two simple poles.
+
+\clearpage
+\subsection*{Rigidity on a ruled surface}
+The poles just found map by $f$ to fixed values as $b$ varies. Indeed each is linked to the outer branches by rational curves, on which both Albanese maps are constant. The difference of the two outer values was computed above. The same chains show that if there are two poles, they are precisely the points of a bisection whose normalization is $B'$. For general $b$, both Albanese values are over the general points of nonconstant elliptic images, where $\alpha$ has finite fibers. Hence the chains themselves map constantly in $X_0$ as well. The two distinct points must come from different points of $B'$ over $b$, since the rational curve fibers over $B'$ map constantly to $X_0$ there. This identifies the bisection, also when the two Albanese values agree.
+
+Compactify the additive torsor to a ruled surface $P$ by the section $S$ at infinity. Its canonical class is $-2S$ by the transition functions, or by taking the extension of $\cO_E$ by $\cO_E$. Inversion acts by $-1$ on both the base and additive coordinate, with eight isolated fixed points. Blow up these points and take the quotient to a smooth surface $Q$. For the blowup $p$ and quotient $q$,
+\[
+                              q^*K_Q=-2p^* S .
+\]
+Indeed the exceptional curves are exactly the ramification of the quotient and cancel the discrepancy.
+
+Each of the curves $F$ maps to $P$ by the section above, and $F/\iota\simeq\PP^1$ maps to $Q$. If this last map is called $u$, then
+\[
+                -\deg u^*K_Q=\text{number of poles}\ \le 2.
+\]
+The construction varies algebraically over an open subset of $B$. For precision, the difference morphism $f$ is algebraic on the smooth family there, and the polar bound is the divisor of the fiber over $\infty$ for the rational double map. Sections with this bound can be found by linear equations on the direct images of the corresponding twisted extension of two trivial bundles. Inversion lifts by negation in the period model, hence also algebraically by projective comparison. Imposing equivariance is linear, and the answer is unique since an odd function with that polar bound is zero. The point at infinity is a section of the ruled component from the extraction. Thus the polar bound is intrinsic over $B$. Existence on general fibers and uniqueness give a rational lift on $X_0$ itself. One may trivialize the rational parameter curves after a generically finite base change.
+
+\clearpage
+We claim that the image curve in $Q$ is fixed. Otherwise this one-parameter family sweeps a surface. On a general source $\PP^1$ the determinant of the differential of evaluation is a nonzero section of a line bundle of degree $-\deg u^* K_Q-2$. Hence there must be two poles and the evaluation is \'etale everywhere on this general source.
+
+If the two pole values on $E$ are not fixed by inversion, the images in $Q$ pass through a fixed point at infinity. This contradicts \'etaleness along a curve of marked points. If they are fixed by inversion, both poles map to the same blown-up point before the blowup. Each meets the exceptional divisor once by simplicity of the pole. Its image in $Q$ is a branch divisor, so the quotient rational curve has order of contact two with this fixed smooth divisor at the pole image. Indeed the two poles are exchanged and the map to the rational curve is unramified there. This also contradicts \'etaleness. The preimage of the divisor in the family would be reduced, with its moving marks transverse to general fibers by generic smoothness. This proves the claim.
+
+The image in $P$ is therefore also fixed, by finiteness after blowup and irreducibility. Its normalization $D$ is dominated by $X_0$ and maps nontrivially to $E$. If it had genus at least two there would be two independent one-forms on $X_0$ with zero wedge, contrary to $q=2$ and maximal Albanese dimension. Hence $D$ is elliptic. The map $F\to D$ has degree at most two by the pole count and the positive intersection of $D$ with $S$ as a parametrized curve. For $g(F)\ge2$ equality is necessary. There are two poles above one fixed point of $D$, exchanged by $\iota$.
+
+The two maps $F\to D$ and $F\to\PP^1$ have distinct involutions and give a birational map to a curve of bidegree $(2,2)$ on $D\times\PP^1$. Its arithmetic genus is three by adjunction. Genus three would imply smoothness, impossible since the two poles have the same images under both maps. Thus $g(F)=2$. Finally $X_0\to B\times D$ has degree two and factors through the Albanese surface by an isogeny. If the isogeny had degree two the surface would be birational to its Albanese. Its general connected fibers over $B$ would then be elliptic. The isogeny is therefore an isomorphism, proving \cref{th:double}.\hfill$\square$

@@ -1,0 +1,72 @@
+\topic{Residual points and moving lines}\label{sec:residual}
+Let $X=X_d\subset\PP^{n+1}$ be very general. We treat the ranges $n\ge4$, $d\ge2n$ and $n=3$, $d\ge7$. The objective of this and the next section is
+\begin{theorem}\label{th:irrhyp}
+In these ranges,
+\[
+                             U(X)=S(X)=I(X)=d-1 .
+\]
+\end{theorem}
+For $d\ge2n+2$ see \arx{1511.01359v2}{BDE, Theorem C, p.~4} and \arx{1803.07704v2}{Yang, Theorem B, p.~2}. We give the argument in the larger range. Projection from a point gives $I\le d-1$. To prove the lower bound assume there is an integral correspondence over $\PP^n$ with $k\le d-2$ general distinct points on $X$ and dominant evaluation. As in \cref{sec:prod}, this suffices for $U$.
+
+\subsection*{Small dependent sets}
+The trace of canonical forms gives a relation with all coefficients nonzero among evaluations at the $k$ points of degree $p=d-n-2$ forms in the ambient space. We say a set has the Cayley--Bacharach property in degree $p$ if a form of that degree cannot vanish on all but one of the points. It holds here and also for a general fiber of a covering pencil after slicing its family to dimension $n-1$. The following are the needed elementary forms of the small-set bounds. Compare \arx{1803.07704v2}{Yang, Theorem 2.3, p.~3}.
+\begin{enumerate}
+\item Such a nonempty set has at least $p+2$ points. For at most $2p+1$ points, $p\ge1$, it is collinear.
+\item At $2p+2$ points with $p\ge2$, it is collinear or is contained in a plane conic. In the noncollinear case that conic is unique. If reducible it consists of two distinct lines with exactly $p+1$ points on each and none at the vertex.
+\end{enumerate}
+The first lower bound uses products of hyperplanes. Removing a hypersurface of degree $a\le p$ from such a set leaves a set with the property in degree $p-a$, by multiplication. Thus in a noncollinear set of size at most $2p+2$ every line has at most $p+1$ points. Use a hyperplane through the line and avoiding the rest. Given one point $x$, group the others by their lines through $x$. For at most $2p$ others, each group has size at most $p$. Pair across groups by padding to $2p$ with dummy singleton groups, sorting and pairing opposite positions. Each pair can be covered by a hyperplane missing $x$, a contradiction.
+
+\clearpage
+With $2p+1$ others, if the span has dimension at least three choose a triple with independent directions from $x$, including representatives of all groups of size $p$. There are at most two such groups and their directions are independent. Pair the rest as before. The triple can also be covered by one hyperplane missing $x$, impossible. In the plane, if three points are collinear, the remaining at most $2p-1$ off that line are collinear by the first bound in degree $p-1$. Otherwise pass a conic through five. The residual set is empty for $p=2$ by the lower bound. For $p\ge3$ it has at most $2p-3$ points and hence is collinear, but would have at least $p$ points, a contradiction. Uniqueness follows by B\'ezout for a smooth conic and by the two sets of at least three points in the reducible case.
+
+Thus the correspondence has collinear fibers, except possibly if $d=2n$ and $k=d-2$. We handle the conics of that case separately.
+
+\subsection*{Spreading the data}
+Set $S=H^0(\PP^{n+1},\cO(d))$, $N=\dim S$, and let $\cX\subset\PP^{n+1}\times S$ be the universal hypersurface. Write
+\[
+ M(x)=\{G\in S:G(x)=0\},\qquad K_{\cX}=\cO_{\cX}(p).
+\]
+Here $M\subset T_{\cX}$ consists of variations of the equation with the point fixed. It is a vector bundle pulled back from the ambient projective space.
+
+For a configuration on a very general hypersurface we spread all the data over a smooth base \'etale over an open in $S$, allowing shrinking. We need the spread to retain the infinitesimal action of $\GL(n+2)$ on the equations and all the data. Here are details of this choice. Use a dominating finite-type parameter space, obtained by countability of graph families with the required properties. This includes the correspondence or family of pencils, any chosen residual component and its image. One can fix the degrees, dimensions and generic ranks after stratifying and passing to a generically finite cover. At a general equation the orbit map has injective differential, as already verified by the independent polynomials $x_i^{d-1}x_j$ at a Fermat equation. In the smooth parameter space choose a local algebraic slice mapping to a tangent complement to that orbit. Translate the slice by the full linear group. The product base now maps \'etale to $S$ near the chosen point. This gives the asserted tangent directions without requiring a moduli section with a global equivariance property.
+
+In particular, for a spread $\cZ\subset\cX$ of fiber dimension $j$, at a general point the map
+\[
+                     M(x)\longrightarrow T_{\cX}/T_{\cZ}
+\]
+is surjective by transitivity on $x$. All tangent calculations use the local \'etale identification of equation spaces. One may replace the spread by a smooth model, since the tangent calculations are at general points and regular forms restrict to any such model.
+
+\clearpage
+\subsection*{A strict bound for the residual locus}
+Consider either the correspondence over $\PP^n$ with collinear general fibers, or a family of degree-$k$ pencils with collinear general fibers and dominant evaluation on $X$. In the second setting take a general slice as above, so the base of the marked fibers is $T\times\PP^1$ of dimension $n$. In both cases the family of lines has dimension $n$, since the marked points cover $X$ and there are finitely many intersections per line. Over a smooth model of the base of marked fibers the universal line has a dominant evaluation to $\PP^{n+1}$: its image contains $X$ and contains points outside $X$.
+
+Remove the $k$ marked points on each line, leaving an effective residual cycle of degree $r=d-k$. Suppose an irreducible component of the residual incidence over the base has degree $l\le r$ and image $Z\subset X$ of dimension $j>0$. In the family setting suppose also that its points move as the pencil value varies. Then
+\begin{equation}\label{eq:strictres}
+                   l\ \ge\ d-2n+j+1\qquad (j<n).
+\end{equation}
+We give the proof since the extra one over the bound of \arx{1511.01359v2}{BDE, Proposition 3.8, p.~18} will matter.
+
+If $l=1$, a varying residual point gives a rational curve on $X$. There is none, by \arx{2602.13083v1}{Bastianelli--Pacienza, Theorem A, p.~2} for $n\ge4$, and for $n=3$, $d\ge7$ by BDE, Proposition 3.8. For $l\ge2$, spread $Z$ and the component as above. At a general point of the base of marked fibers, the $l$ branches into $\cZ$ are submersions. The trace of restrictions of regular $(N+j)$-forms on $\cX$ vanishes on the tuple of the ruling vector and $N+j-1$ general vectors. In the correspondence case the whole trace vanishes since the parameter fibers are $\PP^n$. In the pencil case use \eqref{eq:trace} over the combined parameters, which include the equation. The ruling vector maps nontrivially on each branch by the movement assumption. Thus every branch contributes a nonzero Jacobian factor on a general such tuple. The residual points are distinct at the general parameter since we use a reduced component in characteristic zero.
+
+Put $a=n-j>0$, $b=p-a=d-2n+j-2$. If $l\le b+2$ then $b\ge0$. Contract $a$ sections of $M(1)$ into $K_{\cX}$, using the identification of $(N+j)$-forms with $\wedge^a T_{\cX}\otimes K_{\cX}$. More explicitly, wedge the sections and multiply by any homogeneous form of degree $b$ to get the required twist $p$.
+
+\clearpage
+At each residual point $x_i$, the determinant of the evaluations in the normal quotient defines, up to a nonzero scalar, a nonzero alternating functional $v_i$ on $H^0(M(1))$. It is nonzero by the surjection above and global generation. The trace just proved reads, in local trivializations,
+\[
+                  \sum_{i=1}^l c_i\,P(x_i)v_i=0,\qquad
+                   c_i\ne0,\quad \deg P=b .
+\]
+For $l\le b+1$, separating the points gives a contradiction. At $l=b+2$, the collinear evaluations of degree $b$ have just one relation, so all $v_i$ are proportional. This forces the quotient at $x_i$ to kill all equations vanishing along the marked line $\ell$.
+
+Indeed write a generator of the latter space as $L G$ with $L$ linear vanishing along $\ell$ and $G$ of degree $d-1$. For a linear form $H$ vanishing at a different $x_j$ and nonzero at $x_i$, the section
+\[
+                     z\longmapsto H(z)LG-L(z)HG
+\]
+of $M(1)$ vanishes at $x_j$ and takes the value $H(x_i)LG$ at $x_i$. Proportionality annihilates its wedge with any other $a-1$ sections at $x_i$, proving the assertion. The same sections span $M(1)$ at every point by the linear generators of its ideal.
+
+Through a general point of $Z$ there is a positive-dimensional family of these lines, since $j<n$ and the line map is generically finite on the parameter space. For two different lines through that point the spaces of degree-$d$ equations vanishing on them sum to $M(x_i)$, already by linear forms. This contradicts the nonzero normal quotient. We have proved \eqref{eq:strictres}. For $j=n$ the ordinary canonical trace gives $l\ge p+2=d-n$ by the same separation argument.
+
+\subsection*{Concluding the collinear case}
+The relative canonical divisor of the evaluation from the universal family of lines has degree $n$ on each ruling line. Its multiplicity along the indicated component is at least $n-j$, by wedging differentials of $n+1-j$ parameters vanishing on $Z$. Hence $l(n-j)\le n$. But $l\le r\le b_n$ by \cref{th:hyp}. For $n\ge4$ we have $b_n<n$, excluding $j=n$ and $n-1$ by the bounds above. For $n=3$, $d\ge7$, the extra unit in $d-2n$ gives the same exclusions. For $1\le j\le n-2$ we have $(j+1)(n-j)>n$. Thus no residual component moves.
+
+For the correspondence, the residual cycle is fixed. Two different points would fix the line. A single point of multiplicity $r\ge2$ confines the lines to its tangent hyperplane, impossible. For pencils the same reasoning on a general member gives a single center, fixed along the pencil, of contact order at least $r$. Here it can vary between members.

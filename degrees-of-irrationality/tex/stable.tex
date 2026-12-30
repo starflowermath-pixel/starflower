@@ -1,0 +1,100 @@
+\topic{When stabilization preserves the degree on surfaces}\label{sec:stable}
+\begin{theorem}\label{th:stable}
+For every smooth projective complex surface $X$,
+\[
+                      T(X)=S(X)\quad\Longrightarrow\quad I(X)=S(X).
+\]
+Equivalently, if adjoining projective spaces lowers the degree of irrationality, then $T(X)<S(X)<I(X)$.
+\end{theorem}
+
+We will use two elementary facts on families of curves on a surface. A family means a family of distinct integral images, for instance in the Chow variety, with the general normalizations understood.
+\begin{enumerate}
+\item A covering family of dimension at least two connects two general points. Indeed through a general first point there are then infinitely many distinct curves, covering the surface by dimension. Thus a covering family of curves of gonality $<T$ has dimension one, and through a general point there are only finitely many such curves from that family.
+\item A rationally varying cycle of degree $s$ on an integral curve of positive geometric genus has constant Abel class on the normalization. Here rational variation includes variation over any unirational parameter. Work on the open set of smooth marks. If the cycle moves this gives gonality at most $s$.
+\end{enumerate}
+
+\subsection*{The family of inverse cycles}
+Let $k=S(X)=T(X)$ and take a generically finite rational map
+\[
+                    X\times\PP^a\rat\PP^{a+2}
+\]
+of degree $k$. Project the inverse cycles to $X$. The number of distinct points must be $k$, since otherwise slicing on the target as in \cref{sec:maps} gives $U(X)<k$. Denote the image in $\sym^k X$ by $A$, taking closure, and write $m=\dim A$. The variety $A$ is unirational and the incidence of one mark is integral on a dense open, finite over $A$, dominant over $X$. Its general fiber over $x\in X$ is irreducible and unirational. Indeed the map
+\[
+                   (x,t)\longmapsto (x,\text{cycle over the image of }(x,t))
+\]
+dominates the incidence over $X$, so the general fiber is dominated by $\PP^a$.
+
+If $m=2$ the descent argument of \cref{sec:alb} gives $I(X)=k$, since $A$ is then rational by Castelnuovo. Suppose $m\ge3$. We will first remove groups of marks which move together.
+
+\clearpage
+\subsection*{Grouping marks with the same kernel}
+Locally order the $k$ points at a general $b\in A$, with evaluation maps $x_i$ of rank two. Group the indices by equality of $\ker d x_i\subset T_bA$. This partition is algebraic on an open of the ordering cover and invariant under monodromy. Its classes have a common size $w$, by transitivity. For $i,j$ in the same class the image of the pair of evaluations has dimension two by generic smoothness. Thus for given general $x_i$ the possible $x_j$ in its class have only finitely many values. By irreducibility of the general incidence fiber, the class as an unordered set is determined rationally by $x_i$ alone. Indeed the map from the incidence to classes is rational by the intrinsic definition, and is constant on general fibers over $X$.
+
+Let $Y$ be a smooth model of the image of $X$ in $\sym^w X$ so obtained. Then
+\[
+                         X\rat Y\quad\text{has degree }w.
+\]
+Every point of a general class determines the same class and no other point can determine it since it contains the determining point. Write $r=k/w$. We have a family of $r$-point cycles on $Y$ parametrized birationally by $A$, as the classes recover the original cycle. The incidence of one new mark is still integral. Its general fiber over $Y$ is irreducible and unirational, since for a given class the cycles containing it are the cycles containing any one of its points. More explicitly over a dense open of $A$ the incidence of old marks is the pullback of the incidence of new marks by $X\rat Y$, with every class having $w$ distinct points. The property of the general fibers follows by this finite base change, or directly from the parametrization above.
+
+By \cref{th:maps}, $T(Y)\ge k/w=r$, and $U(Y)\le r$ by slicing on the original target. It suffices to prove $I(Y)\le r$. If $Y$ is uniruled this holds by the ruled surface formula. We take $Y$ minimal and nonuniruled. For the new evaluations $y_i$ at $b$ the kernels $K_i=\ker d y_i$ are now distinct, since $X\rat Y$ is generically \'etale. Their intersection is zero. In particular $r\ge2$.
+
+\clearpage
+\subsection*{Fixing one mark}
+Fix a general $y_i=y$. On the unirational fiber of its incidence the other $r-1$ points move in a rationally parametrized cycle. Each other mark moves nontrivially since $K_i\ne K_j$. On a general line in a projective parametrization the moving points describe curves of gonality at most $r-1$, by taking components of the marked incidence over the line. These curves as $y$ and the line vary belong to finitely many covering families. In making this statement we need only dense opens. Use the old parametrization by $x,t$, let $x$ vary and take general lines in $t$. The images of the components vary algebraically after finite changes to label components and shrinking the parameter. Every branch at a general parameter dominates $Y$ as all the data vary.
+
+Since $T(Y)\ge r$, each such family is one-dimensional. For fixed general $y$, each partner therefore moves along just a curve even when the whole incidence fiber is used. Indeed if a partner moved in two dimensions, the variable lines through a general parameter would give infinitely many tangent directions at its general image, impossible by the finiteness in the first elementary fact. Thus the joint rank of $y_i,y_j$ for $i\ne j$ is three. The curves just obtained have positive geometric genus, since $Y$ is not uniruled.
+
+Put $E_i=K_i^\perp\subset T_b^*A$. These are distinct two-spaces spanning $T_b^*A$, meeting pairwise in lines. There are two possibilities.
+\begin{itemize}
+\item They share a common line.
+\item $m=3$ and the points $[K_i]\in\PP(T_bA)$ are not collinear.
+\end{itemize}
+In fact if some $E_3$ omits $E_1\cap E_2$, it lies in $E_1+E_2$ by the two intersections. A further two-space outside that three-space would have to meet all three in a common line.
+
+\subsection*{The common line case}
+For any fixed $i$, all velocities $d y_i(K_j)$, $j\ne i$, have the same direction, annihilated by the common cotangent line under $d y_i^*$. These are tangents to the curves just constructed, by fixing the other mark. Over a general $y_i$, the direction has finitely many choices and thus is constant on the irreducible incidence fiber. It gives a rational line field on $Y$.
+
+\clearpage
+All our covering curves are tangent to this field at their general points. By local uniqueness of an integral germ, just one such curve passes through a general point. Their parameter therefore gives a rational fibration $Y\rat B$ over a curve with these integral general fibers. One can use the Chow family since its one-point incidence is birational to $Y$. Resolve the fibration for the discussion of fibers.
+
+In a general cycle the $r$ marks project to $\delta$ distinct base points with the same number $s$ of marks over each, $s\delta=r$. This is by transitivity. The $\delta$-point cycle on $B$ is parametrized by the unirational $A$ and moves, hence $\gon(B)\le\delta$. With one mark fixed the projected base points are constant because all other marks move in fibers and the incidence fiber is irreducible. We must have $s\ge2$. Otherwise each other mark, distinguished by its fixed base point, would move rationally in a positive-genus curve.
+
+Let $F$ be a general fiber of $Y\rat B$. For a fixed general $y\in F$, the Abel class of the $s$ marks on this fiber is constant on the incidence over $y$. It is therefore a rational function of $y$ with values in $\Pic^s F$. But other marks on $F$ vary over a dense subset of $F$ as the cycle varies with $y$ fixed, and each gives the same class. Hence the class is constant along $F$. This argument is algebraic over the base by using the relative Picard scheme on the smooth open. In particular the class is defined over $\CC(B)$ on the generic fiber, and has a system of dimension at least one.
+
+It is represented by an actual line bundle over $\CC(B)$ since its descent obstruction is in the Brauer group of that field, zero by \href{https://stacks.math.columbia.edu/tag/03RD}{Tsen's theorem}. Thus there is a pencil over this field of degree at most $s$. Using it together with a gonal pencil on $B$ proves
+\[
+                          I(Y)\le s\gon(B)\le r .
+\]
+This handles the first case. The relative Abel argument works equally for genus-one fibers without a chosen section.
+
+\clearpage
+\subsection*{The plane of kernels}
+Suppose now $m=3$ with points $p_i=[K_i]$ not collinear. For fixed general $y_i$ the parameter of cycles through it is an irreducible rational curve on normalization. Each direction $d y_i(K_j)$ is constant along a local branch over this curve since it takes only finitely many values. Two indices $j,l\ne i$ give the same direction precisely when $p_i,p_j,p_l$ are collinear.
+
+Thus for each line through $p_i$ determined by these points, the other marks on it form a monodromy-invariant subcycle over this rational curve of parameters. No line can have just two points. Its sole partner would move rationally in a positive-genus curve. For a line with precisely three points $p_i,p_j,p_l$, the other two marks must vary on the same curve $C$ in $Y$, since otherwise the two curves would distinguish them. They form a moving pair with constant Abel class on its normalization.
+
+In fact all three pairs on such a line move on the same curve when their complementary mark is fixed. To see this, keep $y_i$ fixed. The curve for the pair $y_i,y_l$ obtained by fixing $y_j$ belongs to one of our one-dimensional families and passes through $y_i$. It is therefore fixed locally as $y_j$ varies. Since $y_l$ moves, this curve must be $C$. The third choice gives the same conclusion. In particular $C$ contains $y_i$ too. Its geometric genus is one. Otherwise all three pairs of distinct points would be conjugate under the unique hyperelliptic involution, which is impossible.
+
+There are many of these triples. Write $t_j$ for the number of determined lines with precisely $j$ points. A line containing $r-1$ would give ordinary lines from the remaining point. Hence by duality and \href{https://hirzebruch.mpim-bonn.mpg.de/id/eprint/244/1/hirzebrucharr.pdf}{Hirzebruch's line inequality, \S3.1, (3), p.~132},
+\[
+                   t_3=t_2+t_3\ \ge\ r+\sum_{j\ge5}(j-4)t_j .
+\]
+Thus some $p_i$ is on at least three of the triples, and $r\ge7$. They give curves with distinct tangents at a general point of $Y$ since their directions are $d y_i(K_j)$.
+
+\clearpage
+\subsection*{A bound from the elliptic curves}
+Take an irreducible family of elliptic curves produced by triples, and a smooth projective model $P:\mathcal E\to D$ of its normalized universal family with generically finite evaluation $\nu:\mathcal E\to Y$. Let $e$ be its degree. Then
+\[
+                              2e\le r-1 .
+\]
+Indeed, over a fixed general $y_i$, the triples containing that mark give at most $(r-1)/2$ curves. Their unordered collection is constant as the cycle varies over $y_i$, since all of them belong to a finite set there and the parameter is irreducible. Every general occurrence of a point on a member of the chosen family is obtained this way. The image of the construction of $(y_i,C)$ has dimension two since $y_i$ dominates $Y$, so is dense in the universal curve. It may be necessary to use a component of the choices of triple, which does not affect this dimension argument.
+
+For a general fiber $E$ of $P$,
+\[
+                    0=K_{\mathcal E}E=K_Y\nu_*E+R_\nu E ,
+\]
+with both terms nonnegative by nefness on the minimal model and effectivity of ramification. Thus the ramification divisor is vertical, and every pluricanonical map of $Y$ is constant along the general member. Since we have such curves in two different directions at a general point, $\kappa(Y)=0$.
+
+If $Y$ is abelian or bielliptic, it is dominated by an abelian surface, so $T(Y)\le2$ by \cref{sec:av}. In the remaining cases by surface classification $Y$ is K3 or Enriques. There is a rational curve $R\subset Y$ meeting the general member. Indeed an ample class on a K3 surface can be represented by a sum of rational curves by Bogomolov--Mumford, see \href{https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf}{Huybrechts, Chapter 13, Corollary 1.5, p.~263}. For Enriques surfaces push such a sum down from the K3 cover.
+
+A component of $\nu^{-1}R$ dominates $D$ and must also dominate $R$, since a contracted curve would be in the vertical ramification. Its normalization $D'$ therefore has gonality at most $e$. After base change to $D'$ the elliptic family has a section, so admits a relative degree-two map to $D'\times\PP^1$. This base change dominates $Y$, giving $T(Y)\le2e<r$. This contradiction finishes \cref{th:stable}.\hfill$\square$

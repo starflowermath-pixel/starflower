@@ -1,0 +1,85 @@
+\topic{The second use of a variation}\label{sec:quartictrace}
+Write $X_*=\sum[x_i]$ on $B$, and use additive notation for line bundles. Choose a section $E$ with divisor $X_*$. Since the marked intersections are transverse, we may write
+\[
+                     F(\phi)=E R,\qquad R(x_i)\ne0 ,
+\]
+with $R$ a section of $4L-X_*$. There is a unique divisor
+\[
+              \Sigma\in|X_*-L|,\qquad \deg\Sigma=g .
+\]
+To see this, the rank of evaluation on $X_*$ of $K_B+L$ equals $\dim W=k-1$ by \eqref{eq:netmult}. The cokernel is dual to $H^0(X_*-L)$ by the evaluation sequence and Serre duality. This gives $h^0(\Sigma)=1$, and $h^1(\Sigma)=0$ by degree. Both the class of $X_*$ and $L$ stay fixed over the parameter plane by the Picard map. Therefore $\Sigma$ is fixed and misses the general $X_*$ since every branch dominates $B$.
+
+\subsection*{Residues at the selected intersections}
+We will use the following two identities at the selected points, after choosing a scalar for a section $\sigma$ of divisor $\Sigma$:
+\begin{equation}\label{eq:resnettwo}
+      C_0(\phi)|_{X_*}=(R\sigma)|_{X_*},\qquad
+       (H_i\wedge Z)|_{X_*}=(R\alpha_i)|_{X_*},\quad i=1,2.
+\end{equation}
+In the second identity vary $B$ at a general point $p$ by the Schiffer deformation of \cref{le:schiffer} while keeping $D$ fixed and $s$ unchanged. The vector $Z$ is the displacement of the map $\phi$ in the exterior trivialization, a meromorphic section of $\phi^*T_{\PP^2}$ with a simple pole at $p$ with principal vector proportional to $\phi'(p)$. Here $\alpha_i\in H^0(\Sigma+p)$, viewed as a section of $\cO_B(\Sigma)$ with at most a simple pole at $p$. A lift of the deformation may be chosen locally independent of $s$ on a general open of the parameter plane.
+
+\clearpage
+To verify \eqref{eq:resnettwo}, work near each point in affine plane coordinates $(u,v)$, using $u$ as parameter on $D$ with $F_v\ne0$. The canonical forms there are $l\,du/F_v$ with $l$ linear in homogeneous coordinates. If $x$ is a parameter on $B$, the two branch derivatives in a direction giving displacement $H$ of $\phi$ solve
+\[
+        \phi'(x)\,\dot x-(1,-F_u/F_v)\dot u=-H .
+\]
+The determinant of the matrix on the left is $(F\circ\phi)'/F_v$. For two parameters with displacements $H,H'$ the trace of $\omega\wedge l\,du/F_v$ therefore sums the values
+\[
+              \frac{\omega(x_i) l(\phi(x_i))\,(H\wedge H')(x_i)}
+                            { E'(x_i) R(x_i)} ,
+\]
+in the corresponding local frames, using the coefficient of $\omega$ in $dx$. This calculation uses the usual determinant identification $\det T_{\PP^2}=\cO(3)$ and the same frames for the linear and quartic forms.
+
+With $H_1,H_2$ the sum vanishes for all $\omega$. With $H_i,Z$ it vanishes for every $\omega$ vanishing at $p$, by the mixed trace rule and the exterior lift. Here we need
+\[
+                   H^0(K_B-p)H^0(L)=H^0(K_B+L-p).
+\]
+Indeed multiplication without $-p$ is onto. At $p$ the kernel relations between the three sections of $L$ span the two-dimensional kernel of evaluation of their values. Use the Koszul relations times a section of $K_B-L$ nonzero at the general $p$, available since $t>0$. Thus any presentation of a section vanishing at $p$ can be corrected to have each coefficient vanish there.
+
+By residue duality the tuples annihilating the evaluations of $K_B+L$ with denominator $E'$ are precisely restrictions of sections of $X_*-L$. For $K_B+L-p$ use $X_*-L+p$ instead. Indeed the global residue theorem gives the annihilation and the evaluation sequence gives the converse by dimension. This proves both identities. The first requires a nonzero scalar, since $C_0$ is nonvanishing at the selected points.
+
+\clearpage
+\subsection*{Restricting at the fixed divisor}
+Use $\mathcal E=\phi^*T_{\PP^2}(-1)$, with the twist taken on the plane. We get an identity on $B$
+\begin{equation}\label{eq:meromorphicZ}
+             \alpha_1 H_2-\alpha_2 H_1=\sigma Z+ E w,
+                          \qquad w\in\CC^3 .
+\end{equation}
+Indeed, by \eqref{eq:resnettwo} and the two-dimensional determinant identity, the difference on the left after subtracting $\sigma Z$ vanishes on $X_*$. Divide by $E$ to obtain a section of $\mathcal E(p)$. Every such section comes from a constant vector. Use the pulled-back Euler sequence
+\[
+                  0\to\cO_B(-L)\to\cO_B^3\to\mathcal E\to0
+\]
+twisted by $p$. The dual of the induced map on first cohomology of the first two terms is the multiplication just proved surjective, and $h^0(p)=1$. This proves the identity.
+
+Choose a meromorphic section $\widetilde\alpha_p$ of $\cO(\Sigma)$ with a single simple pole at $p$. It exists since $h^1(\Sigma)=0$, and is unique up to scaling and addition of a multiple of $\sigma$. In particular modulo the multiples of $\sigma$, both $\alpha_i$ are constant multiples of this same section. Taking principal parts in \eqref{eq:meromorphicZ}, the combination of the two fields given by these constants is precisely $H(p)$ up to nonzero scaling, since its value at $\phi(p)$ is proportional to $\phi'(p)$. Restricting the identity to the entire scheme $\Sigma$ yields
+\begin{equation}\label{eq:restrictfields}
+       \widetilde\alpha_p|_\Sigma\cdot H(p)|_\Sigma
+                      \ \in\ (E\cdot\CC^3)|_\Sigma .
+\end{equation}
+The right side is a fixed space of dimension at most three for the chosen $s$.
+
+In the $g$-dimensional space $H^0(\cO_\Sigma(\Sigma))$ the projective points $\widetilde\alpha_p|_\Sigma$ are the canonical evaluations of $B$. Indeed the connecting map for
+$0\to\cO_B\to\cO_B(\Sigma)\to\cO_\Sigma(\Sigma)\to0$
+is an isomorphism onto $H^1(\cO_B)$ since $h^0(\Sigma)=1$, $h^1(\Sigma)=0$.
+
+\clearpage
+The principal parts at $\Sigma$ of $\widetilde\alpha_p/\sigma$ have class opposite to the principal part at $p$. Pairing with a canonical form gives its value at $p$ up to scalar. In particular $\widetilde\alpha_p$ is a unit along all of $\Sigma$ for general $p$, since the evaluations span.
+
+As $p$ varies, the tensors in \eqref{eq:restrictfields} before multiplication span a space of codimension at most one in
+\[
+                      H^0(\cO_\Sigma(\Sigma))\otimes\langle H_1,H_2\rangle.
+\]
+Indeed the annihilator is the kernel of multiplication of canonical forms with the pencil of directions on $B$. By the pencil sequence it has dimension $h^0(K_B-A)\le1$ as proved in \cref{sec:quarticprod}.
+
+\step{The two fields vanish on $\Sigma$} Write $J\subseteq\Sigma$ for their common zero scheme on $\Sigma$, of length $j$. The image of the entire tensor product under multiplication has dimension at least $g-j$. A general combination of the fields has this same zero scheme on the finite divisor $\Sigma$, and multiplication by it has rank $g-j$ by computation in each local ring $\CC[z]/(z^l)$.
+
+If $j=0$, \eqref{eq:restrictfields} implies $g-1\le3$, impossible. If $j>0$ the constant vectors on the right side must vanish as sections of $\mathcal E$ on $J$, because $E$ is a unit there. This leaves at most one dimension by the Euler sequence at a point. Consequently
+\[
+                               g-j-1\le1,\qquad j\ge g-2>2 .
+\]
+But a nonzero constant vector vanishes on the scheme-theoretic inverse image of just one plane point, of length at most two by \eqref{eq:fiblen}. Hence the constant vector on the right is zero. Since $\widetilde\alpha_p$ is a unit along $\Sigma$, and $H(p)$ varies over the pencil, both fields vanish on $\Sigma$ as asserted.
+
+In particular $w=0$ in \eqref{eq:meromorphicZ}, and we have shown for the Schiffer displacement
+\begin{equation}\label{eq:motionZ}
+      Z=h_p H_p+H_0,\qquad h_p=\widetilde\alpha_p/\sigma ,
+\end{equation}
+where $H_p$ is a nonzero representative of $H(p)$ and $H_0$ is in the same two-dimensional space of fields. The poles of $h_p$ along $\Sigma$ have exactly the multiplicities of $\Sigma$.

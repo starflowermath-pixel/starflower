@@ -1,0 +1,74 @@
+\topic{A restriction on cubic specialization}\label{sec:cubic}
+We analyze the possible jump from three to four more closely. The argument uses a plane of divisors on an elliptic curve. It requires the elliptic projection in the special fiber to deform. This is automatic when $q=1$.
+
+\begin{theorem}\label{th:cubic}
+Suppose $I_{\rm vg}=3$ in a smooth projective family of surfaces with $q(X_0)=1$. If $I_0>3$, the Albanese morphism of $X_0$ is a fibration with general fiber of genus one. In particular $I_0\le3$ if $X_0$ is of general type.
+\end{theorem}
+
+Write $B$ for the elliptic curve in \cref{th:special}. A uniruled surface with $q=1$ is ruled over an elliptic curve and has $I=2$. Thus in the putative jump the degree-two map to $B\times\PP^1$ has geometrically integral general fiber over $B$. Otherwise its Stein factor over $B$ has degree two and the surface is ruled over that cover. The morphism $\pi:X_0\to B$ therefore identifies $B$ with the Albanese curve, up to translation. Indeed the induced isogeny from the one-dimensional Albanese must have degree one by connectedness of the fibers.
+
+Over the base DVR we have the relative Albanese morphism to an elliptic scheme $\mathcal B$. Project the inverse triples of the generic plane map to $\mathcal B$. Their sum is fixed, so this gives a rational map $\Psi$ from the relative plane to a relative plane of degree-three divisors on $\mathcal B$. The latter is the projective bundle of the linear system with the prescribed Abel class, which extends over the base. Over the restricted valuation $w$ of \cref{th:special} the reduced map takes the form
+\begin{equation}\label{eq:delt}
+                   (b,u)\longmapsto 2[b]+[c-2b].
+\end{equation}
+Its image is the discriminant $\Delta$ in the special plane of divisors. This is the dual sextic of the smooth plane cubic embedded by the degree-three system. Equivalently, the pencil of divisors containing a general point $b$ meets it with multiplicity two at \eqref{eq:delt} and simply at the four solutions $z$ of $2z=c-b$. This follows also by identifying the two nearby roots using their sum and squared difference.
+
+We now show that the discriminant pulled back by $\Psi$ has order at most four in a suitable transverse direction on a rational component. The issue is that the ruled component representing $w$ itself maps entirely into $\Delta$.
+
+\clearpage
+\subsection*{The last rational component}
+In the blowup procedure in \cref{sec:family} the first center of positive geometric genus is a curve $C$ on a smooth rational component $Y$. Such a center must occur since $w$ has nonrational ruled residue field. Work generically along centers. As $w(t)=1$, its center at every stage lies generically on just one vertical component, of multiplicity one, away from crossings.
+
+After blowing up $C$, any further center before the divisor realizing $w$ is another curve dominant over $C$. Indeed it must dominate $C$ and the field $\CC(C)$ embeds in $\CC(B)(u)$, thus in $\CC(B)$ since there are no rational curves in $C$. At this stage the degree of $B\to C$ could in principle exceed one. We next show that $\Psi$ is regular at the generic point of $C$, and that $B\to C$ has degree one.
+
+Resolve $\Psi$ over this generic point together with the extraction of $w$. The exceptional fiber here is a connected tree of geometrically rational curves after passing to an algebraic closure of $\CC(C)$, by successive point blowups on the two-dimensional regular local scheme. The corresponding exceptional surfaces are ruled over curves finite over $C$. We claim that on every such surface the reduced $\Psi$ is constant along the ruling.
+
+For this, take all extensions of its divisorial valuation to the cubic field and specialize the inverse cycle as in \cref{sec:family}. Any extension other than the divisor $X_0$ is exceptional over the smooth original family and has a ruled surface as residue. This follows by the same center blowup argument, now on the original smooth threefold. The two maps of that surface to $C$ and to $B$ factor through its ruling base because both curves have positive genus. Thus its $B$-values are algebraic over $\CC(C)$. For the extension given by $X_0$ the values have this property by \eqref{eq:delt}. The distinct points in the resulting effective cycle have only finitely many possible values over a given general point of $C$. This proves constancy on each exceptional curve. Connectedness makes these constants agree.
+
+By the graph criterion for rational maps from normal varieties the map $\Psi$ is regular at the generic point of $C$: the graph projection there is proper and quasi-finite, hence finite and birational. In view of \eqref{eq:delt}, $b$ is recovered from the double point, so $\CC(B)=\CC(C)$. In particular each successive center over $C$ is birational to it, as claimed. Resolve the induced rational map on $Y$ away from the generic point of $C$ and retain the notation $Y,C$. We have a morphism
+\[
+                h:Y\longrightarrow |L|\simeq\PP^2
+\]
+from a smooth rational surface with $C$ mapping birationally onto $\Delta$. It is dominant since a rational surface cannot dominate the normalization of $\Delta$.
+
+\clearpage
+\subsection*{A plane calculation}
+Write $H=h^*\cO(1)$, $N=H^2$, and let $C_j$ be the components over $\Delta$ dominating it, with multiplicities $m_j$ in $h^*\Delta$ and degrees $a_j$ over $\Delta$. Include $C$ in this list. We have
+\[
+                     \sum_j m_j a_j=N,\qquad H C_j=6a_j .
+\]
+For general $b\in B$, write $D_b=h^{-1}(\ell_b)$ where $\ell_b$ is the line of divisors containing $b$. All components of the reduced general $D_b$ are rational. To see this, consider the incidence $\{(y,b): b\in h(y)\}$, finite flat of degree three over $Y$. Each component is dominated by a residue surface over $Y$ from the cubic extension. Indeed the three points in a generic divisor $h(y)$ are distinct, and specialization of the cubic supplies them all. These residue surfaces are ruled, as $Y$ does not represent $w$. The map of each to $B$ is nonconstant by dominance of $h$ and factors through its ruling base. General fibers are unions of rational curves. Projecting these fibers gives the assertion about $D_b$.
+
+At a general point of $C_j$ the map has local form $(x,y)\mapsto(x,y^{m_j})$ in coordinates straightening $\Delta$. The line $\ell_b$ has contact exactly two at its unique point of tangency. Thus each of the $a_j$ inverse points there contributes $\lfloor m_j/2\rfloor$ to the sum of delta invariants, by the local equation $y^{m_j}=x^2$ up to a unit. There are no other singularities for general $b$. Indeed the lines avoid the finitely many images of contracted curves and of exceptional points of the branch curves. They are transverse to all other branch curves, since a curve tangent to this full family of lines would be $\Delta$ by duality. This also proves reducedness.
+
+Let $l\ge1$ count the irreducible components and set $A=\sum_{m_j\ {\rm odd}}a_j$. Adjunction and the genus formula give
+\[
+   1+(N+K_YH)/2=p_a(D_b)=1-l+\sum_j \lfloor m_j/2\rfloor a_j,
+                    \qquad -K_YH=A+2l.
+\]
+Now $K_Y+C$ is effective, since $p_a(C)\ge1$ and $H^1(K_Y)=0$ by rationality. Hence $A+2l\le CH=6$. On the other hand the ramification divisor of $h$ gives
+\[
+       3N-A-2l=(K_Y+3H)H\ \ge\ 6\sum_j (m_j-1)a_j .
+\]
+
+\clearpage
+Combining the inequalities gives
+\[
+  2\sum_{m_j=1}a_j\ \ge\
+     2l+\sum_{m_j\ge3}\big(3m_j-6+\mathbf 1_{m_j\ {\rm odd}}\big)a_j,
+             \qquad \sum_{m_j=1}a_j\le A\le 4 .
+\]
+No $m_j$ can be at least five. Moreover if any $m_j$ is three or four, then $l=1$, that component is unique with $m_j\ge3$, its $a_j$ is one, and both preceding geometric inequalities are equalities.
+
+\subsection*{The quadratic residue extension}
+Return to the generic point of the first positive-genus center $C$. Take local parameters $(t,z)$ in the two-dimensional regular local ring there, $t$ from the base. Its completion can be written $K[[t,z]]$, $K=\CC(C)=\CC(B)$. Let $\delta$ be the pullback by $\Psi$ of a local discriminant equation. It is regular and $\delta(0,z)$ vanishes to order $m=m_C\le4$.
+
+In extracting $w$ by blowing up $C$ and further centers over it, $t$ stays a uniformizer. Each further center is rational over $K$, since $K$ is relatively algebraically closed in $K(u)$. Thus for some $r\ge1$ and $c_i\in K$ the valuation is obtained by substituting
+\[
+                  z=c_1t+\cdots+c_{r-1}t^{r-1}+t^r u
+\]
+and taking $t$-order, with $u$ transcendental over $K$. This is the successive $t$-chart description of point blowups. The leading coefficient $P(u)$ of $\delta$ is a polynomial over $K$ of degree at most $m$. Indeed the coefficient of $u^m$ at order $rm$ is the nonzero leading coefficient of $\delta(0,z)$ and all higher powers have strictly higher order.
+
+The generic projected triple has distinct points since $h$ dominates. It generates the cubic extension as a marked point of the divisor, because the three sheets are distinguished. Over the completion at $w$ the cubic algebra splits into a linear and an unramified quadratic factor, by residue degrees one and two and $w(t)=1$. The discriminant square class thus cuts out precisely the unramified quadratic extension. Here the local discriminant equation represents that square class: in a local coordinate separating the single point and unramified at the double point it is the squared product of differences, up to a square from change of basis in the finite flat cubic algebra. We choose this determinant as the local equation.
+
+Consequently $\CC(X_0)=K(u)(\sqrt{P(u)})$. Its geometric generic fiber over $B$ is a connected double cover of the line with at most four branch points, counting infinity. Riemann--Hurwitz bounds its genus by one. Genus zero would make the surface uniruled, already excluded. A genus-one fibration precludes general type, proving \cref{th:cubic}.\hfill$\square$

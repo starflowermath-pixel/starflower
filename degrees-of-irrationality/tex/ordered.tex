@@ -1,0 +1,176 @@
+\topic{Ordered triples and the last surface case}\label{sec:ordered}
+\begin{theorem}\label{th:three}
+In any smooth projective family of connected complex surfaces over a smooth connected curve,
+\[
+                     I_{\rm vg}\le3\quad\Longrightarrow\quad I_0\le I_{\rm vg}.
+\]
+\end{theorem}
+The lower degrees follow from \cref{th:special}. A counterexample for degree three must satisfy \cref{th:q2}. We use analytic neighborhoods of the marked base point, retaining the given algebraic cubic map over the punctured base after finite base change.
+
+\subsection*{Genus one}
+If the general fiber of $\pi$ has genus one, base change by $b\mapsto c-2b$ supplies a section by $s$. After translating it to the origin the Albanese maps on the fibers are isogenies to the fixed elliptic kernel $E$ of constant degree. This makes the base-changed fibration birational to a product of two elliptic curves. Indeed over a connected open the marked isogenies are constant up to unique isomorphism. Analytically they correspond to sublattices of fixed finite index, and algebraically the same conclusion follows by choosing the kernel of the dual isogeny in the constant torsion group. The deck transformations of the base change act by translations on the product. On the second factor their change after projection to $E$ is the constant difference of the two translates of $\alpha s$, and a lift of this difference through the isogeny is constant.
+
+The surface is therefore birational to an abelian surface. Its Albanese map has degree one and so do nearby Albanese maps by topological invariance of degree in smooth proper families. The result for abelian surfaces in \cref{sec:av} excludes the jump. A relative polarization on the Albanese surfaces is available locally, for example by the relative Lefschetz pairing of an ample class.
+
+\subsection*{The double-cover model}
+We may now use \cref{th:double}. Write the product Albanese as $A_0=B\times E$, renaming the second elliptic factor. Use $D$ for the normalization of the bisection, with the map $\nu:D\to B$ an isogeny of degree two and $\ker\nu=\{0,\eta\}$. Put the bisection above $B\times\{0\}$. The involution $\iota$ on the genus-two fibers induces inversion on $E$, since it exchanges the two points over zero and a rational curve maps constantly to $E$.
+
+\clearpage
+The residual $s$ takes values on this bisection. In fact on $Y$ the three marks lift to the single curve given by the map from $B'$ in \cref{sec:torsor}, which is $D$ by the two poles. Thus the common Albanese sum has second coordinate zero. Over $w$ the varying pair has opposite second coordinates, so $\alpha s(b)=(c-2b,0)$. Since the general Albanese fiber over the horizontal elliptic curve consists of the two points on the bisection, $s$ lifts to $D$, and we denote the lift by $s$ as well. Thus
+\[
+                          \nu s(b)=c-2b .
+\]
+
+Let $S_0\to A_0$ be the finite normal Albanese model. It is a double cover given by a section of $L^2$, with $L$ of degree one on the $E$ fibers by Riemann--Hurwitz. The branch pair on such a fiber is interchanged by inversion, or consists of two fixed points. In fact it has class $2[0]$. To see this, the six fixed points of the hyperelliptic involution lie over $E[2]$. None lies over zero. Each of the other three fibers must thus have two distinct fixed points, leaving no fixed branch point. It follows that the branch is the pullback under $E\to E/\{\pm1\}$ of the graph of a morphism $B\to\PP^1$, with possibly some reduced vertical fibers added. Here the graph describes just the horizontal part, first over general $b$ and then by closure. By the see-saw principle $L^2$ is an exterior product and $c_1(L)$ has no mixed part. Put $m=\deg L|_{B\times\{0\}}$, which is nonnegative by the nonzero restriction of the branch section.
+
+This description includes all degeneracies needed below. The singularities are at worst rational double points. At a branch value of the Kummer map the local equation up to units is
+\[
+             w^2=e^2-z^h\quad\text{or}\quad w^2=z(e^2-z^h),\qquad h\ge1,
+\]
+in local coordinates on $E$ and $B$. These give type $A$ or $D$, including $A_3$ for the second equation at $h=1$ by completing the square. A transverse meeting of two branch components gives $A_1$. There are no further cases since the horizontal branch away from those values is locally a graph over $B$ and the branch is reduced by normality.
+
+\clearpage
+The relative Albanese morphism has a Stein factor $\mathcal S\to\mathcal A$ which is a finite double cover. Indeed the degree stays two. The finite algebra is normal and splits by trace, with the complementary rank-one reflexive module invertible on the smooth base. Reflexivity follows from the depth condition for a normal ring under a finite dominant map between equidimensional spaces. This gives a line bundle extending $L$, since taking the Stein factor commutes here with restriction to zero. For that assertion, let $\beta:\cX\to\mathcal A$ be the original relative Albanese map. We have $R^1\beta_{0*}\cO_{X_0}=0$ by the rational singularities just checked. The exact sequence of multiplication by $t$ and Nakayama give vanishing of $R^1\beta_*\cO_\cX$ near zero and the claimed base change. The map $\cX\to\mathcal S$ is proper birational.
+
+\subsection*{The ordered inverse triples}
+In the relative cube of $\mathcal S$ close the ordered inverse triples of the generic cubic map, using all orderings and their reduced fundamental cycle. The general component of each ordering has dimension two over the disk and every mark dominates the surface. In additive period coordinates $(b,e)$ on the relative Albanese, with local choices of logarithms, we have on general sheets
+\begin{equation}\label{eq:ordtrace}
+       \sum_i b_i=c_B(t),\qquad \sum_i e_i=c_E(t),\qquad
+                         \sum_i db_i\wedge de_i=0 .
+\end{equation}
+The last relation is the trace of the invariant two-form on the plane. Differentials in this display and on the sheets below are taken with $t$ fixed.
+
+The central component
+\[
+                 (x,\iota x,s(b)),\qquad b=\pi(x),
+\]
+in $S_0^3$, and its permutations occur once each for each choice of singleton. Indeed on the inverse cycle with one point marked the projection has generic degree one onto the source. The valuation $w$ already supplies degree one over the special surface if the marked point is one of the varying pair. Equivalently in the ordered space the first projection has degree two, exhausted on specialization by the two orderings with that varying first point, all three entries being distinct generally. Denote the union of the three resulting components by $W$.
+
+Every other surface component has its coordinates on curves. Any two coordinates determine the third up to finite choice by the sum relation and finiteness over the Albanese. Thus each coordinate varies in dimension one, and each pair dominates the product of its curves. The Albanese images are translates of a common elliptic subgroup. Indeed the sum of two curves lies in a curve, forcing the translates by differences of points of one to stabilize the other.
+
+\clearpage
+The component $Y$ supplies a surface of triples on $D$, since its projected triples dominate $|L_B|$ for the degree-three system on $B$ of class $c$. Here $L_B$ denotes only that degree-three class. In the ordered model the possibilities on the normalization are
+\[
+ P_M=\{(z_1,z_2,z_3)\in D^3:z_1+z_2+z_3=M\}\simeq D^2,
+                     \qquad \nu M=c .
+\]
+We call these the two ordered surfaces. An unordered version is a plane. At least one ordered surface occurs, with some positive multiplicity. There are no other components meeting one of them in a curve except $W$ and possibly the other ordered surface. Indeed for a different elliptic direction all three coordinate intersections are finite. In the same direction the translates would have to agree, and the only curve over $B\times\{0\}$ in $S_0$ is the bisection.
+
+Choose
+\[
+                       M=z+(z+\eta)+s(\nu z),
+\]
+independent of $z$ since its image is $c$. Then the intersections with $W$ in $P_M$, away from finitely many points, are exactly
+\[
+                       C_{ij}=\{z_i-z_j=\eta\}.
+\]
+There is no such curve in $P_{M+\eta}$. This follows by looking at the two distinct opposite points over a general $b$. Over a fixed $b$ all such triples on $W$ with all three marks in the bisection are finite in number.
+
+\subsection*{Expanding the sheets}
+Choose period coordinates for $\mathcal A$ with two periods $(1,0),(0,1)$ and the other two
+\[
+                (\tau_B(t),v(t)),\qquad (u(t),\tau_E(t))
+\]
+by continuing a product lattice basis. Both mixed entries vanish at zero. Put $r=\operatorname{ord}_t v$, allowing infinity. After finite base change take convergent expansions at a general point of an occurring ordered surface with independent coordinates $b_1,b_2$,
+\[
+                         e_i=\sum_{s\ge1}t^s g_{i,s}.
+\]
+Indeed in the normalization of the total ordered cycle at a general point above the surface, a local equation of the base parameter is a power of a local coordinate times a unit. The other two coordinates are independent by generic smoothness and the \'etale map $\nu$. A common base change clears the powers. Rename the parameter $t$ and recompute $r$ after this base change. Over a dense open the normalized branches are now \'etale over the two coordinates and $t$. We allow finite monodromy of coefficients on the surface and include all the sheets. No bound on their number is assumed.
+
+\clearpage
+We claim all coefficients of orders $s<r$ are constant on each sheet, up to permutation. Suppose this is known at lower orders. For a single coordinate $i$ group the sheets by a common lower polynomial $a_i(t)=\sum_{j<s}t^j g_{i,j}$. Write $g_i$ for the order-$s$ coefficient on one such sheet. Below order $r$ the elementary symmetric functions within each group are single-valued on the ordered surface. At order $r$ each $g_i$ acquires the same additive constant from a period change for the $i$-th mark. Indeed the $e_i$ logarithm is chosen to reduce to zero, so only periods coming from $B$ may enter. The shifts of the $b_i$ coordinates with $t$ do not change this rule because lower coefficients are constant.
+
+Here are the precise pole bounds for these symmetric functions, valid also in each period chart at order $r$.
+
+\step{Away from the three curves} At a general point of any other divisor the projection of the ordered cycle to $b_1,b_2,t$ is locally finite. This holds even at a generic intersection with the other ordered surface, by the central descriptions and finiteness of $\nu$. One may shrink around an isolated inverse point to obtain a finite germ. Take the monic polynomial of the $e_i$ values with multiplicities, which is holomorphic by finiteness and normality of the base. Substitute
+\[
+                            e_i=a_i(t)+t^s V
+\]
+and divide by the generic lowest power of $t$. Its coefficient after reduction is the monic polynomial of the $g_i$ in the group times a nonzero constant. This follows by taking products on general sheets, where other groups first differ in a nonzero constant coefficient of smaller order. Thus these roots are bounded. At a meeting of the two surfaces first use all sheets in the germ, giving boundedness for either subset. The symmetric functions on each surface extend holomorphically across the divisor. The induction for the two surfaces is simultaneous.
+
+\step{The two coalescing coordinates} At a general point of $C_{ij}$ project to $b_i,b_j,e_i,t$. The map of germs is finite since it is so on the special fiber. In particular $e_i$ is a transverse parameter on the varying pair of $W$ there, since the general bisection point is away from the branch locus. The pushforward hypersurface cycle has a local equation $G$ satisfying
+\[
+             G|_{t=0}=\text{unit}\cdot(b_i-b_j)e_i^{\,k},
+\]
+where $k$ is the multiplicity of the ordered surface and local periods are aligned at the intersection. The factor $b_i-b_j$ occurs once since the varying-pair component occurs once and projects locally isomorphically onto it.
+
+\clearpage
+Use the same substitution in $G$. Away from $b_i=b_j$, the leading coefficient after removing the generic power of $t$ is the polynomial of the group times $b_i-b_j$ and a unit. Indeed the local factor other than the monic polynomial of the $k$ small roots has reduction at $e_i=0$ equal to that linear factor times the unit, up to the nonzero constants contributed by lower terms of the other groups. The coefficient before division by $b_i-b_j$ is holomorphic across the divisor, by Taylor expansion of $G$. Thus every symmetric coefficient of the group has pole order at most one there, independently of the group size. This works for both $i$ and $j$.
+
+\step{The remaining coordinate} For $\{i,j,k\}=\{1,2,3\}$ put $x=(b_i+b_j)/2$, $\delta=b_i-b_j$. Taking order $s$ in \eqref{eq:ordtrace} gives
+\[
+                         3\partial_\delta g_k
+                              =-\tfrac12\partial_x(g_i-g_j).
+\]
+By the preceding bound $g_i,g_j$ have Puiseux pole order at most one. At a general point of the divisor the tangential derivative has the same bound, by taking a local root of $\delta$ to clear finite monodromy. A negative Puiseux power in $g_k$ would give order greater than one on the left. Thus the remaining coordinate stays bounded.
+
+These are bounds along divisors on the smooth surface $D^2$. Hartogs extension after multiplication by the possible simple denominators gives the corresponding local bounds at the omitted points. In particular no hidden point pole is being excluded by a choice of sheets.
+
+\subsection*{The residue argument}
+Suppose $s<r$ and some pole occurs. This can happen only on $P_M$. Take the smallest elementary symmetric degree $a$ of a polar coefficient among all the groups and coordinates. In a chart with one possible polar divisor $u=0$ each root is $O(|u|^{-1/a})$ by the monic root bound, since the degree-$j$ symmetric coefficient is bounded for $j<a$ and $O(|u|^{-1})$ otherwise. By relabeling take a degree-$a$ coefficient $P$ of coordinate 1 with a pole.
+
+The poles of $P$ are simple along at most $C_{12}$ and $C_{13}$. Their residues in the translation-invariant linear defining coordinates are constant. To check possible poles of residues at the crossings put
+\[
+                   u=z_1-z_2-\eta,\qquad v'=z_1-z_3-\eta
+\]
+in additive coordinates with differential compatible with $\nu$.
+
+\clearpage
+The curve $C_{23}$ misses these crossings since $\eta\ne0$. Thus $g_2=O(|u|^{-1/a})$, $g_3=O(|v'|^{-1/a})$, uniformly there. Since $g_1+g_2+g_3$ is constant, we get
+\[
+                       |P|=O(|u|^{-1}+|v'|^{-1}).
+\]
+Hence $uv'P$ vanishes at the crossing, so the residues extend holomorphically over the entire elliptic curves and are constant. Denote them by $R_{12},R_{13}$, allowing zeros. Restrict to the elliptic curves given successively by general fixed $z_1$ and general fixed $z_2$. The residue theorem gives
+\[
+                      -R_{12}+R_{13}=0,\qquad
+                        R_{12}+2R_{13}=0 .
+\]
+Indeed in the second calculation $z_1-z_3$ has slope two and degree four. Thus neither residue is nonzero, a contradiction. It follows that all the symmetric functions are holomorphic, hence constant on the compact ordered surfaces. Their roots are constant up to permutation, proving the induction.
+
+If $r=\infty$, constancy at all orders and convergence imply that on each general local sheet the $e_i$ are independent of $b_1,b_2$ for small $t$. This contradicts dominance of every inverse mark onto the Albanese surface.
+
+If $r<\infty$, take $G_i$ to be the sum of the $g_{i,r}$ over all sheets of an occurring surface. Its period changes equal the multiplicity of the surface times the leading period changes contributed by $v(t)$. It must have a pole. Otherwise restrict to a $z_i$ direction. The derivative would be doubly periodic and holomorphic, hence constant. But the increment along a multiple of the real period of $B$ is zero and that along a multiple of the other period is nonzero. Both multiples exist in the index-two sublattice of $D$.
+
+This excludes $P_{M+\eta}$, which has no polar curve. On $P_M$ the sum $G_1$ has at least one pole and has only simple poles on $C_{12},C_{13}$. Its residues are again constant by the crossing argument with $a=1$. Additive changes of chart do not affect residues.
+
+\subsection*{Testing a zero on the bisection}
+If $m=0$, the alternating form of $c_1(L)$ has radical the $B$ period lattice. This lattice stays complex in real span since the class extends and remains of type $(1,1)$. Thus $v(t)$ vanishes identically in our normalized coordinates, already excluded. We can assume $m>0$.
+
+\clearpage
+Let $\gamma\in B$ be any zero of the branch section on $B\times\{0\}$. Such a zero exists by degree $2m$. Both points of $\nu^{-1}(\gamma)$ have $w=0$ in the finite model. We claim that on \emph{each} slice $z_1=d$ for $d\in\nu^{-1}(\gamma)$, the function $G_1$ is constant as $z_2$ varies.
+
+Take a general point of this slice, with three distinct $b_i$. Projection to $b_1,b_2,t$ is locally finite, and only $P_M$ occurs there. In particular all the local sheets have the same central choice $w_0(b_1)$ for the first point over $e_1=0$ on a punctured neighborhood of $\gamma$. This uses that $\nu$ is \'etale and the third lift in $D$ is determined by the other two. The alternative choice at a generic collision in the first coordinate would require the excluded surface $P_{M+\eta}$.
+
+Use the local canonical differential
+\[
+                         \frac{db\wedge de}{w}
+\]
+on the central double cover. It pulls back regularly to $X_0$ since the singularities are rational double points. It extends locally over the neighborhood of the exceptional set to a relative regular two-form on $\cX$. Indeed for $\cX\to\mathcal S$ proper birational with smooth source, Grauert--Riemenschneider vanishing for the canonical bundle, followed by the exact sequence of multiplication by $t$, gives the local extension. The base canonical bundle is trivial on the disk.
+
+Pull back the extension on the first mark, wedge with $dt$, and take trace to the smooth $(b_1,b_2,t)$ base. It is regular by the top-form trace argument, resolving the graph to the original smooth family if necessary. This is a local trace over the entire finite germ, including all sheets there. Off $b_1=\gamma$, its order-$r$ coefficient, up to sign in the chosen volume coordinate, is
+\[
+                      \frac{1}{w_0(b_1)}\,\partial_{b_2}G_1 .
+\]
+Indeed the lower coefficients of $e_1$ are constant, so positive orders of the extended form coefficient cannot contribute. The computation can be made on the unramified Albanese chart at a general point, since the special point there is off the branch and away from centers of any exceptional blowups.
+
+\clearpage
+Regularity of the trace, and $w_0(\gamma)=0$, imply $\partial_{b_2}G_1=0$ along the slice. This proves the claim. Period changes of the first entry vanish along the slice with first point fixed.
+
+The only possible poles on that slice are
+\[
+                         z_2=d+\eta,\qquad z_2=M-2d-\eta .
+\]
+They coincide precisely when $3d=M$, since $2\eta=0$. Of $d,d+\eta$ at most one satisfies this equality. On the other slice a nonzero constant residue gives a genuine pole. This contradicts constancy and proves \cref{th:three}.\hfill$\square$
+
+\subsection*{A local check in the ordinary branch case}
+When the branch has nonvanishing second derivative in $e$ at the point under consideration and first derivative zero, there is a direct check of the trace computation. The parameter Morse lemma puts the double-cover equation in the form
+\[
+                 w^2=U(t,b,e)^2+Q(t,b),\qquad U_e\ne0 .
+\]
+The norm of $w+U$ over the local sheets of the ordered space is holomorphic. Its zeros can only lie over $Q(t,b_1)=0$, by multiplication with $w-U$. Its logarithmic derivative in $b_2$ is therefore holomorphic. On a general sheet,
+\[
+                       \partial_e\log(w+U)=U_e/w.
+\]
+The coefficient of order $r$ in the logarithmic derivative is thus $U_e(0,b_1,0)\,\partial_{b_2}G_1/w_0$, giving the same obstruction. The canonical trace works also when a vertical branch component is present and the Morse calculation does not apply.
+
+\stated{\textbf{Scope.} The theorem concerns degree at most three on the very general fiber. It does not establish the specialization inequality for arbitrary degrees. The argument needs smooth surface fibers, including smoothness of the original family at the special surface. The finite Albanese model in the proof may be singular.}

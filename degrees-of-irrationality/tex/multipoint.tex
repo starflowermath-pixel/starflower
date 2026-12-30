@@ -1,0 +1,169 @@
+\topic{How many points can a low-gonality curve join?}\label{sec:multi}
+Write $C_\ell$ for the least gonality of an integral curve through $\ell$ general points, so $C_1=C$ and $C_2=T$. Continue with very general $X=X_d\subset\PP^{n+1}$. This section gives a threshold for the eventual value in \arx{2609.20716v1}{Chen--Lazarsfeld--Moretti (CLM), Remark 3.2, p.~17}. The extension to $d=2n$ uses \cref{sec:conics,sec:sixx}.
+
+\begin{theorem}\label{th:multi}
+Suppose $n\ge2$, $d\ge2n$, $(n,d)\ne(2,4)$. Put
+\[
+              u_n=\left\lfloor\frac{\sqrt{8n+1}+1}2\right\rfloor,
+                    \qquad v_\ell=1+\lfloor n/\ell\rfloor .
+\]
+For all $\ell\ge2$,
+\begin{align}
+ d-v_\ell\ \le\ C_\ell(X)&\ \le\ d-\min\{v_\ell,u_n\}.\label{eq:multi}\\
+ \text{If }h=d-C_\ell(X)>u_n,\qquad
+                         h(h+\ell-1)&\ \le\ 3n+2 .\label{eq:multiextra}
+\end{align}
+In particular
+\[
+  C_\ell(X)=d-v_\ell\quad\text{if }v_\ell\le u_n,\qquad
+  C_\ell(X)=d-1\quad\Longleftrightarrow\quad\ell>n .
+\]
+\end{theorem}
+\stated{\textbf{Connecting gonality.} For $n\ge4$ the upper bound is $T\le d-u_n$. The lower bound becomes
+\[
+                   T\ge d-\max\left\{u_n,
+                      \left\lfloor\frac{\sqrt{12n+9}-1}2\right\rfloor\right\}.
+\]
+Thus $T-C$ tends to infinity as $n\to\infty$ uniformly for $d\ge2n$. For $n=9,13$ we get respectively $T=d-4,d-5$. For $n=14$ these estimates still give $d-6\le T\le d-5$.}
+
+For comparison, see \arx{2010.00469v2}{BCFS, Theorems 1.3--1.4, p.~3 and Example 4.5} on connecting gonality for $d\ge2n+2$. The upper construction uses their idea with more marked points. For the eventual value CLM, Corollary D, p.~3, gives a general description in terms of covers of rationally connected varieties. Here the threshold is independent of the degree.
+
+\clearpage
+\subsection*{Upper bound by common polars}
+Set $h=\min\{u_n,v_\ell\}$. If $h=1$ use projection from a point of $X$, of degree $d-1$. A generically finite map of degree $a$ to a smooth projective rationally connected variety gives $C_\ell\le a$ for every $\ell$, by \arx{2609.20716v1}{CLM, Lemma 2.2, p.~15}. Indeed resolve the map, pull back a rational curve through the projected general marks with irreducible fiber product and use nonincrease of gonality under images of curves.
+
+Assume $h\ge2$. For each center $z\in X$, let $V_z^h$ be the cone of lines having contact at least $h$ at $z$. Its space of directions $\Lambda_z^h\subset\PP^n$ is the zero locus of the first $h-1$ Taylor forms. For \emph{every} center this has dimension $f=n+1-h$ by \arx{2010.00469v2}{BCFS, Theorem 1.1, p.~1}. The hypersurface has no lines by dimension. Thus $X\cap V_z^h$ has dimension $f$. For general $z$ the direction variety is a smooth complete intersection of degrees $1,\ldots,h-1$, with
+\[
+                K_{\Lambda_z^h}=\cO\big(\tbinom h2-n-1\big).
+\]
+Indeed the coefficients are free at a marked point. Since $\binom h2\le n$ this is Fano, thus rationally connected by the Fano rational connectedness theorem as used by BCFS, p.~10.
+
+For a general pointed hypersurface the section $X\cap V_z^h$ is integral on reduction. Fix the first $h-1$ forms. On the cone the remaining equation ranges over the restrictions of all degree-$d$ forms vanishing to order $h$ at $z$. Off $z$ this system has no base points and is birational onto its image by using a fixed degree-$h$ factor times forms of degree $d-h\ge1$. The cone is integral of dimension at least two, so Bertini applies. Projection from $z$ has degree $d-h$ since the contact is generically exact. Therefore $\ell$ general points of this section can be connected with gonality at most $d-h$.
+
+\clearpage
+It remains to justify generality of the points. For prescribed $x_1,\ldots,x_\ell\in X$ the conditions $x_i\in V_z^h$ give $\ell(h-1)$ polar equations of positive degree in $z\in X$, by expanding along each line. Their common zero set is nonempty, of dimension at least $n-\ell(h-1)\ge0$. The incidence over centers has fibers of dimension $\ell f$. Over a good open set of centers the general points on these fibers have the pencil just constructed. One may shrink to a dense open of good tuples by countability and constructibility using graph families. The bad subset therefore has dimension less than $n+\ell f$. For general $(x_i)$ it contributes dimension less than $n-\ell(h-1)$ to the possible centers. This proves the desired upper bound.
+
+\subsection*{What collinearity implies}
+Write $k=C_\ell(X)=d-h$, now with $h\ge2$. Choose a family realizing this value with pencils on normalizations, and write $p=d-n-2$ for the canonical exponent. The general $k$ points in a pencil fiber have the Cayley--Bacharach property in degree $p$, by slicing as in \cref{sec:residual}. They are collinear unless $d=2n$ and $k=d-2=2p+2$.
+
+If they are collinear, the residual intersection is $hz$ with $z$ fixed along the pencil by \cref{sec:residual}, for $n\ge4$ or $n=3$, $d\ge7$. In particular the entire curve lies in $X\cap V_z^h$. For $n=3$, $d=6$, $k=4$ collinear, this holds by the same argument in \cref{sec:sixx}. We handle the three-point pencils on this sextic separately below.
+
+For $n=2$, $d\ge5$ the only possibility is $k=d-2$. There are no rational curves on $X$ by the proof of \eqref{eq:subci} with $e=0$, $j=1$, which gives $C(Z)\ge d-3$ on every curve. For a moving residual component with image dimension one, \eqref{eq:strictres} gives $l\ge d-2>2$, its proof applying verbatim here. In dimension two the ordinary canonical bound does the same. Thus $2z$ is fixed along the pencil as required. The identical argument on a correspondence proves $U=S=I=d-1$ in these surface cases.
+
+\clearpage
+Consequently in all these collinear cases
+\[
+                          n+\ell(n+1-h)\ge\ell n,
+\]
+by counting $\ell$ points on the section with $z$ variable. We used $h\le n$ by canonical separation. This gives $h\le v_\ell$. To finish \eqref{eq:multi} we must exclude
+\begin{itemize}
+\item $n=3$, $d=6$, $k=3$ and $\ell\ge2$,
+\item $n\ge3$, $d=2n$, $k=2n-2$ noncollinear and $\ell>n$.
+\end{itemize}
+In the second case we can in fact exclude $\ell\ge3$.
+
+\subsection*{A unique canonical relation}
+Let $B$ be a smooth projective model of the image of all the pencil fibers of the chosen family in $\sym^k X$, and $m=\dim B$. At a general point of $B$ choose local ordered branches to $X$ with surjective differentials $L_i$. The joint differential is injective. These assertions follow by dominant evaluation, transitivity and generic smoothness, since an ordering is \'etale at a reduced cycle. In the two outstanding cases the canonical evaluations at those points have just one relation. For the three-point case use collinearity with linear evaluations. In the other case use a plane frame for $n=3$, and restriction to the unique conic for $n\ge4$ as in \cref{sec:conics}. In fact degree $p$ gives $2p+1$ independent values on the latter conic, also on two lines by agreement at the vertex.
+
+Take a tangent vector $v$ to a general rational curve in $B$ obtained by varying a pencil value. Its images under all $L_i$ are nonzero. For every canonical form the sum of the pullbacks to $B$ contracts to zero with $v$. Indeed this trace is regular on $B$ and its pullback to the parameter of pencils times $\PP^1$ has no component in the ruling direction. The map to the model is defined on general entire rulings by properness as in \cref{sec:lines}, and the full differential surjects at a general point.
+
+If $\omega_i$ denotes pullback by $L_i$ of a local volume form, then all $\iota_v\omega_i$ are proportional by the unique relation. Their common kernel is
+\[
+            K_v=\ker L_i+\CC v\quad\text{for every }i,\qquad
+                           \dim K_v=m-n+1 .
+\]
+
+\clearpage
+The image of $K_v$ in each slot is a line, so $m\le n-1+k$. For three collinear points any two slots already have injective joint differential, since the line is determined and meets $X$ in a finite set. Thus there $m\le n+1$.
+
+If two such directions $v,w$ are independent, then so are their two images in every slot. Indeed if $L_i(w)=a L_i(v)$ for one slot, contraction with $w-av$ vanishes in that slot and therefore in all slots since the relation is unique with every coefficient nonzero. Injectivity would give $w=av$. Hence in the independent case all $\ker L_i=K_v\cap K_w$ agree, and $m=n$.
+
+If $m>n$, the common kernel of contractions with all canonical traces is therefore just the line spanned by $v$ at a general point. The same argument works for any second vector in this kernel. Our curves are tangent to this line field, with unique germ through a general point. Thus the dimension of $\ell$-tuples on one such curve in $B$ is at most $m+\ell-1$, by fixing the first point. The marks in $X$ have only finitely many choices per cycle. This forces
+\[
+                         \ell(n-1)\le m-1 .
+\]
+For three points on the sextic this would say $4\le3$ or worse. For the other case it would imply $3(n-1)\le3n-4$ when $\ell\ge3$. Both are impossible.
+
+\subsection*{Why dimension $n$ is impossible here}
+If $m=n$, the rational curves of pencil values connect two general points of $B$. Indeed the two-point image in $B^2$ has dimension at least $2n$ by finite choice of marks and dominance on $X^2$. Thus $B$ is rationally connected. The incidence of a cycle and a marked point gives an integral degree-$k$ correspondence over $B$, dominant on $X$. Irreducibility follows from the same transitivity, already over a general pencil.
+
+The exclusions in \cref{sec:conics,sec:sixx} apply with this base. We detail why the change is valid. Spread $B$ and the correspondence together with the two-point dominant family of rational curves as in \cref{sec:residual}. Use a smooth projective model over a shrunk equation base. On each general fiber positive-degree regular differential forms vanish. Indeed their pullbacks under evaluation at two variable marks come from the curve parameter and agree on the diagonal, and two-point evaluation dominates. Pluricanonical forms vanish as well by restricting a generically finite covering family of rational curves, sliced to a product over a base of dimension $n-1$.
+
+\clearpage
+On the total spread over the $N$ equation variables, regular forms of degree $>N$ vanish by filtering differentials into base and relative factors and applying the preceding fiberwise vanishing. This gives all the trace vanishings, including first and second contractions, in the two cited sections. A splitting of the tangent map to equations at one point provides the notation $S\oplus T_b B$ there. The group action on the spread still supplies exactly the orbit directions used in interpolation. Maps to $X$ are constant since $X$ has no rational curves, so the vertex argument applies. The contradictions from generically finite maps to components carrying canonical or pluricanonical forms, and from the finite-cover trace of invariant forms on the two line orbits, use only the vanishings just proved. This finishes the outstanding cases, and hence \eqref{eq:multi}.
+
+\subsection*{Improving the lower bound with several marked directions}
+Suppose $h>u_n$. Since $\ell(h-1)\le n$ we have $h\ge5$ and $f=n+1-h\ge h-1$. The points of the pencil fibers are collinear with fixed residual center on each pencil. The corresponding rational curve of directions is nonconstant. An $\ell$-connecting family needs dimension at least $\ell n$ of tuples consisting of a center and $\ell$ directions on a single such rational curve, by finite choice of marks on each line. By the Taylor-coefficient calculation of \cref{sec:directions}, the image of $\ell$-point evaluation in the space of direction tuples with their equations must have dimension at least
+\[
+                                N+(\ell-1)n .
+\]
+Here $N$ denotes dimension of the space of the first $h-1$ Taylor forms as in that section. Indeed inserting the center and all other coefficients adds just $N_d+n-N$ parameters before imposing a general degree-$d$ equation.
+
+Write $D=\binom h2$, $t=D-n-1\ge0$. If the rational curve is a line, the image dimension is at most
+\[
+                         N+2n-2-(D+h-1)+\ell,
+\]
+too small already at $\ell=2$. Otherwise take one Hom component. Denote by $m$ the codimension of its tuple image in equation space, and by $r$ the codimension of the swept set of directions in a general fiber of the tuple image. That fiber of the complete intersection has the expected dimension $f$ by the uniform cone theorem and semicontinuity, since the component occurs. Thus \cref{pr:marked} and the $\ell$-point count give
+\[
+                    m+r\ge 2t+1,\qquad m+\ell r\le n-\ell(h-1).
+\]
+
+\clearpage
+\step{Why $r$ cannot vanish} We have $m<f$. On a general tuple in this locus the linear row is nonzero, and the complete intersection is smooth or has only singularities with a hypersurface equation of quadratic rank at least three in a smooth $(f+1)$-fold.
+
+Indeed first derivatives at a specified common zero are free. Jacobian corank at least two costs at least $2(f+2)$ conditions there, hence $f+4$ after allowing the point to move on the intersection. Corank one costs $f+1$ before allowing the point to move. Its relation must involve some row of degree at least two. The second jet of that row on the $(f+1)$-dimensional tangent space is free, including after solving for the independent equations. Thus quadratic rank at most two costs altogether at least
+\[
+                              1+f(f-1)/2\ge f
+\]
+after allowing the point to move. These counts hold on the universal pointed incidence, so they control arbitrary tuple loci of codimension $m<f$.
+
+To see directly that the remaining singularities allow canonical forms to extend, use analytic coordinates with equation
+\[
+                    xy+g(z_1,\ldots,z_{f-1})=0
+\]
+where the quadratic part of $g$ is nonzero, by splitting off two nonsingular quadratic variables. The singular locus has dimension at most $f-2$. The complete intersection is thus normal by the complete intersection property and regularity in codimension one. A local dualizing generator is
+\[
+                           \frac{dx}{x}\wedge dz_1\wedge\cdots\wedge dz_{f-1}.
+\]
+On a resolution the logarithmic factor has at most a simple pole along each exceptional divisor. The other differentials wedge to zero on the divisor since its image has dimension at most $f-2$. The putative residue therefore vanishes, proving regularity. The dualizing bundle $\cO(t)$ has a section nonzero on each component, so no component is uniruled. This proves $r\ge1$.
+
+Now $2t+\ell\le m+\ell r\le n-\ell(h-1)$. Substitution gives $h(h+\ell-1)\le 3n+2$, proving \eqref{eq:multiextra} and \cref{th:multi}.\hfill$\square$
+
+\clearpage
+\subsection*{The quartic surface and a table}
+On a very general quartic surface we have
+\[
+                  C_\ell=2\quad(\ell\ge1),\qquad U=2,\qquad S=I=3 .
+\]
+Here the Picard group is generated by the hyperplane bundle by Noether--Lefschetz. Use \arx{2610.17536v1}{Moretti, Theorems A and C, pp.~1--2} for the hyperelliptic curves and the rational surface of pairs dominating this K3 surface by its incidence. A two-form excludes $C=1$.
+
+For $S,I$, projection gives $I\le3$. A degree-two map would yield a birational involution, regular by minimality of a K3 surface. It must preserve the hyperplane class and hence act linearly. There is no such involution for general quartics. Indeed in the two eigenvalue multiplicity types $(1,3),(2,2)$ the conjugacy classes have dimensions $6,8$, while either eigenspace on quartic forms has dimension at most $22,19$ respectively by counting monomials. The sums are less than $35$. Apply \cref{pr:stable} for $S$.
+
+For comparison the numbers in the following table are \emph{savings} $d-C_\ell$ in \cref{th:multi}. Intervals give bounds. The first column of values uses \cref{th:hyp}.
+\[
+\begin{array}{r|rrrrrr}
+ n\backslash\ell &1&2&3&4&5&6\\\hline
+2 & 2 & 2 & 1 & 1 & 1 & 1 \\ 
+3 & 3 & 2 & 2 & 1 & 1 & 1 \\ 
+4 & 3 & 3 & 2 & 2 & 1 & 1 \\ 
+5 & 4 & 3 & 2 & 2 & 2 & 1 \\ 
+6 & 4 & 4 & 3 & 2 & 2 & 2 \\ 
+7 & 4 & 4 & 3 & 2 & 2 & 2 \\ 
+8 & 5 & 4 & 3 & 3 & 2 & 2 \\ 
+9 & 5 & 4 & 4 & 3 & 2 & 2 \\ 
+10 & 5 & 5 & 4 & 3 & 3 & 2 \\ 
+11 & 6 & 5 & 4 & 3 & 3 & 2 \\ 
+12 & 6 & 5 & 5 & 4 & 3 & 3 \\ 
+13 & 6 & 5 & 5 & 4 & 3 & 3 \\ 
+14 & 7 & [5,6] & 5 & 4 & 3 & 3 \\ 
+15 & 7 & 6 & 6 & 4 & 4 & 3 \\ 
+16 & 7 & 6 & 6 & 5 & 4 & 3 \\ 
+17 & 7 & 6 & 6 & 5 & 4 & 3 \\ 
+18 & 8 & [6,7] & 6 & 5 & 4 & 4 \\ 
+20 & 8 & [6,7] & 6 & 6 & 5 & 4 \\ 
+25 & 9 & [7,8] & 7 & 7 & 6 & 5 \\ 
+30 & 10 & [8,9] & 8 & 8 & 7 & 6 \\ 
+50 & 13 & [10,11] & [10,11] & 10 & 10 & 9 \\ 
+100 & 19 & [14,16] & [14,16] & [14,15] & [14,15] & [14,15] \\ 
+\end{array}
+\]

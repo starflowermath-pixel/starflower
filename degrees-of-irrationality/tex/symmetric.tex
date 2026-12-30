@@ -1,0 +1,50 @@
+\topic{Symmetric powers of curves}\label{sec:sym}
+The same count applies when the points in a tuple are unordered. Here the layer of fixed points in a moving divisor has to be taken into account.
+
+\begin{theorem}\label{th:sym}
+Suppose $B$ has a primitive gonal map $f$ of degree $a\ge2$. For $d\ge1$ assume
+\[
+                     g(B)>(a-1)\big(d(a^d-1)-1\big).
+\]
+On $X=\sym^d B$ one has
+\[
+ I_j(X)=U_j(X)=a^j\quad (1\le j\le d),\qquad
+ C(X)=a,\qquad T(X)=U(X)=S(X)=I(X)=a^d.
+\]
+Every covering family computing $C$ consists generically of translates $D+B$ for effective divisors $D$ of degree $d-1$.
+\end{theorem}
+
+Individually the $j$-th equality only needs $g(B)>(a-1)(d(a^j-1)-1)$. The rigidity assertion when $d\ge2$ only needs $g(B)>(a-1)(da-1)$. In the proof one uses the genus bound only up to the largest degree $k$ tested. For smaller $d$ there are sharper special results. For example \arx{2612.00298v1}{Izadi--Martin--Zhang, Theorem A, p.~2} obtain $I(\sym^2 B)=9$ for any trigonal $B$ of genus at least ten and $I(\sym^2 B)=8$ for any bielliptic $B$ of genus at least nine. The argument here needs the primitive pencil and makes no genericity assumption on $B$.
+
+\subsection*{A divisibility statement for covering curves}
+Take any covering family of integral curves in $X$, on smooth models with degree-$k$ pencils. Assume $k<a^d$. For a general member remove the largest divisor common to its points, say of degree $d-q$. Thus a typical member is a curve in a translate of $\sym^q B$, with $q\ge1$. We claim
+\begin{equation}\label{eq:symdiv}
+                                  a^q\mid k .
+\end{equation}
+The general divisor in the family is reduced and has distinct $f$-values because the total evaluation dominates $X$. Shrink the parameter base so $q$ is constant. In an ordering of a local branch, the fixed points are exactly the slots having zero derivative identically along the pencil direction. Indeed any locally constant point for one curve occurs everywhere on it by closedness and irreducibility. The remaining slots all have nonzero ruling derivative at a general point. In particular this description is independent of the choice of branch or ordering.
+
+For precision, the common divisor is algebraic over the base. On the geometric generic member it is the reduced intersection of the supports of all the general divisors, a finite set invariant under the Galois group of the parameter field. It gives a rational map from the base to $\sym^{d-q}B$. After shrinking, subtract it and lift to \emph{all} orderings in $B^q$ of the remaining $q$ points. These ordered branches form a generically finite cover of the pencil base of degree $q!k$, possibly reducible. Each branch has rank $q$ in $B^q$ because locally one can order all $d$ slots before projecting to the moving ones. The full evaluation has rank $d$, and the quotient to the symmetric power is \'etale on distinct tuples.
+
+\clearpage
+Apply \eqref{eq:trace} to the sum over this cover, adding the traces from its irreducible components. The distinct points of $B$ in any coordinate are the same set $E$ for all $q$ coordinates. Its size is at most $qk$, since ordering does not add any points. The no-base-point argument of \cref{le:row} works unchanged, as every entry moves in the ruling direction. In each use take the corresponding genus hypothesis to ensure that
+\[
+                g(B)>(a-1)(|E|-1).
+\]
+Thus $E$ is a union of fibers and we can use the same label assignment for each fiber in all $q$ coordinates.
+
+Apply the calculation in \cref{sec:prod} to these $q!k$ branches. It uses only the trace, rank $q$, the nonzero ruling derivatives and the canonical evaluation property. The label counts are constant. In particular the number of tuples with every label equal to $1$ is
+\[
+                                  \frac{q!k}{a^q}.
+\]
+For each unordered divisor, either all $q!$ orderings have this property or none do. The count is therefore divisible by $q!$, proving \eqref{eq:symdiv}. Cancelling this factorial is essential when $a$ and $q!$ have a common prime divisor.
+
+\subsection*{From covering curves to covering subvarieties}
+The map $\sym^j(f):\sym^j B\to\sym^j\PP^1\simeq\PP^j$ has degree $a^j$. Adding $d-j$ fixed points suitably chosen from a general divisor gives $I_j\le a^j$. For a connecting curve in $X$ through two general divisors, the divisors are disjoint, so $q=d$ and \eqref{eq:symdiv} rules out $k<a^d$.
+
+More generally let $W$ vary in a covering family of integral $j$-folds in $X$. Two general divisors in $W$ have at most $d-j$ common points. Indeed any point of the first divisor that is not fixed on $W$ is avoided by a general second divisor, and a common fixed part of degree $s$ puts $W$ inside a translate of $\sym^{d-s}B$. This forces $j\le d-s$.
+
+If $U_j<a^j$, take a covering family of $j$-folds with $U<a^j$ and connect general pairs on them by curves of gonality $k<a^j$ using $T\le U$. One can choose these data together in algebraic families. More explicitly, parameterize graphs of the covering maps and plane maps to $\PP^j$ and take preimages of general lines, or parameterize the curves with their pencils and two marked points on each $j$-fold. There are countably many choices of Hilbert polynomials. A component with general pairs as above and dense evaluation in $X$ exists by uncountability. The resulting family of curves has $q\ge j$ but $k<a^j$, contradicting \eqref{eq:symdiv}.
+
+Finally, for $d\ge2$ a family with $k=a$ must have $q=1$. Each of its curves is the whole translate of $B$ in which it lies. The case $d=1$ is immediate. This completes the proof of \cref{th:sym}.\hfill$\square$
+
+\smallnote{The argument counts ordered lifts with multiplicity. It would be invalid to take just one component of the ordered lift and assume its generic degree is $q!k$.}

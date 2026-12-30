@@ -1,0 +1,147 @@
+\topic{Smooth hypersurface threefolds without generality}\label{sec:special3}
+\begin{theorem}\label{th:allthree}
+Let $X\subset\PP^4$ be any smooth hypersurface of degree $d\ge7$ over $\CC$. Then
+\[
+                        S(X)=I(X)=d-1 .
+\]
+\end{theorem}
+The argument for $I$ uses the classification in \arx{1102.4550v2}{Bastianelli--Cortini--De Poi (BCDP), Theorem 1.4, p.~3 and pp.~20--22}. We show their two listed exceptions cannot occur in this range. The issue for $S$ is that adjoining projective coordinates can increase the dimension of the family of inverse cycles. We analyze the resulting families of secant and tangent lines.
+
+\subsection*{Eliminating the exceptions for ordinary degree}
+By projection $I\le d-1$. If $I<d-1$, BCDP give a nondegenerate integral surface $F$ of degree $s$ in $X$. By Lefschetz, $F\sim aH$ where $H$ is a hyperplane section, so $s=ad$ and $a\ge2$. Indeed sections of $\cO_X(1)$ lift. In the first case of the theorem there is an $(s-1)$-secant line $L$ to $F$. As $s-1>d$, the line lies on $X$. It is not contained in $F$, so the intersection length must be $a$, impossible.
+
+In the second case $L\subset F$. A general hyperplane through $L$ cuts a smooth surface $\Sigma\subset X$. Use Bertini off $L$. Along $L$ the tangent hyperplanes form at most a curve in the plane parameterizing the hyperplanes through $L$. On $\Sigma$ write
+\[
+                  F|_\Sigma=mL+C,\qquad m\ge1.
+\]
+Off $L$ this section is generically reduced by Bertini on $F$, and $C$ is integral by the exception under consideration. The required secancy gives
+\[
+                         ad-2\le C\cdot L\le \deg C=ad-m .
+\]
+The last inequality follows by cutting with a general plane through $L$ in the hyperplane. If $m=2$, equality makes projection from $L$ constant on $C$, which would put a curve of degree $ad-2>d$ in a plane section of the smooth $\Sigma$. Thus $m=1$. But $L^2=2-d$ on $\Sigma$ by adjunction, so $C\cdot L=a+d-2<ad-2$. This proves $I=d-1$.
+
+\clearpage
+\subsection*{A restriction on surfaces in $X$}
+Let $F\subset X$ be any integral surface whose smooth model $Y$ has irregularity zero. Write $H$ also for the pullback of the hyperplane class to a resolution $Y$. We claim
+\begin{enumerate}
+\item $F$ is not covered by lines.
+\item The general hyperplane section on $Y$ has genus at least two.
+\end{enumerate}
+
+\step{The cohomological obstruction to lines} There is no nonconstant rational family of lines on $X$. Otherwise take its ruled surface $P\to\PP^1$ with evaluation $e:P\to X$, and a general fiber mapping isomorphically onto a line $L$. The composition
+\[
+  H^1(X,\Omega_X^2)\longrightarrow H^1(L,\Omega_X^2|_L)
+                  \longrightarrow H^1(L,K_P|_L)
+\]
+factors through $H^1(P,K_P)=0$ by pullback. But the second arrow is surjective, since $e$ has rank two generically on that fiber. Indeed the cokernel of the sheaf map has finite support, and $H^2$ on the line vanishes. The target has dimension one since $K_P|_L=\cO_L(-2)$.
+
+The first arrow is surjective too. Write $\Omega_X^2=T_X(d-5)$. Restrict the twisted tangent sequence
+\[
+      0\longrightarrow T_X(d-5)\longrightarrow T_{\PP^4}|_X(d-5)
+          \longrightarrow\cO_X(2d-5)\longrightarrow0
+\]
+to $L$. The middle term restricted to $L$ has no $H^1$ by the Euler sequence. Sections of the last term on $L$ lift even to projective space. Surjectivity follows by the boundary maps, giving the contradiction.
+
+If $F$ were covered by lines, a positive-dimensional collection of directions at a general smooth point would force the whole tangent plane into $F$, impossible by the degree. Hence there is an irreducible curve of lines covering $F$. If two distinct members pass through a general point, a general member meets infinitely many of the others and therefore all of them. Pairwise intersecting lines are coplanar or concurrent, incompatible with multiple members through a general point of a nonplanar surface. Thus the family gives a rational map of $F$ to its parameter curve. Its normalization is rational by irregularity zero, contrary to the preceding obstruction.
+
+\clearpage
+\step{The sectional genus} If $F$ is a hyperplane section, its singularities are isolated since the Gauss map of $X$ is finite, being given by a base-point-free system in $\cO_X(d-1)$. Its general plane section is smooth and has genus $(d-1)(d-2)/2$. Otherwise $H^2\ge2d$ by Lefschetz.
+
+Contract successively all $(-1)$-curves of $H$-degree zero, retaining the notation $Y,H$. The map given by the hyperplane system descends, and $H$ is nef and big. If $K_Y+H$ is not nef, there is a $K_Y$-negative extremal ray negative for this divisor. Use the \href{https://www.math.utah.edu/~filipazz/notes/cone_theorem_and_pairs.pdf}{cone and contraction theorems for smooth surfaces, pp.~4--5}. In the birational case the contracted $(-1)$-curve has $H$-degree zero, excluded. In the ruled case a general fiber has $H$-degree one, excluded by the line obstruction. The plane case would give $H^2\le4$.
+
+Thus $K_Y+H$ is nef. If the sectional genus is at most one then $(K_Y+H)H\le0$, so $K_Y+H$ is numerically zero by the Hodge index theorem. But $K_Y H<0$ gives $p_g=0$ and Noether's formula gives $K_Y^2\le9$ since $q=0$ and $b_2\ge1$. This contradicts $H^2\ge2d$. Both claims follow.
+
+\subsection*{Tangent hyperplanes of these surfaces}
+For two such surfaces $F_1,F_2$, possibly equal, choose $p$ general on $F_1$ and a general hyperplane $D$ through the projective tangent plane $T_pF_1$. The section by $D$ on a resolution of $F_2$ is integral of positive geometric genus. Its image is not contained in $T_pF_1$, provided the join of the two surfaces fills $\PP^4$.
+
+To verify this, consider the conormal incidence of a general smooth point of $F_1$ and a tangent hyperplane, of dimension three. Its image in dual space has dimension three. Indeed for a general pair, differentiating the incidence shows that the point annihilates the affine tangent space to that image. The closure of the fiber over a general hyperplane must fill the projectivized annihilator by equality of dimensions. If that fiber has positive dimension it gives a covering by lines, already excluded.
+
+\clearpage
+In particular a general such hyperplane is tangent at a unique point. The differential of the conormal projection is injective at a general pair, so the singularity of the section at that point is an ordinary node. In local coordinates the kernel with the hyperplane fixed is precisely the kernel of the Hessian of its equation on the surface.
+
+On the resolution of $F_2$ there are no further singularities, and none at all if $F_2\ne F_1$. To see this stratify the resolution into finitely many smooth locally closed pieces mapping submersively onto smooth image strata, taking the dense open of smooth isomorphism first. A singular point of the pulled-back section forces tangency to the corresponding image stratum. Each dual image has dimension at most three, and if it equals the above dual hypersurface then the annihilator argument recovers $F_1$ as the closure of that stratum. This is possible just for the open stratum when $F_2=F_1$. The same argument excludes the hyperplanes through any of the finitely many point images of exceptional curves, so all components have positive degree.
+
+The section is connected since it is nef and big on a smooth surface. Equivalently, two disjoint nonempty parts would have positive squares by intersecting with the section and would violate the Hodge index theorem. If reducible it consists of two smooth curves meeting once at the node. Their squares are nonnegative since their degrees are positive. If both are positive their product is at most one by the index theorem, giving $H^2=4$. Otherwise one has square zero, thus degree one. Such lines through general points of $F_1=F_2$ are impossible. This proves integrality and positivity of the geometric genus, as at most one is lost from the sectional genus.
+
+Finally if $F_2$ spans $\PP^4$, a reduced irreducible section spans its hyperplane. Any second linear form vanishing on it gives a proportional section on the resolution by taking the ratio. If $F_2$ spans a hyperplane $D_2$, the section spans $D_2\cap D$ by its degree. Containment in $T_pF_1$ would force $T_pF_1\subset D_2$ for general $p$, contradicting the join assumption.
+
+\clearpage
+\subsection*{The size of a stabilized family}
+Suppose $X\times\PP^b\rat\PP^{b+3}$ has degree $k\le d-2$. Project the inverse cycles to $X$. They have $k$ distinct marks at a general point, since otherwise the projected graph has degree at most $k/2<d-3\le C(X)$ over the rational target and dominates $X$, contrary to \cref{th:maps} and the core inequalities. The last bound on $C$ follows from adjunction and canonical separation.
+
+Write $A$ for the image closure in $\sym^kX$, $m=\dim A$. It is unirational. Its one-mark incidence is integral on the good open and has irreducible unirational general fiber over $X$ as in \cref{sec:stable}. In particular $m\ge3$. The trace of the canonical system on the original target vanishes. Thus at a general point of $A$, ordering locally and using generic smoothness to pull the identity back and down, we have
+\[
+                      \sum_{i=1}^k v_i\otimes\omega_i=0 .
+\]
+Here $v_i$ are the evaluations of degree-$(d-5)$ forms at the marks and $\omega_i$ are nonzero decomposable three-forms on $T A$, obtained by pulling back local generators on $X$ under the branches. Since $k\le d-2\le2(d-5)+1$, the points are collinear by the pairing argument of \cref{sec:ci}. They span a line $L$ not in $X$, since $X$ is not uniruled. Their evaluation rank is $d-4$. Thus $k\ge d-3$ and the $\omega_i$ span a space of dimension at most two.
+
+If they are proportional then $m=3$, by joint injectivity of the branch differentials. Otherwise $k=d-2$ and the projective line they span lies in the Grassmannian of decomposable three-forms. Indeed the two relations on the evaluation vectors project isomorphically to the coordinates of any two indices by independence of the remaining $d-4$ evaluations. Thus the $\omega_i$ are pairwise nonproportional, and at least three distinct points kill every Pl\"ucker quadric. Two distinct three-spaces on such a line meet in dimension two. For instance expand their top wedges in a basis adapted to the intersection. If the intersection has dimension at most one, contractions of their sum by two covectors span the sum of both spaces, so that sum of wedges is not decomposable. Hence all the three-forms are supported on a four-space, giving $m=4$.
+
+\clearpage
+\subsection*{Recovering the line family}
+Every component of the residual intersection on $L$, of total degree $d-k\le3$, has image in a proper subvariety of $X$. Otherwise pull it back along a rational parametrization of $A$. Some component of degree at most three over projective space dominates $X$, impossible since $U(X)\ge d-3>3$. It follows that the marks are exactly the intersections with $X$ outside a fixed proper subset, and each occurs simply. In particular $A$ is birational to its line family.
+
+Choose a smooth projective model of $A$ recording the line and the residual cycle by morphisms. Let $W$ be the resulting universal line bundle in the sense of a $\PP^1$-bundle, with evaluation $\mu:W\to\PP^4$. The lines fill $\PP^4$ since they sweep a closed set containing $X$ and are not contained in it. Any divisor of $W$ over a proper subset of $A$ is swept by entire ruling lines, so cannot have image $X$.
+
+\step{When $m=3$} The one-mark incidence is birational to $X$, since the general fiber over $X$ is irreducible, generically reduced and zero-dimensional. In $\mu^*X$ it is the only component dominating $X$ and has multiplicity one. Thus $\mu$ is birational by the degree formula over the generic divisor $X$. The corresponding family of lines is rational, since intersecting its lines with a fixed general hyperplane gives a birational map onto that hyperplane. This gives $I(X)\le k$, already excluded.
+
+\step{When $m=4$} The general fiber of the one-mark incidence over $X$ is rational on normalization. We show that neither possible form of the residual degree two is compatible with this. A doubled point $2p$ sweeps a surface $F$: the direction belongs to the projective plane of tangent directions of $X$ at $p$, so a smaller image would not supply four parameters. The family consists of all such tangent lines along $F$. Two distinct residual points $p,q$ must sweep surfaces $F_1,F_2$, and occur as general pairs, since the line is determined by them and $A$ has dimension four. The pair family is birational to the product if the surfaces are distinct and to $\sym^2 F_1$ if equal. In fact a general unordered pair recovers the line and the marked cycle. These alternatives follow on labeling an irreducible component of the two possible orders.
+
+\clearpage
+\subsection*{A doubled point of tangency}
+Take a resolution $Y\to F$. A general $x\in X$ is outside $F$ and the curve of our lines through it is determined by the points $p\in F$ satisfying $x\in T_pX$. On $Y$ this is the polar section of class $(d-1)H$. For general $x\in X$ this section is smooth. Here one cannot simply appeal to Bertini with a general parameter in $\PP^4$, since the parameter belongs to $X$.
+
+Here are details. The map from $Y$ to dual space given by the Gauss map of $X$ has two-dimensional image since the latter map is finite on $X$. Stratify $Y$ as before using this map. Tangency to any given stratum image is contained in a proper dual variety in $\PP^4$. None can contain $X$. Otherwise a dense open of $X$ belongs to such a dual hypersurface, whose Gauss image must lie in the original stratum closure by differentiating incidence. This contradicts the three-dimensional Gauss image of $X$.
+
+The smooth polar section is connected by nefness and bigness. Its genus exceeds one, since
+\[
+              (K_Y+(d-1)H)(d-1)H
+                 =(d-1)\big((K_Y+H)H+(d-2)H^2\big)>0
+\]
+by the genus bound for a general hyperplane section, or just $(K_Y+H)H\ge-2$. The curve of lines through $x$ in the good open is birational to this polar curve, a contradiction. Indeed the doubled point is recovered on the good open, and the line is determined by $p$ and $x$. A one-dimensional family occurs there by the marked incidence.
+
+\subsection*{Two distinct residual points}
+In this case both $F_i$ have irregularity zero on resolution. For distinct surfaces they are unirational, and for the symmetric square use the sum of the Albanese maps, which would be nonconstant on a unirational variety if the irregularity were positive. We will move the observation point $x$ off $X$ before specializing it to the first surface. The justification for this move matters, since only the fibers over general points of $X$ are initially known to be rational.
+
+\clearpage
+\step{Smoothness over a general point of $X$} We claim that $\mu:W\to\PP^4$ is smooth over such a point. At a line with distinct residual points $p,q$, away from them, the image of the differential in the normal space to the line is the span of the sums
+\[
+                  u\,dp(v)+w\,dq(v)\pmod{\langle p,q\rangle},
+                               \quad v\in T A,
+\]
+where $u,w$ are both nonzero and we use local vector lifts. On the open where the endpoints vary independently this rank is constant along the line off the endpoints. For boundary points of the parameter space the two derivatives need not be independent. To avoid this issue use a resolution of the graph over smooth models of the product, or of its unordered quotient, which is an isomorphism over distinct images. This is possible since there the line and the unordered pair are already morphisms. The product description over distinct images gives independent variations even when the maps of the individual resolutions drop rank. The image of the critical points of this type is therefore contained in a proper set swept by lines, which cannot contain $X$. The endpoints themselves lie in $F_1\cup F_2$.
+
+On the boundary where $p=q$, record $(p,L)$ with $L$ the limiting line. Necessarily $L\subset T_pX$. A locus of such pairs has dimension at most three since these are boundary parameters. If its lines through their varying points could supply critical values dense in $X$, we can assume the pairs have dimension three and their universal lines dominate $\PP^4$. Indeed a smaller line union could only contain $X$ by being equal to it, which is impossible.
+
+There are only two possibilities for a three-dimensional family of these pairs. If $p$ varies on a curve, $L$ runs over the whole plane of tangent directions of $X$ at $p$. If $p$ varies on a surface we necessarily have $F_1=F_2$, and $L$ is a limit of chords at a smooth general point of this surface, so it runs over all tangent directions of the surface there. Each family of pairs is thus uniruled.
+
+\clearpage
+For this family of pairs take the differential of its own universal line evaluation, using a smooth general parameter. Modulo motion on $L$ it is a square matrix of order three of linear forms on $L$, given by the tangent map to the Grassmannian. The determinant is a nonzero cubic by dominance. At $p$ its rank as a matrix is at most one. This is immediate for a moving point on a curve, and in the second case one quotients the two-dimensional tangent space of the surface by the direction of $L$. Thus the determinant vanishes to order at least two at $p$.
+
+Any critical point of $\mu$ dominating a general such pair is also critical for this smaller family. More precisely, if a component of the critical locus gives dense values in $X$, its image in pairs is one of the three-dimensional families above. On the closure in $A$ of its parameter image the map to the pair family is generically submersive onto that image by generic smoothness. Thus all the smaller family's line motions at a general such point are available in the differential of $\mu$. Away from $p$ there is at most one remaining root of the determinant. It is rationally determined by the pair. This would give a dominant rational map from the uniruled three-dimensional pair family to $X$, impossible. This proves the smoothness claim.
+
+The fiber over general $x\in X$ is therefore a smooth rational curve. Indeed the good marked incidence gives an irreducible rational dense open, and an extra curve component over general $x$ would give a divisor in $W$ mapping onto $X$ from the boundary, excluded above. Proper smoothness on an open of the ambient space now gives smooth connected genus-zero fibers over general $z\in\PP^4$.
+
+\subsection*{Specializing the observation point}
+Fix general $p\in F_1$, and in an affine chart move the observation point as
+\[
+                   z(t)=p+t v
+\]
+with $v$ general in the ambient four-space. For $t\ne0$ general the fiber is smooth of genus zero. Let $D$ be the projective hyperplane spanned by $T_pF_1$ and the direction $v$. The section $D\cap F_2$ has positive geometric genus by our tangent hyperplane argument since the lines joining $F_1,F_2$ fill $\PP^4$.
+
+\clearpage
+We show that this section occurs birationally in the limit of the fibers. Take $q$ general on it, hence off $T_pF_1$ and smooth on $F_2$ with transverse hyperplane intersection. Use local coordinates on $F_1$ with embedding $\varphi$, $\varphi(0)=p$. The line from $p'=\varphi(tu)$ to variable $q'\in F_2$ contains $z(t)$ if
+\[
+          v=\frac{\varphi(tu)-p}{t}+s\big(q'-\varphi(tu)\big)
+\]
+for some scalar $s$. At $t=0$ this reads
+\[
+                         v=d\varphi_0(u)+s(q'-p).
+\]
+It has a solution with $q'=q$ and $s\ne0$, since $q$ is in the chosen hyperplane but off the tangent plane. Its differential in $(u,s,q')$ is surjective since $T_qF_2$ is transverse to $D$. Thus by the implicit function theorem the marked line at $p,q$ occurs in the limit. At distinct points the two endpoints are retained by the parameter model, including in the unordered case. With $p$ fixed we recover $q$, so this is a curve birational to the section.
+
+This is impossible in a one-parameter limit of rational curves here. To see it directly, take the closure of the dominating family over the parameter line and a smooth projective surface model resolving its map to $W$. The generic genus-zero fiber has a point by Tsen's theorem, so the model is birational over the parameter line to a ruled surface. Resolve this birational map from the ruled surface by point blowups. Every fiber of the resulting model is a union of rational curves, whose images cover the limiting fiber by properness. None can map onto the positive-genus curve just obtained.
+
+This excludes the last case of a stabilized map and proves \cref{th:allthree}.\hfill$\square$
+
+\stated{\textbf{Why the two degrees differ.} If $X$ contains a rational curve, for instance a line, the rational family of tangent lines along it supplies a dominant correspondence of degree at most $d-2$. Its parameter space is a plane bundle over a rational curve and its lines fill $\PP^4$ since the tangent hyperplanes vary. Thus $U\le d-2<S=I$ in this case.}

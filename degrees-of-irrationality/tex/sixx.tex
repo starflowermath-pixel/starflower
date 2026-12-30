@@ -1,0 +1,163 @@
+\topic{A very general sextic threefold}\label{sec:sixx}
+\begin{theorem}\label{th:sixx}
+On a very general sextic $X\subset\PP^4$ one has $U=S=I=5$.
+\end{theorem}
+Here the canonical system is linear and four dependent points need not determine a unique conic. We use a second contraction of the trace to distinguish one conic in a pencil.
+
+\subsection*{The collinear cases}
+The proof of \cref{sec:residual} applies to four collinear points. Indeed $r=2$, so the lower bounds for moving components with $j=2,3$ are three, and $l\ge2$ for $j=1$ contradicts the ramification bound $2l\le3$. We use that there are no rational curves on a very general sextic threefold, see \arx{math/0204256v1}{Clemens--Ran, Theorem 0.1, p.~3}.
+
+For three points the canonical relation forces collinearity. We explain the variation argument on the line $L$. Use the notation $M,S,N,B_i$ of \cref{sec:conics}. As there, the inverse differentials $B_i$ interpolate to a map $M|_L\to(S\oplus T_y\PP^3)\otimes\cO_L$. Indeed the top-form relation annihilates linear values at three points and the first contraction gives a single relation on $B_i(\sigma(x_i))$, since $p=1$. Thus those values interpolate linearly, and the quadratic relations vanish on the line by three zeros. The normal field of the line motion vanishes at the moving argument since on $L$ the composite has entries of degree at most two. Consequently motions of $F$ fixing $L$ contain all equations vanishing on $L$.
+
+Now $N_{L/\PP^4}=\cO(1)^3$. The line parameter space has dimension six. With $V_i$ the binary forms of degree $i$, the quotient of the equation space by motions fixing $L$ is $V_6/E$ of dimension three. Formula \eqref{eq:conicA} gives $J(l A(P))=[lP]$ for a surjection $A:V_5\to\CC^3$, by the evaluation-kernel calculation there. Thus $V_1\ker A\subset E$, with $\dim\ker A=3$ and $\dim E=4$. The binary subspace calculation forces a fixed cubic factor in $E$. By the line stabilizer every root of that cubic has higher multiplicity in $F|_L$. Hence the three points are all the roots and their multiplicities are two by transitivity.
+
+\clearpage
+Such lines cannot vary in a unirational threefold. In the notation of \cref{sec:lines} take $G=\operatorname{Gr}(2,5)$ and $Z=\PP(E_3)$, with tautological line $A$ and $\alpha=A^*$. Impose $F|_L\in A^2\subset E_6$. This is a smooth kernel bundle over $Z$ of dimension $N+3$. Its canonical class is
+\[
+          -(5+6)L-4\alpha+21L+2\alpha=10L-2\alpha ,
+\]
+where $L$ in this display denotes the Pl\"ucker class. On the open of equations without lines $2\alpha=0$. Thus there are nonzero top forms on each component of a general fiber, generated at every point, by generic smoothness and adjunction. The map from $\PP^3$ to that fiber is generically finite onto a component, since the lines cover $X$ with finite intersections. This contradicts the forms.
+
+\subsection*{Four points spanning a plane}
+Suppose an integral correspondence of degree four over $\PP^3$ exists. Its points form a projective frame $\Gamma=\{x_1,\ldots,x_4\}$ in a plane $\Pi$, since the canonical relation has all coefficients nonzero. Use a spread as in \cref{sec:residual}, with a local ordering. The space of frames is homogeneous of dimension $6+8=14$. The map $(F,y)\mapsto(F,\Gamma)$ has rank $N+3$, since the branch maps to $X$ at fixed $F$ have rank three. Its differential image projects surjectively onto the frame directions. Thus the subspace $I_\Gamma\subset S$ of variations of $F$ admitting a lift fixing the frame has codimension eleven.
+
+Let $V=T_y\PP^3$. Write the inverse differential on $M(x_i)$ as $G\mapsto(G,\beta_i(G))$ and extend each $\beta_i$ linearly to $S$. On equations vanishing on $\Gamma$ the map
+\[
+              G\mapsto\big((\beta_i-\beta_4)(G)\big)_{i=1}^3\in V^3
+\]
+has kernel $I_\Gamma$ by uniqueness of the lift fixing any one point. Hence its rank is $11-4=7$. The differences vanish on equations vanishing on $\Pi$. Indeed use the first contraction with $H(z)LG-L(z)HG$ as in \cref{sec:residual}, $L$ vanishing on $\Pi$, to obtain the trace relation for every linear $H$. Uniqueness of the relation among the four frame vectors gives equal values of all $\beta_i(LG)$.
+
+
+\clearpage
+\subsection*{The intrinsic conic}
+Choose homogeneous representatives of the marks $e_1,e_2,e_3,e_1+e_2+e_3$, with coordinates $X_i$ on their plane, lifted to the ambient space. The trace weights in these trivializations are proportional to $(1,1,1,-1)$. Fix a polynomial splitting from the plane using these coordinates. There is a $V$-valued linear functional $D$ on plane septics with
+\[
+                D(X_iG)=(\beta_i-\beta_4)(G)
+\]
+for all plane sextics. In fact apply the first contraction to $X_i(z)X_jP-X_j(z)X_iP$ for quintics $P$. The resulting symmetry on $X_i X_j P$ gives exactly the compatibility needed to define $D$ on monomials.
+
+For a fixed quintic $P$ put $D_{ij}=D(X_iX_jP)$. In the next contraction use the bivector
+\[
+            \sum_{\text{cyclic }(i,j,k)}
+                     X_i(z)\,(X_jP)\wedge(X_kP).
+\]
+It is in $\bigwedge^2 M(1)$, meaning $(\bigwedge^2 M)\otimes\cO(1)$, by contraction with evaluation at $z$. The corresponding $(N+1)$-form has trace zero. Project the two slots of the resulting relation on inverse differentials by $(G,v)\mapsto v-\beta_4(G)$. The fourth term vanishes. The other three give
+\[
+  D_{12}\wedge D_{13}-D_{12}\wedge D_{23}+D_{13}\wedge D_{23}
+  =(D_{12}-D_{23})\wedge(D_{13}-D_{23})=0 .
+\]
+Put $Q_1=X_1 X_2-X_2 X_3$, $Q_2=X_1 X_3-X_2 X_3$. These generate the plane ideal of the frame, by the transverse intersection of the two conics. The maps $P\mapsto D(Q_jP)$ have dependent values for every $P$. They are linearly dependent as maps, or their images lie in a common line. Indeed if one has rank at least two, evaluating on sums with two independent images forces a constant ratio, also giving zero on its kernel. If both have rank at most one, test off the two kernels.
+
+A common image line would put the three differences on sextics through the frame in the cube of that line, contrary to rank seven. Therefore a unique member $Q$ of the pencil satisfies $D(QP)=0$ for every $P$. Equivalently
+\[
+                          H^0(\cI_Q(6))\subset I_\Gamma.
+\]
+Use the equality $V_1^{\rm pl}V_4^{\rm pl}=V_5^{\rm pl}$ for forms on the plane and the conclusion for equations through $\Pi$. This characterizes $Q$ intrinsically, so it varies rationally, is equivariant, and descends from the ordered frame.
+
+\clearpage
+\subsection*{Which equations can have this conic?}
+Every tangent direction given by an equation through $Q$ lifts with $Q$ fixed. For a reducible conic this follows already from the frame, which admits only three such conics. Suppose $Q$ is smooth. Work on the smooth local fiber where the frame is fixed, immersed into equation space. Its tangent is $I_\Gamma$. The conic varies in a fixed pencil, so write its differential as $\lambda\,Q'$ for a functional $\lambda$ and an independent member $Q'$, using an affine coordinate on the pencil. On this fiber the fields $F\mapsto Q(F)P$ for fixed plane quartics $P$ are tangent. Their brackets show
+\[
+               Q'\big(\lambda(QP)P'-\lambda(QP')P\big)\in I_\Gamma .
+\]
+But $I_\Gamma|_Q$ has dimension $13-11=2$, while $Q'$ times the quartics restrict to a space of dimension nine. If $\lambda(QP)\ne0$ the brackets would give dimension at least eight. The bracket with any constant field vanishing on the plane similarly forces $\lambda$ to vanish there. This proves the assertion.
+
+Here is a useful consequence for any such moving curve $Q$. Write $\mathcal G$ for its homogeneous parameter space. If the image of $(F,y)\mapsto(F,Q)$ has dimension $N+3$ and its tangent contains all directions $(G,0)$ with $G|_Q=0$, its closure is, generically, the full inverse image of a locus of pairs $(Q,F|_Q)$. Indeed the differential to restricted pairs kills the entire kernel of restriction, so by generic smoothness the general fiber has dimension that of the affine space of extensions. It fills that space after closure. Equivalently the inverse image of the restricted closure is an irreducible affine bundle of exactly the dimension of our image closure. In particular the tangent to the locus of restricted pairs is fixed while varying a general extension.
+
+For smooth conics $\dim\mathcal G=11$, and the image dimension is $N+3$ since a fixed conic gives finitely many frames on $X$. There are no conics on general $X$, by the thirteen conditions. At a fixed general $Q$ the allowed restrictions have tangent
+\[
+               W\subset V_{12},\qquad \dim W=13-(11-3)=5.
+\]
+Use $J:H^0(\mathcal N)\to V_{12}/W$ of \cref{sec:conics}, where $\mathcal N=\cO(4)\oplus\cO(2)^2$ on the binary parameter line. Changing the extension by a form $G$ vanishing on $Q$ changes $J(u)$ by $-[dG(u)]$. Indeed the differential of the restriction map in a local trivialization has this extra term before solving for the compensating equation variation.
+
+\clearpage
+\subsection*{Four-point interpolation on a smooth conic}
+Take binary representatives $(s_i,t_i)$ for the marks and $l_i=s_i t-t_i s$. Write $c_i$ for the trace weights in the new trivializations, so they annihilate $V_2$. With a fixed splitting of restriction to $Q$, we claim that for each $P\in V_{11}$ the four lifts $B_i(l_i P)$ are linear in $l_i$. To see this, take $H\in V_1$ and lift $Hs,Ht$ to plane linear forms. Apply the first contraction using these two forms and a quintic restricting to $R\in V_{10}$. It gives
+\[
+                  \sum_i c_i H(s_i,t_i) B_i(l_i H R)=0 .
+\]
+Indeed products in the chosen ambient lifts may differ from the splitting by equations through $Q$. The $B_i$ agree on those equations by the definition of $I_\Gamma$, and the sum of the errors vanishes by the relation on $V_2$. The tensors $H\otimes HR$ span $V_1\otimes V_{11}$. Use $s,t$ first and recover $s\otimes t^{11},t\otimes s^{11}$ with $s+t$. Thus there are two independent relations with weights $c_i H(s_i,t_i)$ for each fixed $P$. Linear interpolation follows.
+
+Composing with the conic motion gives for every $P$ a linear map $u_P:V_1\to H^0(\mathcal N)$ satisfying
+\[
+      J(u_P(l))=[lP],\qquad u_P(l_i)(s_i,t_i)=0 .
+\]
+These depend linearly on $P$. Let $\mathcal L$ be the space of maps $u$ satisfying the four evaluation conditions. The map
+\[
+        u\mapsto \big(x\mapsto u(l_x)(x)\big)\in V_5\oplus V_3\oplus V_3
+\]
+on all maps is onto by multiplication, with kernel the eight-dimensional space $u(l)=lA$ for $A\in H^0(\mathcal N(-1))$. Thus $\dim\mathcal L=10$. Its evaluated values form $(R_4 V_1,0,0)$, where $R_4$ is a quartic with the four marked zeros.
+
+Put $b=\dim W^-$ for $W^-=\{P\in V_{11}:V_1P\subseteq W\}$. The image of $P\mapsto u_P$ has dimension at least $12-b$ by its $J$ equation. Thus $2\le b\le4$, the upper bound by binary growth. Also $\dim V_1 W=10-b$ from the intersection of $sW$ and $tW$.
+
+\clearpage
+Choose any linear lift $\widetilde J$ of $J$ to $V_{12}$. Consider
+\[
+ \mathcal L\longrightarrow V_{13}/V_1W,\qquad
+ u\longmapsto [x\mapsto \widetilde J(u(l_x))(x)] .
+\]
+This is independent of the lift. It vanishes on every $u_P$ since $l_x(x)=0$, so its rank is at most $b-2$.
+
+Vary $F$ by $Q$ times a plane quartic, lifted to the ambient space. The restriction $g\in V_8$ of the quartic is arbitrary. Keep the same four marks, possible since they are finite choices over the restricted pair and the extensions vary freely. More precisely the image with marks is a component after finite base change over the restricted pairs, by the same fiber dimension argument. Choose the splitting of the normal bundle so that its projection on $\cO(4)$ is given by differentiating the chosen lift of $Q$. This is possible since on the within-plane normal subbundle the derivative is the identity.
+
+On a fixed complement to $u(l)=lA$ in $\mathcal L$, identified by evaluation with $R_4 V_1$, the map above changes by
+\[
+                         R_4 H\mapsto -[g R_4 H].
+\]
+If $b=2$ the map must vanish for general extensions, impossible since even for fixed nonzero $H$ the changes before quotient span dimension nine and $\dim V_1W=8$. If $b=3$ its rank must be at most one. Yet for a fixed $[H]\in\PP^1$, vanishing on $R_4H$ imposes at least $9-7=2$ independent affine conditions on $g$. Their union cannot contain general $g$.
+
+It follows that $b=4$. Binary growth gives $W=V_1 W^-=H_8 V_4$ with fixed factor of degree eight. The conic stabilizer acts as before, so $F|_Q$ has at most four distinct roots. The marks account for all of them, and transitivity now forces multiplicity three at each. Thus $F|_Q$ is the cube of a binary quartic.
+
+\clearpage
+\subsection*{The cube locus}
+We show that a three-dimensional family as above cannot be unirational. Include all plane conics, even double lines. On $\operatorname{Gr}(3,5)$ let $U_0$ be the universal subbundle and $L=\det U_0^*$. Take
+\[
+  \mathcal G=\PP(\sym^2 U_0^*),\quad \zeta=\cO(1),\qquad
+  E_j=\sym^j U_0^*/\big(Q\cdot\sym^{j-2}U_0^*\big).
+\]
+Projectivizations here parametrize lines. We have $K_{\mathcal G}=-9L-6\zeta$, $\rk E_j=2j+1$ and $c_1 E_j=j^2 L+\binom{j}{2}\zeta$, by the quotient sequence, whose subbundle includes the twist $-\zeta$. On $Z=\PP(E_2)$ use $\alpha=\cO(1)$, and resolve the rational cube map $Z\rat\PP(E_6)$ by principalizing its base ideal on $\widetilde Z$, isomorphically off the base. Its hyperplane pullback is $3\alpha-D$ with $D$ the divisor of that ideal.
+
+We claim $K_{\widetilde Z/Z}\ge2D$. A nonzero class $G$ with $G^3=0\bmod Q$ requires $Q=l^2$ and $G=lm\bmod Q$ with $m$ independent of $l$. Three local components of the cube have independent differentials there. Indeed, using the fixed representative $lm$ and varying $Q$, the derivative is $-l m^3\,\delta Q\bmod l^2$, of rank three. These components extend to local coordinates. Along a divisor of order $b>0$ for the base ideal, their three pulled-back differentials wedge to order at least $3b-1\ge2b$, by factoring out a local equation to power $b$ before differentiating. This proves the claim.
+
+Impose that $F|_Q$ lies in the resolved cube line. The kernel bundle is smooth of dimension $N+3$, proper over equation space. Over equations without conics or lines the chosen line is trivialized by $F|_Q$, so $3\alpha=D$. The canonical class there is
+\[
+              23L+8\zeta-5\alpha+K_{\widetilde Z/Z}.
+\]
+Indeed $K_Z=-13L-7\zeta-5\alpha$ and the quotient conditions add $c_1 E_6$. Three times the displayed class is the sum of $3(7L+8(\zeta+2L))$, generated since $U_0\otimes L$ is generated, and $3K_{\widetilde Z/Z}-5D\ge0$. By generic smoothness and adjunction a general fiber has a nonzero pluricanonical form on each component meeting the smooth-conic open. There the cube root up to scalar is unique. The resulting generically finite map from $\PP^3$ to such a component is impossible by pullback.
+
+\clearpage
+\subsection*{The reducible conic and its lines}
+Each component $L_i$ contains two of the four marks. For an equation $G$ through $L_i$, the two inverse lifts at these marks agree. Indeed, after restriction to the plane their difference is $D(HG)$ where $H$ vanishes on the other two marks. For example the pair $1,2$ gives $H=X_1-X_2$ and $1,4$ gives $H=X_1$. Thus $HG$ is divisible by $Q$. The common lift fixes both marks and hence $L_i$.
+
+The two lines are interchanged by monodromy since the marks are transitive. On their degree-two parameter cover a selected line still sweeps $X$ by the marks, so the image in the space of $(F,L_i)$ has dimension $N+3$. As before the closure is generically the full inverse image from the space of restrictions. This applies also if we keep its marked unordered pair, a finite choice. For a fixed line the allowed binary sextics form an invariant locus of dimension $7-(6-3)=4$. There must be at least three distinct roots since at most two gives dimension at most three including scale. Thus the projective stabilizer is finite and the general restriction is in a single open $\GL_2$ orbit, also with the selected pair. Irreducibility over a fixed line follows by homogeneity and connectedness of its stabilizer in the ambient group.
+
+Every root type in this orbit sweeps $X$ for general $F$. Here are details of the necessary dominance. Use the reduced orbit marking a root, finite \'etale over the original orbit by the finite stabilizers. Designate any one of the roots at a point $z$ of the selected line. In the six-dimensional space of restrictions vanishing at $z$ the orbit with that designated root has dimension three, by transitivity on points. Moving the line through $z$ gives three direction variables. In line coordinates with $z$ at the zero of $t$, their first-order changes of $F|_{L_i}$ are $t$ times the three normal derivatives, arbitrary quintics for general extensions. Hence these changes surject onto the three-dimensional quotient by the orbit tangent. The incidence with designated root submerses onto $(F,z)$ with $F(z)=0$. This holds for each choice in the orbit. Equivalently one can label all roots on a finite cover and use the same test there.
+
+Consequently every multiplicity $m_i$ is at most two. A root of multiplicity at least three would be unique since there are at least three distinct roots. It would give a rational map to $X$ on the parameter cover of degree two over $\PP^3$, dominant by the preceding argument. This contradicts the canonical relation for degree at most two.
+
+\clearpage
+\subsection*{Invariant forms for the line orbit}
+Fix a representative sextic $f$ on $\CC^2$ with the indicated pair of roots. On $\operatorname{Gr}(2,5)$ use $U_0,L$ as before, $E_6=\sym^6 U_0^*$. Put
+\[
+         Z=\PP(\Hom(U_0,\CC^2)),\qquad \xi=\cO(1).
+\]
+The rational map $[A]\mapsto[f(A)]$ to $\PP(E_6)$ is resolved by blowing up the disjoint codimension-two loci of maps whose image is a root. Let $D_i$ be their exceptional divisors. Indeed the linear factor for that root vanishes in its two coefficients, and after blowup and division gives a nonzero linear form. The other factors stay nonzero. The hyperplane pullback is $6\xi-\sum m_i D_i$.
+
+Impose that $F$ restricted to the line lies in the selected sextic line on this blowup. The resulting smooth kernel bundle again has dimension $N+3$ and is proper over the space of equations. On the open of equations without lines, $F$ trivializes the selected line. The canonical class on the incidence is
+\[
+                       14L-4\xi+\sum D_i
+\]
+from $K_Z=-7L-4\xi$, the blowup and $c_1 E_6=21L$. Write $\lambda=f(A)/F|_{L_i}$, using $L_i$ here for the chosen line on which $A$ acts. This is a section of $6\xi$ with divisor $\sum m_i D_i$. The determinant of $A$ is a section of $2\xi+L$ vanishing on each $D_i$. Consequently
+\[
+        \frac{(\det A)^4}{\lambda^2}\ \cdot\
+         \text{the canonical section of }\cO\Big(\sum D_i\Big)
+                 \ \cdot\ h,\qquad  h\in H^0(10L),
+\]
+gives regular top forms on general fibers by adjunction. The orders along $D_i$ are at least $5-2m_i\ge1$. On invertible maps these forms can be made nonzero or zero at will on either of two distinct lines by choosing $h$.
+
+\clearpage
+Let $H$ be the finite projective group preserving $[f]$ and the selected unordered pair. The forms just constructed are $H$-invariant. To check this, lift $H$ to $\mathrm{SL}_2$ acting on the target of $A$. The determinant contribution to the canonical bundle from $\Hom(U_0,\CC^2)$ is trivial under this action. The exceptional sum is invariant, and the selected line is trivialized equivariantly by $F$. It remains to check the character by which $f$ transforms. The marked multiplicities agree by transitivity on the four points. Make the marked pair $0,\infty$, both of multiplicity $b$. On a diagonal element with entries $u,u^{-1}$ the two extreme nonzero coefficients transform by $u^{6-2b}$ and $u^{-(6-2b)}$. The common character therefore squares to one. An antidiagonal element squares to $-1$ and again the character squares to one.
+
+Over a general $y\in\PP^3$ take both lines of the distinguished conic and, for each, all projective parametrizations $[A]$ compatible with the restriction and its selected pair. These form a finite cover over an open, with a torsor under $H$ for each line. Its map to the general incidence fiber is generically finite onto components, by dimension and dominance for the lines. The sum of the traces of the pulled-back top forms must be zero on $\PP^3$, taking smooth projective models of the cover. At a general parameter the terms for a given line agree by invariance, including the differential factors, since the local sections for its parametrizations differ by fixed group elements. Choose $h$ vanishing on the second line in the Grassmannian and nonvanishing on the first. Then the trace is a nonzero multiple of a nonzero form at this parameter. This contradiction finishes the reducible case and proves \cref{th:sixx}.\hfill$\square$
+
+\smallnote{The marked pair is important here. An arbitrary symmetry of a sextic need not have square-trivial character on the form. The trace uses the whole finite torsor of compatible parametrizations, so no rational choice of coordinates on the varying line is required.}

@@ -1,0 +1,8 @@
+*.pdf binary
+*.xlsx binary
+Makefile text eol=lf
+*.py text eol=lf
+*.tex text eol=lf
+*.lean text eol=lf
+*.bib text eol=lf
+*.md text eol=lf

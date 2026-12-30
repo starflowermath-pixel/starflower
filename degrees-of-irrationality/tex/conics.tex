@@ -1,0 +1,114 @@
+\topic{The conic case at degree twice the dimension}\label{sec:conics}
+We finish \cref{th:irrhyp}. Suppose $n\ge4$, $d=2n$, $p=n-2$, $k=2p+2=2n-2$. In a correspondence as above suppose that the general points $x_1,\ldots,x_k$ lie on a conic $Q$ and are not collinear. By the small-set argument $Q$ is unique. It is either smooth, or two distinct lines with $n-1\ge3$ points on each away from the vertex. No such conic is contained in a very general $X$. For the smooth case it imposes $2d+1=4n+1$ conditions, more than the $3n+2$ parameters of plane conics, and the other case would require lines on $X$.
+
+\subsection*{Lifting the motion of the hypersurface}
+Use the spread of \cref{sec:residual}. At a general parameter $(F,y)$ with $y\in\PP^n$, each branch $(F,y)\mapsto(F,x_i)$ is a local isomorphism into $\cX$. Denote by
+\[
+                  B_i:M(x_i)\longrightarrow S\oplus T_y\PP^n
+\]
+the inverse differential on the subspace of motions fixing $x_i$. Its first component is the inclusion in $S$. We claim that the $B_i$ are the values at $x_i$ of a single vector bundle homomorphism
+\begin{equation}\label{eq:interpolate}
+                   B:M|_Q\longrightarrow (S\oplus T_y\PP^n)\otimes\cO_Q .
+\end{equation}
+The trace of top forms gives scalars $c_i\ne0$ from the branch Jacobians, with $\sum_i c_i P(x_i)=0$ for every ambient polynomial $P$ of degree $p$. We use fixed trivializations of $\cO(1)$ at these points. Applying trace to $(N+n-1)$-forms on the total space gives
+\[
+        \sum_i c_i P'(x_i)B_i(\sigma(x_i))=0,\qquad
+     \sigma\in H^0(M(1)),\quad \deg P'=p-1 .
+\]
+Indeed contract the volume form with $P'\sigma$ as in \cref{sec:residual}. On inverse branches contraction introduces the inverse differential and the same Jacobian. A regular form of this degree on the parameter base times $\PP^n$ vanishes as $N+n-1>N$. The étale change in the equation variables is common to all sheets.
+
+Restrictions of polynomials of degree $p-1$ to the $k$ points have rank $2p-1=k-3$. On a smooth conic this is interpolation on $\PP^1$. On two lines it follows from the two sets of $p+1$ points and agreement at the vertex. Thus the allowed vectors of values in the last relation, coordinate by coordinate, are exactly restrictions of linear forms. These work by the top-form relation and form a space of dimension three.
+
+\clearpage
+By uniqueness, interpolation for each $\sigma$ gives a linear map from the constant bundle of sections of $M(1)$ on $Q$ to $(S\oplus T_y\PP^n)\otimes\cO_Q(1)$. It kills the kernel of evaluation onto $M(1)|_Q$. Indeed that kernel is generated after twist one. To check this on ambient projective space, $M$ is $1$-regular in the sense of Castelnuovo--Mumford by
+\[
+               0\to M\to S\otimes\cO\to\cO(d)\to0.
+\]
+Use surjectivity on global sections and the cohomology of line bundles. Thus $M(1)$ is generated and $0$-regular. Its evaluation kernel is $1$-regular by the same long exact sequence argument, so generated after twist one. The resulting quadratic relations vanish on all $k$ points, hence on $Q$: a quartic on $\PP^1$ has at least six zeros here, and a quadratic on each of two lines at least three. This proves the factorization and gives \eqref{eq:interpolate} after untwisting. The first component is the inclusion everywhere, by the same uniqueness on generators.
+
+Let $\mathcal G$ be the parameter space of conics of the given type. Use just the stratum of distinct pairs of lines when $Q$ is reducible. Let
+\[
+       \mathcal T\subset S\oplus T_Q\mathcal G
+\]
+be the image of the differential of $(F,y)\mapsto(F,Q)$, of dimension $N+n$ since a conic determines finitely many possible marked points and evaluation dominates $X$. It projects onto both summands, onto the second by the group action in the spread. Define
+\[
+ I=\{G\in S:(G,0)\in\mathcal T\},\qquad
+ J:T_Q\mathcal G\longrightarrow S/I,\qquad J(\dot Q)=[G]
+       \quad\text{if }(G,\dot Q)\in\mathcal T .
+\]
+Then $J$ is well defined and surjective, with $\dim(S/I)=\dim\mathcal G-n$. The letter $I$ in this calculation denotes a vector subspace only. Composing $B$ with the conic differential gives a bundle map $s:M|_Q\to T_Q\mathcal G\otimes\cO_Q$ satisfying
+\begin{equation}\label{eq:Js}
+                (G,s_x(G))\in\mathcal T,\qquad J(s_x(G))=[G].
+\end{equation}
+At $x=x_i$ the conic motion fixes the point $x_i$ to first order. We will use the strength of this condition when imposed at all the marked points with the same bundle map.
+
+\clearpage
+\subsection*{Smooth conics}
+Identify $Q$ with $\PP^1$ and measure degrees in this parameter. Then
+\[
+  T_Q\mathcal G=H^0(\mathcal N),\qquad
+  \mathcal N=N_{Q/\PP^{n+1}}\simeq\cO(4)\oplus\cO(2)^{n-1}.
+\]
+Indeed use the normal bundle sequence through the plane, which splits by $H^1(\cO(2))=0$. Write $V_j=H^0(\PP^1,\cO(j))$. The restriction $S\to V_{2d}$ is onto. With a linear splitting one has
+\[
+ M|_Q\simeq H^0(\cI_Q(d))\otimes\cO\ \oplus\
+                         V_{2d-1}\otimes\cO(-1).
+\]
+In the second summand identify the fiber over $x$ with $l_x V_{2d-1}$, where $l_x$ is a linear binary form vanishing at $x$.
+
+The composite of $s$ with evaluation in $\mathcal N$ is zero at every $x_i$. Its entries have degree at most five in the splittings above, so it vanishes everywhere. For $G$ vanishing along $Q$ the motion $s_x(G)$ is constant as a section of the fixed vector space $H^0(\mathcal N)$, and vanishes at every $x$ as a normal field. Thus $s_x(G)=0$. In particular $I$ contains $H^0(\cI_Q(d))$. Put $E=I|_Q\subset V_{2d}$. We have
+\[
+               \dim(V_{2d}/E)=2n+2,\qquad \dim E=2n-1 .
+\]
+The kernel of evaluation of $H^0(\mathcal N)$ is $H^0(\mathcal N(-1))\otimes\cO(-1)$ by the same binary divisibility. Thus $s$ between the two moving summands is given by a constant linear map
+\[
+              A:V_{2d-1}\longrightarrow H^0(\mathcal N(-1)).
+\]
+Identifying $S/I$ with $V_{2d}/E$, \eqref{eq:Js} gives
+\begin{equation}\label{eq:conicA}
+                 J(l A(P))=[lP]\qquad(l\in V_1,\ P\in V_{2d-1}).
+\end{equation}
+For general $l$ the right side spans the quotient as $P$ varies, since $E$ is nonzero and not all its elements vanish at the zero of $l$. As $h^0(\mathcal N(-1))=2n+2$, this forces $A$ onto. Hence $R=\ker A$ has dimension $2n-2$ and $V_1 R\subseteq E$.
+
+\clearpage
+For any nonzero subspace $R$ of binary forms of fixed degree, $\dim V_1 R\ge\dim R+1$, and equality forces $R$ to be all multiples in its degree of one fixed form. To see this, $sR,tR$ for independent linear forms $s,t$ cannot coincide, by taking the minimum vanishing order at $s=0$. Their intersection is $stR'$ with $R'=\{f:sf,tf\in R\}$. At equality $\dim R'=\dim R-1$, so if $\dim R>1$ the same bound gives $V_1 R'=R$ and equality again. Induct down to dimension one.
+
+Applying this to \eqref{eq:conicA}, we conclude
+\[
+                    E=H V_{2n-2},\qquad \deg H=2n+2 .
+\]
+The stabilizer of the conic induces the full projective linear group of the binary coordinate, by the symmetric square representation on its plane. In particular $E$ contains $F|_Q$ and all its infinitesimal changes by that group: the conic stays fixed in the translated spread. At every root of $H$ the order of $F|_Q$ is therefore at least one larger than its multiplicity in $H$, by differentiating in a direction nonzero at the root.
+
+Consequently $F|_Q$ has at most $4n-(2n+2)=k$ distinct roots. All $k$ marked points must be all the roots. By irreducibility of the correspondence over the plane of parameters $\PP^n$, monodromy is transitive on these points, and therefore their intersection multiplicities are equal. This would imply $2n-2\mid4n$, or $2n-2\mid4$, impossible for $n\ge4$.
+
+\subsection*{Two lines}
+Write $Q=L_1\cup L_2$ and $o=L_1\cap L_2$. We may order the lines locally. Each line has normal bundle $\cO(1)^n$ in $\PP^{n+1}$. A tangent vector to $\mathcal G$ is a pair of line motions satisfying the incidence condition. Equivalently, move the vertex in $\PP^{n+1}$ and move both lines through it. Thus
+\[
+             \dim\mathcal G=n+1+2n=3n+1,\qquad\dim S/I=2n+1.
+\]
+On $L_i$, let $s^i_x$ be the $i$-th line motion of $s_x$. The decomposition of $M|_{L_i}$ is the constant space of equations vanishing on $L_i$ plus $V_{d-1}\otimes\cO(-1)$ for that line. Evaluating the normal field $s_x^i$ at $x$ gives entries of degree at most two. They vanish at the $n-1\ge3$ marks there, hence vanish on all of $L_i$.
+
+\clearpage
+For $G$ vanishing along $L_i$ the $i$-th motion is constant and therefore zero on that line as a normal field. For a general $G$ with $G(x)=0$ write $G|_{L_i}=l_x P$. As in the smooth case there is a fixed linear map
+\[
+                 A_i:V_{d-1}\longrightarrow\CC^n,\qquad
+                 s^i_x(G)=l_x A_i(P).
+\]
+The interpolation \eqref{eq:interpolate} is a bundle map on the entire conic, so these statements agree at the vertex for both lines, with the same $s_o(G)$ for $G(o)=0$. In particular for \emph{every} such $G$, $s_o(G)$ moves both lines through the fixed point $o$. Its first-order vertex motion is zero since the tangent lines there are distinct.
+
+The space $K$ of motions with vertex fixed has dimension $2n$. By \eqref{eq:Js}, $J(K)$ contains the image of $M(o)$ in $S/I$. The latter has dimension at least $2n$, since $M(o)$ has codimension one in $S$. It follows that
+\[
+          I\subseteq M(o),\qquad J|_K\text{ is injective},\qquad
+                         s_o(M(o))=K .
+\]
+The first inclusion means that $o\in X$: scalar multiplication of $F$ is an orbit direction leaving the conic fixed, so $F\in I$. The last equality implies that each $A_i$ has rank $n$, since the line motions through $o$ can be chosen independently.
+
+For fixed general $F$, the vertex now gives a rational map from $\PP^n$ into $X$. It is constant since $X$ contains no rational curves, as in \cref{sec:residual}. Hence for every $G\in M(o)$ \emph{all} lifts of $G$ in $\mathcal T$ have zero vertex motion. Indeed one such lift is $(G,s_o(G))$ and the difference of any two lifts comes from a motion of the parameter $y$ at fixed $F$.
+
+Choose $x\in L_1$ different from $o$ and an arbitrary binary form $P$ of degree $d-1$ on $L_1$ vanishing at $o$. Lift $l_xP$ to an ambient polynomial $G$. Then $G(o)=G(x)=0$, so the motion $s_x(G)$ fixes $o$ as well. Its first line motion at $o$ is
+\[
+                            l_x(o) A_1(P)=0.
+\]
+Thus $A_1$ kills a hyperplane in $V_{d-1}$ and has rank at most one, a contradiction. This completes the proof of \cref{th:irrhyp}.\hfill$\square$
+
+\smallnote{The argument at the vertex uses both lines at once. Interpolating separately without equality of the lifts at the vertex would not imply the dimension statement for $J(K)$.}

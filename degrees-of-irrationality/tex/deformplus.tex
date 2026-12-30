@@ -1,0 +1,24 @@
+\topic{Repeated projections in a correspondence}\label{sec:deformplus}
+We can remove the cap $2g+2$ in the bound for $U$ in \cref{th:variationproduct}. This gives equality for more pairs in the full moduli spaces.
+
+\begin{corollary}\label{co:deformplus}
+For independently very general curves of genera $g\ge h\ge3$ and gonalities $a,b$,
+\[
+       U(B\times D)\ \ge\ \min\{ab,\,2g-\lfloor g/h\rfloor+h-1\}.
+\]
+In particular $U=S=I=16,20,24$ respectively for $(g,h)=(6,6),(8,6),(10,6)$.
+\end{corollary}
+\begin{proof}
+Only the case of repeated first coordinates needs consideration. Write $q\ge2$ for the common multiplicity. Each row
+\[
+                    R_x=\Span\{Q(y_i):x_i=x\}\subset Q
+\]
+has dimension $q$ since $q<b$. Choose $h-q$ general canonical points of $D$ spanning a vector space $H$ complementary to every $R_x$. For each of finitely many rows this is a nonempty open condition because the canonical curve spans $Q$.
+
+Under projection $P\otimes Q\to P\otimes(Q/H)$ each $P(x)\otimes R_x$ fills the entire row in the quotient. By \cref{le:schiffer} the $P(x)$ span $P$, so $W$ maps onto the quotient. The kernel contains $h-q$ independent tensors over the chosen canonical points, by applying \cref{le:schiffer} to $D$. Thus
+\[
+                      k-1\ge gq+h-q\ge 2g+h-2 ,
+\]
+as required.
+\end{proof}
+An additional observation is that at least $g+2$ different $x$ values occur even when $D$ is fixed. Otherwise the $g+1$ distinct evaluation vectors have a unique relation with coefficients $c_x$. By uniform multiplicity and trace of one-forms, $dx=c_x\lambda$ for a common nonzero covector $\lambda$, with every $c_x\ne0$. For each form $\eta$ on $D$ put $\theta_x=\sum_{i:x_i=x}y_i^*\eta$. Trace of two-forms shows that all $\lambda\wedge\theta_x$ are equal, and their sum vanishes by one-form trace. Isolating a single value in one row contradicts rank two as in \cref{th:two}.

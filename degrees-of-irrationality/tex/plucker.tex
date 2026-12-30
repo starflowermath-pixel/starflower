@@ -1,0 +1,205 @@
+\topic{A lower bound for every smooth hypersurface}\label{sec:plucker}
+\begin{theorem}\label{th:plucker}
+Let $X\subset\PP^{n+1}$ be a smooth complex hypersurface with $n\ge3$ and
+\[
+                    d\ge\max\{2n+1,\ 1+\lceil (n-1)^2/2\rceil\}.
+\]
+Then $I(X)\ge d-n+2$. In particular
+\[
+  \begin{array}{ll}
+      I(X)=d-1 &\text{for threefolds of degree at least seven},\\
+      d-2\le I(X)\le d-1 &\text{for fourfolds of degree at least nine}.
+  \end{array}
+\]
+\end{theorem}
+This gives a classification-free proof of the ordinary-degree input to \cref{th:allthree}. For fourfolds it addresses \arx{2509.03783v1}{Chen--Martin, Question 2.8, p.~13}. The same question in higher dimensions asks for $d-2$, which exceeds this bound for $n\ge5$.
+
+Both endpoints for the fourfolds occur. The upper one is \cref{sec:residual,sec:adjacent}. For the lower one take a smooth hypersurface containing two disjoint planes. For instance in six coordinates take
+\[
+            \sum_{i=0}^2 \big(x_i^d-x_i y_i^{d-1}\big)=0 .
+\]
+The partials have no common projective zero. The planes $x=0$ and $x=y$ are disjoint, and a general point of the ambient space lies on a unique line joining them. The remaining intersection gives degree $d-2$ over the product of the planes. This construction is \arx{1102.4550v2}{BCDP, Remark 4.14, p.~22}.
+
+\subsection*{The line family}
+Suppose there is a map $X\rat\PP^n$ of degree $\delta\le d-n+1$. Use \arx{1511.01359v2}{BDE, Set-Up 3.5(a), Proposition 3.6 and (3.5)--(3.10), pp.~15--17}. The generic inverse cycles are collinear and the lines form a first-order congruence. Thus their universal $\PP^1$-bundle over a smooth model $B$ of their parameter space has a birational evaluation
+\[
+                      B\xleftarrow{\ \pi\ } W\xrightarrow{\ \mu\ }\PP^{n+1}.
+\]
+The strict transform of $X$ has degree $\delta$ on the general ruling.
+
+\clearpage
+For clarity, collinearity follows from canonical separation as in \cref{sec:ci}, with exponent $d-n-2$. In particular $\delta\ge d-n>d/2$, so the line determines the inverse cycle, since distinct general fibers are disjoint. No residual component can dominate $X$ since its degree over the rational base is at most $n< C(X)$. Nor can a divisor over a proper subset of $B$ map onto $X$, being swept by lines. Thus the only divisor in $\mu^* X$ above the generic point of $X$ is the inverse graph, with multiplicity and residue degree one. This reproves birationality.
+
+Call a divisor horizontal if it dominates $B$. For the horizontal exceptional divisors $E_i$ use
+\[
+ Z_i=\mu(E_i),\quad c_i=\operatorname{codim}_{\PP^{n+1}} Z_i,\quad
+ e_i=\deg(E_i/B),\quad r_i=\operatorname{ord}_{E_i}K_{W/\PP^{n+1}},\quad
+ v_i=\operatorname{ord}_{E_i}\mu^* X .
+\]
+Put $w_i=e_i r_i$, and let $w_Z$ be the sum of these weights for center $Z$. On a general ruling $L$, the canonical degree difference is $-2+(n+2)=n$. Consequently
+\begin{equation}\label{eq:budgetall}
+                  \sum_i w_i=n,\qquad \sum_i e_i v_i=d-\delta\ge n-1 .
+\end{equation}
+Local parameters normal to the center give
+\[
+  r_i\ge c_i-1\quad\text{in all cases},\qquad
+  r_i\ge v_i+c_i-2\quad\text{if }Z_i\subset X .
+\]
+Indeed wedging the differentials of functions of orders $a_j$ retains at least $\sum a_j-1$ in the wedge, since a local exceptional parameter can be differentiated in at most one slot. Use $X$ as one of the parameters when it contains the center.
+
+Thus either all centers have codimension two, at most one outside $X$ and of weight one there, or there is exactly one exceptional divisor with codimension-three center $S$. In the latter case every center lies on $X$, and at $S$ one has
+\begin{equation}\label{eq:specialweight}
+                             e=1,\qquad r=v+1,\qquad v\ge1 .
+\end{equation}
+
+\clearpage
+\subsection*{Equations assigning a line to a point}
+The following facts work for any first-order line congruence in projective space of dimension at least two. Represent the rational map sending a point to its unique general congruence line by relatively prime homogeneous Pl\"ucker coordinates of degree $k>0$. Write $b_i$ for their common vanishing order on $E_i$ and $m_Z$ for their common order at a general point of a center $Z$, taking the minimum among the coordinates. Then
+\begin{equation}\label{eq:pldeg}
+                 k=\sum_i e_i b_i,\qquad b_i\le (r_i-c_i+2)m_{Z_i}.
+\end{equation}
+For the equality, on $W$ the line map is regular and constant on a ruling. Thus the pulled-back coordinates have fixed divisor supported on exceptional divisors, and the remaining bundle has degree zero on $L$.
+
+For the inequality take local coordinates $u_j$ straightening $Z_i$ at a general point, and put $a_j=\operatorname{ord}_{E_i}\mu^*u_j$, positive for the $c_i$ normal parameters and zero for general tangential coordinates. A partial derivative in a normal coordinate $u_j$ drops the order of any function by at most
+\[
+                         r_i+1-\sum_{l\ne j}a_l\le r_i-c_i+2.
+\]
+Indeed wedge its differential with the other coordinate differentials and divide by the Jacobian. Differentiate a general member of the system $m_{Z_i}$ times normally to reach a unit at the generic point of the center.
+
+We need two bounds for codimension-two centers. Simultaneously for distinct such centers,
+\begin{equation}\label{eq:bezpl}
+                          \sum_Z\deg(Z)m_Z^2\le k^2 .
+\end{equation}
+Restrict to a general plane and intersect two general members. The common zero set on this plane is finite and contains the indicated points with the stated multiplicity lower bounds for the intersection. In ambient dimension at least three the inequality is strict. There is also a moving intersection, because the rational line map has two-dimensional image on the plane. Indeed a general line assigned to a general point of this plane is not contained in it, so the point is recovered by intersection. The assertion about containment follows by taking first the point and then a general plane through it.
+
+\clearpage
+If $Z$ is an integral complete intersection of degrees $a,b$, then
+\begin{equation}\label{eq:cipler}
+                       m_Z\le k/\max(a,b).
+\end{equation}
+Indeed a form vanishing to order $m$ generically belongs to the $m$-th power of the ideal. For a regular sequence generating a prime ideal, each graded piece of its ideal filtration is free over the quotient, hence this follows inductively by localization at the prime. One can see freeness directly in two generators $A,B$: a relation in degree $l$ among $A^jB^{l-j}$ with coefficients modulo $(A,B)$ lifts, after subtracting terms of the next power, to an identity. Reducing modulo $A$ gives divisibility by $A$ of the first coefficient, since $B$ is regular modulo $A$. Transfer that multiple to the next term and divide by $A$, then repeat. This proves independence. If $k<m\max(a,b)$ every degree-$k$ member of the power is divisible by the lower-degree equation, impossible for our coordinates.
+
+A codimension-two center inside $X$ is just such a complete intersection, since by Lefschetz it is cut on $X$ by a section of $\cO_X(a)$ which lifts to the ambient space. In particular
+\begin{equation}\label{eq:cdtwo}
+                \sum_{c_i=2,\ Z_i\subset X} e_i b_i/k
+                     \le \sum_{c_i=2,\ Z_i\subset X}w_i/d .
+\end{equation}
+When all centers have codimension two, \eqref{eq:pldeg} and Cauchy--Schwarz also give
+\begin{equation}\label{eq:square}
+             1\le\sum_Z w_Z\, m_Z/k,\qquad
+             1\le\sum_Z w_Z^2/\deg Z ,
+\end{equation}
+strict in the second inequality if the ambient dimension is at least three.
+
+\step{The only possible outside center} If all centers have codimension two, \eqref{eq:cdtwo} forces one outside $X$. For that weight-one center $Z$, $m_Z/k\ge1-(n-1)/d>1/\sqrt3$ in our range. For example use $d\ge2n+1$ for $3\le n\le5$ and $d\ge1+(n-1)^2/2$ thereafter. Thus $\deg Z\le2$ by \eqref{eq:bezpl}. In degree two it would be a quadric in a hyperplane and \eqref{eq:cipler} would give $m_Z/k\le1/2$. Hence $Z$ is a linear space of codimension two.
+
+\clearpage
+\subsection*{A large multiplicity forces a small span}
+In the alternative \eqref{eq:specialweight} put $b=b_i$, $m=m_S$ and let $v$ be the order of $X$ along this distinguished divisor. We claim
+\begin{equation}\label{eq:smoothweight}
+                        b\le m+(v-1)\frac{k-m}{d-1}.
+\end{equation}
+We give the proof also for subsequent use after taking a hyperplane. It applies at any center $Z$ with $r=v+c-2$ provided the degree-$d$ hypersurface is smooth at the generic point of $Z$, with singular locus meeting $Z$ in codimension at least two there (or missing $Z$ altogether).
+
+Take the first normal parameter to be an equation of $X$. Equality of the discrepancy bound forces all other normal orders to equal one. The partial derivative estimate in \eqref{eq:pldeg} now allows a drop of at most $v$ for the first coordinate and at most one for all others. Thus the leading degree-$m$ form of a general Pl\"ucker equation at a general point $p$ of the center is divisible by the $j$-th power of the tangent hyperplane equation at $p$, where
+\[
+              j=\left\lceil\frac{b-m}{v-1}\right\rceil
+                    \quad\text{if }b>m,\ v>1 .
+\]
+Indeed every derivative of total order $m$ with fewer than $j$ first derivatives still vanishes. Leading terms are normal since the equation is in the $m$-th ideal power near a general point. A change from analytic coordinates to linear coordinates acts on the leading term by its linear part. For $v=1$ the inequality follows directly by the same order estimate.
+
+In homogeneous coordinates these degree-$m$ forms have coefficients of degree $k-m$ in $p$, by Taylor expansion on the affine cone. The tangent equation has coefficients of degree $d-1$ with no common zero on a general complete intersection curve in $Z$ (use the normalization if $Z$ is a curve). Along this test curve the quotient by the $j$-th power is regular as a tuple twisted by $\cO(k-m-j(d-1))$. This follows locally by division using a unit coefficient after a linear coordinate change. It is nonzero generically, so $k-m\ge j(d-1)$. This proves \eqref{eq:smoothweight}.
+
+\clearpage
+By \eqref{eq:cdtwo} all other divisors give $b/k\ge1-(n-v-1)/d$. Consequently
+\[
+       \frac{m}{k}\ge1-\frac{(n-v-1)(d-1)}{d(d-v)}
+                     \ \ge\ 1-\frac{n-2}{d}>\frac12 .
+\]
+The last comparison uses $v\ge1$. Every Pl\"ucker coordinate therefore vanishes on every secant of $S$. Since the coordinates have no common divisor, the secant variety has dimension at most $n-1$. As $\dim S=n-2$, we conclude
+\begin{equation}\label{eq:smallspan}
+                        \dim\langle S\rangle\le n-1 .
+\end{equation}
+Indeed for nonlinear $S$ the cone joining a general point of $S$ to $S$ has dimension $n-1$. If the secant variety has this dimension, all these cones coincide with it by irreducibility, so every general point of $S$ is a vertex and it contains their span.
+
+One case in dimension three is especially simple. If $S$ is a curve and $v=2$, then a general congruence line is tangent to $X$ at its mark on $S$. All lines through a general $p\in S$ in $T_pX$ must occur, by dimension. For a general $Q\in\PP^4$ the polar condition $Q\in T_pX$ gives $(d-1)\deg S$ distinct points on the normalization of $S$, since the polar system is base-point-free. No two give the same line through $Q$, which avoids the secant variety of the curve. This contradicts order one.
+
+\subsection*{Restriction by projection}
+We now use the forced linear space. Suppose a general congruence line meets a fixed linear space $\Pi$ of codimension $j+1$, in our applications $j=1$ or $2$. Projection from $\Pi$ is constant on that line. A general fiber space $M\simeq\PP^{n+1-j}$ through $\Pi$ inherits a first-order congruence. To see this resolve the induced rational map $B\rat\PP^j$ and pull back the universal line. This gives a morphism of the new universal family to the blowup of $\PP^{n+1}$ in $\Pi$, realized by recording the ambient point together with the projection parameter. It is proper birational.
+
+\clearpage
+Over a general projection parameter the restriction is birational onto $M$, and its source is smooth and integral. Indeed the generic fiber is birational to projective space over the base field, thus geometrically integral, and generic smoothness applies. For horizontal divisors the discrepancies on this restriction are
+\begin{equation}\label{eq:restriction}
+               r'_i=r_i-j\operatorname{ord}_{E_i}(\cI_\Pi).
+\end{equation}
+Use the canonical class of the ambient blowup and adjunction to the general fiber. All calculations can be made over dense opens of $B$, since new divisors over proper subsets of $B$ cannot be horizontal. The order of $\cI_\Pi$ is one at the distinguished mark on $\Pi$ since a general ruling meets it transversely in length one. It is zero elsewhere. In particular an outside linear center of weight one disappears for $j=1$.
+
+We give a detail about splitting in this procedure. A horizontal $E_i$ over a center $Z$ not in $\Pi$ dominates the strict transform of $Z$ on the blowup. On a general $M$ the components of the moving section of $Z$ (closure taken off $\Pi$) are all centers of its restrictions if $r'_i>0$. Indeed restrict dominant maps over the projection base, using the geometric generic fiber. Each general component upstairs dominates a corresponding component of $Z$, and every such component is attained. All components over the geometric generic point are conjugate, since the total space is integral. They also dominate the restricted congruence base upstairs by generic finiteness of $E_i/B$ and geometric integrality of that base. For a single original $Z$, the total weight $w_Z$ is distributed equally over the components, which have equal degrees. For a total moving degree $b_Z$, the contribution of this group to the sum on the right of \eqref{eq:square} is therefore
+\begin{equation}\label{eq:split}
+                               w_Z^2/b_Z .
+\end{equation}
+In all our applications these are codimension-two centers after restriction. Distinct groups stay distinct since coincidences off $\Pi$ for general $M$ would give a coincidence before restriction.
+
+\subsection*{The pencil through a codimension-two space}
+Take $j=1$. We need the degree of a moving section in a general hyperplane $M\supset\Pi$ for any divisor $Z\sim aH$ of $X$ that occurs off $\Pi$. Write $\Sigma=X\cap M$. It is normal with at most isolated singularities, by Bertini and finiteness of the Gauss map. It is integral, since two components in a hypersurface of dimension at least two must meet in positive dimension.
+
+\clearpage
+The space $\Pi$ is not contained in $X$ by Lefschetz. As Weil divisors on $\Sigma$ write
+\[
+    \Pi\cap X=\sum n_lD_l,\quad u_l=\deg D_l,\qquad
+         Z|_\Sigma=C+\sum k_lD_l,\qquad \deg C=b_Z>0 .
+\]
+Here $C$ is the full moving part, reduced by Bertini off the base. In particular $\sum n_l u_l=d$. If $n\ge4$ all $n_l=1$, since a repeated component would have dimension at least two and its Gauss image would be contained in the pencil, contradicting finiteness. The same argument excludes a nonreduced component in every dimension except the curve case $n=3$.
+
+\step{The possible repeated curves for $n=3$} We prove $b_Z\ge d-1$. Suppose to the contrary $b_Z<d-1$. We claim $n_l\mid k_l$. For $n_l>1$, at a general point of $D_l$ the tangent hyperplane of $X$ belongs to the pencil. On the normalization of $D_l$ the induced morphism to the pencil has degree $(d-1)u_l$ by the Gauss linear system. For general $M$ these are distinct smooth points of $D_l$, off the other curves, and give singularities of $\Sigma$. Conversely all singularities of $\Sigma$ are of this type, since a general member avoids the Gauss images of finitely many exceptional points on the plane section.
+
+At one of these $(d-1)u_l$ points $C$ is absent, since $C$ meets $\Pi$ in length $b_Z$. The local equation in $M$ is analytically
+\[
+                           xw=y^{n_l},\qquad D_l=(x,y).
+\]
+Indeed with $\Pi=(x=0)$ and $y$ cutting $D_l$ on the plane, the equation is $xv+\epsilon y^{n_l}$ with $\epsilon$ a unit and $v|_{D_l}$ having a simple zero by the simple fiber of the Gauss map. Use $-v/\epsilon$ as a coordinate.
+
+Here Cartier multiplicity along $D_l$ alone must be divisible by $n_l$. Pull back a local defining function under $x=s^{n_l}, w=t^{n_l}, y=st$. It has the form $s^{k_l}$ times a unit since the cover is unramified at the generic point of the line. Invariance under $(s,t)\mapsto(\zeta s,\zeta^{-1}t)$ gives divisibility by evaluating the unit at the origin.
+
+\clearpage
+\step{Degrees and spans} Thus for $n=3$ under the contradiction assumption, and for all $n\ge4$ without that assumption, write
+\[
+                    m_l=a-k_l/n_l\in\ZZ,\qquad
+                    C\sim\sum_l m_l n_lD_l .
+\]
+Intersect with $D_i$, using additional general hyperplanes to cut down to a surface if necessary. For distinct $i,l$ the intersection number is $u_i u_l$ by plane B\'ezout, since the surface is smooth there and its plane section is the indicated divisor (for $n=3$ multiple components may occur). The last qualification requires care with nonreduced components: at an intersection of two components the plane is tangent to the smooth surface, so its equation on the surface is a function of the two plane coordinates, and intersections of the reduced branches are precisely the plane intersections. Each $n_l D_l$ is Cartier in the surface calculation since it agrees locally with the whole plane divisor at any singular point on it. Hence
+\[
+                 0\le C D_i=u_i\big(b_Z-(d-1)m_i\big).
+\]
+Indeed replace the term $n_iD_i$ by $H-\sum_{l\ne i}n_l D_l$. At least one $m_i$ is positive by degree. This proves $b_Z\ge d-1$ in all cases.
+
+For $n\ge4$, if $b_Z<2(d-1)$, each $m_i\le1$. Thus $H-C$ is linearly equivalent to an effective Weil divisor on $\Sigma$. Normality shows that $C$ lies in a hyperplane section of $\Sigma$, and linear forms lift to $M$. Since a general congruence line in $M$ meets a fixed hyperplane only once, there can be just one such component of $C$ by \eqref{eq:split} and the fact that all are centers. The resulting center is a hypersurface of degree $b_Z$ in a hyperplane of $M$, so in the new system of Pl\"ucker degree $k'$ its contribution to $\sum w_Z m_Z/k'$ is at most $w_Z/b_Z$ by \eqref{eq:cipler}. Here $m_Z$ in that sum denotes the common vanishing order on the new center.
+
+\clearpage
+\subsection*{Finishing the pencil case}
+If the distinguished center is the outside linear space, take it as $\Pi$. The remaining centers are as just analyzed and have total weight $n-1$. For $n=3$ the right side of \eqref{eq:square} after restriction is at most $4/(d-1)<1$. For $n\ge4$ every group of weight $w$ contributes strictly less than $w/\sqrt{2(d-1)}$ to the first sum of \eqref{eq:square}. Indeed for $b_Z\ge2(d-1)$ apply \eqref{eq:bezpl} with strict inequality and Cauchy--Schwarz to just that group using \eqref{eq:split}. For $b_Z<2(d-1)$ use $w/b_Z\le w/(d-1)$. Since $(n-1)/\sqrt{2(d-1)}\le1$, this is impossible.
+
+Next suppose the codimension-three center $S$ is nonlinear. By \eqref{eq:smallspan} it is a hypersurface of degree $q\ge2$ in $\Pi=\langle S\rangle$ of codimension two. Again restrict to a general $M$ through $\Pi$. The center $S$ is still a center, now of weight $v$. Here is the verification. Over general $p\in S$ the lines through it project to the pencil. If they all gave just finitely many parameters for fixed $p$, the pairs $(p,M)$ would have image dimension at most $n-2$, and the center in general $M$ could be smaller. We show they project dominantly.
+
+Indeed at a general point of $S$ the local equations of $\Pi$ give two of the three normal coordinates. Since $S$ is a reduced component of $X\cap\Pi$ generically when $n\ge4$, the third may be taken to be $X$. The same choice for $n=3$ is not needed since then $r=2,v=1$ and we use any third parameter. The orders are $(1,1,v)$ by the equality $r=v+1$. Equality in the differential wedge estimate implies the ratio of the two equations of $\Pi$ varies on the exceptional divisor over the generic point of $S$. Otherwise the leading two terms in the differential wedge are dependent modulo base differentials. This proves dominance over $S$ times the pencil, as needed. Formula \eqref{eq:restriction} now gives the weight, with contact order still $v$ since $\Pi\not\subset X$.
+
+\clearpage
+When $n=3$ we have $v=1$ by the tangent argument. The remaining weight is one, so the second inequality of \eqref{eq:square} gives a contradiction since $1/q+1/(d-1)<1$. If $n\ge5$, then $q=d$ by integral weak Lefschetz in degree four and Poincar\'e duality. Indeed $S$ has codimension two on $X$ and its class is an integral multiple of $H^2$, so $d$ divides $q$, while $q\le d$. Its contribution in \eqref{eq:square} to the first sum is thus at most $v/d$ by \eqref{eq:cipler}. This is less than $v/\sqrt{2(d-1)}$. Together with the bounds for the remaining groups this is impossible.
+
+For $n=4$ and $v=1$ the contribution is at most $1/2$, by \eqref{eq:cipler}. The other weight two contributes strictly less than $2/\sqrt{2(d-1)}\le1/2$. If $v=2$ or $3$, apply \eqref{eq:smoothweight} after restriction with $c=2$ and $r'=v$. The normal hypersurface $\Sigma$ has at most finitely many singular points and $S$ is a surface. Its Pl\"ucker order at the generic point of $S$ is at most $k'/q$, so the contribution of this exceptional divisor to $\sum e_i b_i/k'$ in \eqref{eq:pldeg} is at most
+\[
+                 \frac{1}{2}+\frac{v-1}{2(d-1)} .
+\]
+The other groups contribute at most $(3-v)/\sqrt{2(d-1)}$. The sum is less than one, again a contradiction.
+
+\subsection*{A linear codimension-three center}
+Finally suppose $S$ itself is linear. Since its dimension is $n-2$, smoothness of $X$ requires $n\le4$: the three normal derivatives of degree $d-1$ must be without common zero on $S$. Now project from $S$ with $j=2$. The restricted ambient space $M$ is $\PP^{n-1}$, and $X\cap M$ consists of the hyperplane $S$ and a residual hypersurface $\Sigma$ of degree $d-1$.
+
+\clearpage
+The blowup of $X$ along $S$ is the strict transform in the ambient blowup. It is smooth, and its general projection fiber is the embedded $\Sigma$, thus smooth by generic smoothness. Indeed the order along $S$ is one and on a general $M$ the fixed hyperplane can simply be divided out. The exceptional divisor $E$ on this blowup of $X$ dominates the projection base, since it records the points of $S$ where the linear combination of the normal derivatives with coefficients the projection parameter vanishes. On $\Sigma$ it restricts to the hyperplane class.
+
+For every other center $Z\sim aH$ on $X$, its strict transform on this blowup has class $aH-mE$ for some $m$. Its intersection with a general projection fiber is the moving section, since the distinct divisors meet in codimension at least two. Therefore the total moving degree is $(a-m)(d-1)\ge d-1$. Here these divisors dominate the projection base since they occur as marks on the general ruling and are not in $S$.
+
+The distinguished divisor has remaining weight $v-1$ by \eqref{eq:restriction}. If positive, $n=4$ by the earlier exclusion for curves. Its center after restriction lies on $\Sigma\cap S$ with pullback order $v-1$. The center has codimension exactly two since $r'=v-1$ and $\Sigma$ is smooth. Thus the original divisor dominates $E$ on the blowup of $X$ in the following sense: the pairs consisting of its center point and projection parameter are dense in $E$ by dimension. This gives a group of total degree $d-1$ and equal distribution of weights as in \eqref{eq:split}. In dimension $n=3$ the weight after restriction at the distinguished point is zero, and there is no such group.
+
+All remaining centers have codimension two in $M$ and total weight $n-2$. The second sum in \eqref{eq:square} is at most $(n-2)^2/(d-1)<1$, also for the plane case where strictness in \eqref{eq:bezpl} was not needed. This is the last contradiction and proves \cref{th:plucker}.\hfill$\square$

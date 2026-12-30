@@ -1,0 +1,126 @@
+\clearpage
+\markboth{Guide to the computations}{}
+\phantomsection\pdfbookmark[1]{Guide to the computations}{guideone}
+{\LARGE\bfseries Guide to the computations\par}
+\medskip
+All references in this guide link to the relevant arguments. A row with $U=S=I$ may still have a smaller connecting gonality. For example a very general quintic surface has $(C,T,U,S,I)=(3,3,4,4,4)$.
+
+\subsection*{Pairs and maps}
+For the pair problem read \cref{sec:real} first. For products $C$ is the smaller value, and for a generically finite dominant rational map $Y\rat X$ of degree $m$ one has
+\[
+                 C(X)\le C(Y)\le mC(X),\qquad I(Y)\le mI(X).
+\]
+The reverse monotonicity of $I$ can fail even for finite \'etale maps. For the precise scope of the rules, including maps of positive relative dimension, see \cref{sec:maps,sec:av}.
+
+\subsection*{Products of curves}
+For curves of genera $g\ge h\ge2$ independently very general in moduli put
+\[
+      a=\lfloor(g+3)/2\rfloor,\quad b=\lfloor(h+3)/2\rfloor .
+\]
+Always $C=b$, and $T\le U\le S\le I\le ab$. The arguments in \cref{sec:deform,sec:deformplus,sec:joint,sec:netsplus,sec:quarticprod} give the following ranges of equality.
+\begin{center}
+\begin{tabular}{@{}llp{.39\linewidth}@{}}
+\toprule
+$h$ & $g$ & Conclusion\\
+\midrule
+2 & all $g\ge2$ & $T=U=S=I=2a$\\
+3 & all $g\ge4$ & $U=S=I=3a$\\
+4 & all $g\ge4$ & $T=U=S=I=3a$\\
+5 & $6,8$ & $T=U=S=I=4a$\\
+6 & $6$ to $12$, or even $14$ to $22$ & $T=U=S=I=4a$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $h=3$ the connecting value is also $3a$ if $g\ge4$ and $g\notin\{5,7,9\}$. For $(3,3)$ these arguments give $7\le T\le I\le9$. In general the question of equality with $ab$ is the one posed for $I$ in \arx{2509.03783v1}{Chen--Martin, Conjecture 4.1}. For several factors with fixed gonalities and sufficiently large genera see \cref{sec:prod}, and for symmetric powers see \cref{sec:sym}.
+
+\clearpage
+\markboth{Hypersurfaces and complete intersections}{}
+\phantomsection\pdfbookmark[1]{Hypersurfaces and complete intersections}{guidetwo}
+{\LARGE\bfseries Hypersurfaces and complete intersections\par}
+\medskip
+\step{Very general hypersurfaces} Let $X_d\subset\PP^{n+1}$ with $n\ge2$ and $d\ge2n$. For $(n,d)=(2,4)$ a very general quartic has $C=2$, $I=3$, by \arx{1603.05543v2}{Bastianelli, Remark 3.3} and Picard rank one. Otherwise the principal formulas are
+\[
+ \boxed{\displaystyle
+   C=d-\left\lfloor\frac{\sqrt{16n+1}-1}{2}\right\rfloor,\qquad
+   U=S=I=d-1 .}
+\]
+The surface case for $d\ge5$ is \arx{1603.05543v2}{Bastianelli, Theorem 1.3}. For higher dimension see \cref{sec:lines,sec:directions,sec:residual,sec:conics,sec:sixx}. For $d=2n-1$ see \cref{sec:adjacent}. The number of prescribed general points needed to force gonality at least $d-1$ on their common curve is $n+1$ in the displayed range, by \cref{sec:multi}.
+
+\step{Every smooth hypersurface} Without very generality one has $d-n\le C\le I\le d-1$ when $d\ge n+2$. The lower bound follows from canonical separation, as in \arx{1511.01359v2}{BDE, Theorem A}. For $d\ge2n+1$ and $n\ge3$ we prove $I\ge d-n+2$. For $n\ge5$ fixed and $d$ sufficiently large we obtain $I\ge d-n+3$. In particular the proposed $d-2$ bound of \arx{2509.03783v1}{Chen--Martin, Question 2.8} follows through dimension five. The proof starts in \cref{sec:plucker} and the asymptotic part in \cref{sec:plucker2}. This does not settle that bound in every dimension.
+
+\step{Very general complete intersections} Selected exact values from \cref{sec:ci,sec:manyci,sec:shortci} are
+\[
+ \begin{array}{llrrr}
+ \text{type}&\text{dimension and range}&C&T&I\\ \hline
+ (2,d)& n=2,\ d\ge4&d-1&d-1&d\\
+ (3,d)& n=2,\ d\ge5&2d-1&2d-1&2d\\
+ (2,2,d)& n=2,\ d\ge4&2d-2&2d-1&2d\\
+ (3,d)& n=3,\ d\ge6&d&2d-2&2d .
+ \end{array}
+\]
+Here $U=S=I$ in each row. For all dimensions with one distinguished degree $d\ge2n$, see \cref{sec:ci,sec:edgeci,sec:borderci} for the criterion for $C<d$ and the value in those cases.
+
+
+\clearpage
+\markboth{Large degrees and abelian varieties}{}
+\phantomsection\pdfbookmark[1]{Large degrees and abelian varieties}{guidethree}
+{\LARGE\bfseries Large degrees and abelian varieties\par}
+\medskip
+\step{All degrees large} Write $P=\prod_i d_i$ for an $n$-dimensional general complete intersection of type $(d_1,\ldots,d_r)$, $n\ge2$, $d_i\ge n$. By \arx{2406.12101v2}{Chen--Church--Zhao, Theorem B and the preceding estimate, p.~3},
+\[
+  1+\big(d_1-2(n+1)\sqrt{d_1}\big)\prod_{i=2}^r(d_i-n+1)
+                        \le C \le I\le P-r.
+\]
+Thus each of $C,T,U,S,I$ is asymptotic to $P$ when $n,r$ are fixed and $\min_i d_i\to\infty$. Indeed divide the two bounds by $P$. This does not determine the additive error.
+
+\step{One degree large} For a very general intersection of $s$ quadrics and a degree-$d$ equation, $d\ge2n$, one has $U=S=I=d$ whenever $s(s+2)\le2(n+1)$. More generally for earlier equations of degrees $m_i\ge2$ let $e=\sum_i(m_i-1)$ and $M=\sum_i\binom{m_i+1}2$. If $M\le n+s$, then for $\ell\ge2$
+\[
+               C_\ell=d\quad\Longleftrightarrow\quad \ell>n/e .
+\]
+See \cref{th:ci,th:manyci} for more precise values. The correspondence criterion in \cref{sec:edgeci} also explains the relevance of the variety of lines of the earlier intersection.
+
+\step{Abelian varieties} The key results are in \cref{sec:alb,sec:av,sec:prym}. For every abelian surface one has
+\[
+           C=T=2,\quad U=3,\quad
+           S=I=\begin{cases}
+             3 &\text{if some polarization has type }(1,m),\ m\mid6,\\
+             4 &\text{otherwise}.
+           \end{cases}
+\]
+The criterion for $I$ is \arx{2609.02169v1}{Huang--Jiang--Yang, Theorem 1.1 and Corollary 1.2}. For any fixed polarization type, very general abelian threefolds and fourfolds have $C=3$ and $C=4$ respectively. The upper bounds hold for every such variety. The argument in dimension four constructs a generating curve of genus nine on the abelian variety using a family of Pryms. In higher dimension the lower bound for $C$ on a very general abelian $g$-fold is $\lceil(g+3)/2\rceil$.
+
+\clearpage
+\markboth{What can change in families}{}
+\phantomsection\pdfbookmark[1]{What can change in families}{guidefour}
+{\LARGE\bfseries What can change in families\par}
+\medskip
+In a smooth projective family over a smooth connected complex curve write $F_0$ and $F_{\rm vg}$ for the value at a marked point and a very general point. There are two different issues. A comparison between $F_0$ and $F_{\rm vg}$ does not imply that $\{s:F(X_s)\le d\}$ is closed.
+
+\step{Specialization} One has $C_0\le C_{\rm vg}$ in all dimensions by taking limits of covering curves. For surfaces the arguments of \cref{sec:family,sec:ordered} give
+\[
+       I_0\le\left\lfloor\frac{(I_{\rm vg}+1)^2}{4}\right\rfloor,
+       \qquad I_0\le I_{\rm vg}\quad\text{if }I_{\rm vg}\le3 .
+\]
+The proof of the second claim in degree three is longer. It first constrains the fibration that would arise on the special surface, then uses its Albanese variety and the limiting configurations of three points. An upward jump from a very general degree of four or more on arbitrary surfaces is not ruled out here.
+
+\step{Drops of arbitrary size} The constructions in \cref{sec:jumps} give smooth families of surfaces with the two types of behavior
+\[
+\begin{array}{l|rr|rr}
+   & C_{\rm vg}&C_0&I_{\rm vg}&I_0\\ \hline
+  b\ge3 & 2&2&2b&4\\
+  m\ge1,\ b\ge3m &3m&2m&b&b .
+\end{array}
+\]
+The other invariant is constant throughout a neighborhood. In higher dimensions, smaller values of either invariant can even occur on a dense subset in the classical topology while the very general value is larger.
+
+\step{Stabilization} For a smooth projective surface, $S=T$ implies $I=T$ by \cref{sec:stable,sec:stabnotes}. The case $S=3$ with $p_g+q\ge2$ is treated in \cref{sec:stablelow}. We do not infer equality of $I$ and $S$ for all surfaces.
+
+\smallnote{The following contents list the arguments in order. A named theorem from the literature is used as an input with its source. Statements proved in these notes may depend on those inputs. Numerical checks or examples are not used as substitutes for the general arguments.}
+
+\clearpage
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup

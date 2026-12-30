@@ -1,0 +1,83 @@
+\topic{Low-dimensional directions and a gap}\label{sec:edgeci}
+Keep the notation of \cref{sec:ci}, with $d\ge2n$. Put $f=n-e$ when considering the lines of $Y$ through a point.
+\begin{proposition}\label{pr:edge}
+One has $C=d-1$ in three additional cases.
+\[
+  \begin{array}{c|c|c|c}
+     n & (m_i)& L & f\\ \hline
+     3 &(2,2)&0&1\\
+     4 &(3)&1&2\\
+     5 &(2,2,2)&1&2 .
+  \end{array}
+\]
+The first has $U=S=I=d$. For $L<0$, or $L=0$ with $f\ge2$, or $L=1$ with $f\ge4$, one has $C\ge d$.
+\end{proposition}
+
+In the table the lower bound follows from \eqref{eq:ci-bound}. A rational family of lines in $Y$ through a point $p\in X$ gives residual degree $d-1$, as in the two exceptional fourfolds. It suffices to find such a family with a line through a general $q\in X$.
+
+\step{The two quadrics} In the two-quadric model of \cref{sec:ci} remove the variable $z$, retaining $a,b,x,y$ and the two normal coordinates. The two direction equations alone give the same nodal curve. Impose membership of the line toward $q$ in both quadrics, $F(p)=0$ and persistence of the node. Take
+\[
+                             F=y+a^3 .
+\]
+Homogenize to degree $d$. The ordered differentials are $db,dx,dy,da$. The same implicit-function and residual argument works with four center variables. The formula for quadrics in \cref{th:ci} gives the higher degrees.
+
+\step{The cubic and the three quadrics} We exhibit a quadric cone in a $\PP^3$ contained in $Y$, with vertex $p\in X$ and a smooth marked point $q\in X$. Its rulings suffice. In homogeneous coordinates $x,y,z,t$ take
+\[
+      Q=yz-t^2,\qquad p=[1:0:0:0],\qquad q=[0:1:0:0].
+\]
+Use normal coordinates $w_j$ of this $\PP^3$ and vary $Y,F$ through $q$.
+
+\clearpage
+The infinitesimal motions of $\PP^3$ through $q$ are arbitrary substitutions $w_j=L_j$ for $L_j\in\langle x,z,t\rangle$. Variations of $Q$ as a rank-three quadric through $q$ are the seven quadrics modulo $Q,x^2,y^2$. Here the missing $x^2$ coefficient follows by differentiating the determinant at a corank-one matrix, and the vertex varies regularly.
+
+For the cubic use
+\[
+           xQ+w_1 y^2+w_2(t^2+x^2)+w_3 z^2,\qquad F=w_3 x^{d-1}.
+\]
+The target for the cubic is its restriction to the cone vanishing at $q$. After using variations $x\,\delta Q$, a basis of the remaining target is
+\[
+               x^3,\ xy^2,\ y^2t,\ yt^2,\ t^3,\ zt^2,\ z^2t,\ z^3 .
+\]
+The $z,t$ coefficients of the three $L_j$ give the last six. The $x$ coefficients of $L_1,L_2$ give the first two and that of $L_3$ gives $F(p)$. Thus the differential is onto.
+
+For the three quadrics use
+\[
+ Q+w_3x,\qquad w_1x+w_2y+w_3z,\qquad
+ w_4x+w_5y+w_6z,\qquad F=w_6x^{d-1}.
+\]
+Rows two and three each give all eight quadratic restrictions vanishing at $q$. The kernel choice $(z,0,-x)$ in the respective triples of substitutions provides the missing $x^2$ in row one and the condition $F(p)$, while varying the cone gives the other seven entries in row one. Thus the same dominance proof applies.
+
+\subsection*{When the lower bound reaches the last degree}
+For $L<0$ use \eqref{eq:ci-bound}. At $L=0,1$ the only possible residual degree below $d$ is one, so its center is fixed on each pencil when $f\ge2$ by \eqref{eq:subci} on curves. Indeed $d+e-2n+1\ge2$. Apply the marked-direction estimate of \cref{sec:ci} to just the earlier equations. The expected dimension is $f=n-e$ and $t=f-L-1$. We need codimension at most $f$. At $L=0$ and $f\ge2$ both bounds exceed $f$. At $L=1$ and $f\ge4$ the nonlinear bound $2f-3$ exceeds $f$. A line in the directions would give a plane in $Y$ through a general $q\in X$. But the expected dimension through a fixed $q$ is $L-2<0$, by the same linear conditions as in the plane construction. This proves the proposition.\hfill$\square$
+
+\clearpage
+\subsection*{A gap above the last degree}
+Write $p=d+e-n-2$ as before. No base point free covering or connecting pencil on a normalization and no integral correspondence can have degree in
+\[
+                         d<k\le 2p+1 .
+\]
+In fact its points would be collinear on a line of $Y$, which cuts $X$ in length $d$. For stabilized maps one must take care about repeated projections on slicing. If a degree $k\le 2p+1$ stable map exists, the projection of its inverse graph to $X$ has some generic multiplicity $a$, so the number of distinct points is $k/a$. The projected incidence is integral and a general complementary linear section in the target gives a correspondence dominating $X$ as in \cref{sec:adjacent}. The general linear section of the integral projected incidence is integral by Bertini, cutting down while the dimension of the target image is at least two. Thus $k/a\ge p+2$ by canonical separation, forcing $a=1$. Hence the same gap holds for stable maps.
+
+At degree $d$ we have the following descriptions for very general $X$ on a very general $Y$ whenever $d\le2p+1$.
+\begin{itemize}
+\item $U=d$ exactly when some unirational family of lines covers $Y$.
+\item $I=d$ exactly when there is a rational map $Y\rat\PP^n$ with general fiber a line.
+\end{itemize}
+Indeed the lines obtained from a correspondence sweep $Y$ by the argument of \cref{sec:ci}. Conversely cut a rational parametrization of any covering family of lines by a general $n$-plane retaining dominance of the universal line over $Y$. Its intersections with $X$ give degree $d$ in total and some component dominates $X$, enough for the first claim.
+
+For an actual degree-$d$ map of $X$ resolve the line map from its target. In the universal line over this model, the inverse image of $X$ is the graph closure of the inverse correspondence, generically reduced. No other component is possible, since the pullback is finite over the line parameters as $X$ contains no line. Its evaluation on $X$ has degree one. Therefore the generically finite evaluation to $Y$ also has degree one, by the equality of the sum of ramification indices times residue degrees with the degree above the generic divisor $X$. This gives the asserted line fibration. Conversely a line fibration restricts to a map of degree at most $d$ on a general $X$, giving equality. The second characterization in particular implies rationality of $Y$, since the generic line is a linear subspace over the parameter field.
+
+\clearpage
+\subsection*{A cubic with a linear three-space}
+For a very general cubic $Y^{n+1}\subset\PP^{n+2}$, $n\ge6$, and a degree-$d$ section as above,
+\[
+                     U(X)=d,\qquad I(X)=d\quad\text{or}\quad
+                        2d-2n+2\le I(X)\le 2d .
+\]
+The upper bound uses projection from a line in $Y$, which leaves a conic on the general plane. The gap was just proved. We construct a unirational family covering $Y$ by lines.
+
+First $Y$ contains a $\PP^3$. There are at least five normal coordinates. For the incidence differential choose their first derivatives to be the four squares in the coordinates of the three-space, followed by the square of the sum. Multiples by linear forms span the cubics. Modulo repeated-variable monomials, the last four products have the matrix of ones off the diagonal and zeros on it up to scale, indexing a square-free triple by the omitted variable. Hence the incidence dominates.
+
+Project $Y$ from this space. On each $\PP^4$ of the projection, remove the fixed $\PP^3$, leaving a quadric threefold $Q_u$ with $u\in\PP^{n-2}$. The restrictions to $\PP^3$ are quadrics linear in $u$. For general data and general $u$, both quadrics are smooth, since the coefficients at any fixed extension space can be freely prescribed. After a unirational base change this family of quadric threefolds has a line. Indeed impose that the restricted quadric contain a variable line in the center. This gives three linear equations on $u$ over the rational Grassmannian. For a general line they are independent. The resulting projective bundle dominates the $u$ space. To see dominance, take a fixed $u$, general smooth restricted quadric and a ruling line on it. Conditional on this restriction the other coefficient quadrics are free, so the three conditions have full rank along a general such line for general data.
+
+Over that field the quadric threefold with a line has rational variety of lines. For example split off two hyperbolic planes in the five-dimensional quadratic space. On the chart of isotropic two-planes projecting isomorphically onto the first isotropic summand, the coordinates in the anisotropic line and the skew part of the map to the opposite summand are free. The symmetric part is determined by isotropy. The lines cover the quadric and hence, varying $u$, cover $Y$. This proves the claim.

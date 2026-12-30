@@ -1,0 +1,118 @@
+\topic{The nine cusps of a dual cubic}\label{sec:cusps}
+The two possible large multiplicities in the previous proof can in fact be excluded. We give the argument separately, since it uses the local geometry of covers along the whole discriminant.
+\begin{theorem}\label{th:cusps}
+In the plane calculation of \cref{sec:cubic}, all $m_j\le2$. Consequently $I_0\le3$ whenever $I_{\rm vg}\le3$ and $q(X_0)=1$ in a smooth projective family of surfaces.
+\end{theorem}
+Indeed, with $m\le2$ the final double cover in \cref{sec:cubic} has geometric genus zero. For degrees one and two use \cref{th:special}. The proof also works whenever the special elliptic projection in that argument extends to a family of morphisms to elliptic curves.
+
+Suppose $m_C=m\ge3$, the case needed for specialization. More generally if a component has multiplicity at least three, it has degree one by the inequalities, and one can use that component for $C$. We have $m=3$ or $4$, all other multiplicities are at most two, and
+\[
+              \sum_{m_j=1}a_j=m,\qquad
+              \sum_{m_j=2}a_j=a,\qquad N=2m+2a.
+\]
+Indeed for $m=3$ the lower bound for twice the first sum is six and $A\le4$ includes the odd contribution of $C$. For $m=4$ that lower bound is eight. Both geometric inequalities are equalities. Thus $(K_Y+C)H=0$ and no other branch curve occurs in the target, by the equality for the intersection with the ramification divisor.
+
+\step{The finite model} Factor $h$ through its finite normal model $\overline Y\to\PP^2$ by Stein factorization and take the minimal resolution, still called $Y$. The numerical equalities above persist, by the projection formula and the unchanged horizontal ramification. The effective divisor $K_Y+C$ is supported on exceptional curves. It has nonnegative intersection with every such curve $D$, since $CD\ge0$ and $K_Y D=2p_a(D)-2-D^2\ge0$ by minimality and negative definiteness. Hence it is zero, again by negative definiteness. Thus
+\[
+           K_Y\sim-C,\qquad p_a(C)=1,\qquad
+           C\ \text{is smooth and disjoint from the exceptional locus}.
+\]
+In particular the finite model is smooth along $C$.
+
+Away from the nine cusps of $\Delta$ the local finite cover has the usual form $(x,y)\mapsto(x,y^j)$ along the smooth branch. This follows by the cyclic fundamental group of a punctured transverse disk and normality. The cusps correspond to the nine solutions $3b=c$ on $B$. Locally the plane is the space of unordered triples with prescribed sum. In additive local coordinates centered at the triple point this is the quotient of the plane of three roots with sum zero by $\mathfrak S_3$. Their cubic equation gives coordinates $X,Y$ with discriminant $Y^2=X^3$ after constant scalings.
+
+\clearpage
+\subsection*{Cusp points off the distinguished curve}
+At any point over a cusp outside $C$, all local branch indices are at most two. Pull the cover back to the ordered-root plane and normalize. The pullback is unramified away from the origin, by the local model along each diagonal. A small punctured ball in $\CC^2$ is simply connected. Hence the local normal cover is the quotient of the ordered-root plane by a subgroup of $\mathfrak S_3$. This follows by the classification of covers off the discriminant and uniqueness of normal extension. The possibilities are as follows. The two numbers in the middle count sheets of indices one and two as \emph{points} over a nearby smooth branch value.
+\[
+\begin{array}{c|c|cc|c}
+ \text{local degree}&\text{subgroup}&j=1&j=2&
+                 \text{Euler number over the cusp after resolution}\\ \hline
+ 1&\mathfrak S_3&1&0&1\\
+ 2&\mathfrak A_3&0&1&3\\
+ 3&\mathfrak S_2&1&1&1\\
+ 6&1&0&3&1
+\end{array}
+\]
+The degree-two case is the cyclic quotient of weights $(1,2)$ modulo three, with two intersecting rational curves in its minimal resolution. The degree-three model marks one root. In the coordinates of a cubic with zero quadratic coefficient, the marked single root at an ordinary double-root value is minus twice the double root. Thus the branch of index one is smooth at this cusp preimage and maps isomorphically to the normalization of the cusp. In the degree-one model it is itself a cusp.
+
+\subsection*{The point on the distinguished curve}
+Over each cusp there is exactly one point on $C$, since $C$ is its normalization. We classify the finite germ at this smooth point. The weighted action $(X,Y)\mapsto(\lambda^2 X,\lambda^3Y)$ lifts after replacing $\lambda$ by a power. For clarity, lift the circle flow first. Its infinitesimal holomorphic vector field lifts off the branch by local inversion and across smooth branch by tangency and the power-map model. It extends over the origin by Hartogs. The lift fixes the origin since that fiber is isolated and the field on the base vanishes there. The flow is defined on the inverse image of a small invariant neighborhood by finiteness. One full turn permutes the sheets, so some multiple is the identity. This gives a holomorphic action of the circle with an integral weight on each coordinate. Averaging local coordinates against their characters gives linearizing coordinates, since the differentials at the fixed point can first be chosen to diagonalize the action. Take the second coordinate to vanish on the invariant smooth $C$.
+
+\clearpage
+For a positive integer $d$ the base weights are now $2d,3d$. The weight of the coordinate $x$ on $C$ is $d$, by normalization of the cusp. The normal weight is positive, since otherwise both coordinate functions of $h$ would vanish on $x=0$. Let its ratio to $d$ be $p/q$ in lowest positive terms, with normal coordinate $y$. Then $h=(P,Q)$ where $P,Q$ are polynomials in $x,v=y^q$, weighted homogeneous of degrees two and three with weights $1,p$. Indeed this is forced term by term in their power series. Scale $x$ so that $P(x,0)=x^2$, $Q(x,0)=x^3$. They have no common zero off the origin. The order of $Q^2-P^3$ on $y=0$ equals $m$.
+
+\step{Weight $p\ge2$} Necessarily $p\le3$ by finiteness. If $p=3$, then $P=x^2$, giving branch along $X=0$, impossible. For $p=2$ write
+\[
+                 P=x^2+\alpha v,\qquad Q=x^3+\beta xv .
+\]
+Here $\alpha\ne0$ by finiteness, $\beta\ne0$ since $Q=x^3$ gives a forbidden branch, and $\alpha\ne\beta$ by finiteness. The order in $v$ of the discriminant is one or two, the second when $2\beta=3\alpha$. Since $q$ is odd and $m\in\{3,4\}$, only $m=q=3$ with order one occurs. Off $y=0$ the Jacobian vanishes on
+\[
+                 (2\beta-3\alpha)x^2-\alpha\beta v=0 .
+\]
+Its image must be in $\Delta$, with index two. The discriminant is $v$ times a weighted quartic, so this extra factor occurs twice and accounts for the entire quartic. There are no index-one points over a nearby smooth branch value in this germ. The local degree is nine, as $P=0$ eliminates $v$, leaving a nonzero multiple of $x^3$ for $Q$, and $v=y^3$.
+
+\step{Weight $p=1$} Now $P,Q$ are binary forms of degrees two and three in $x,v$. Their Jacobian is a nonzero binary cubic. Every zero of the Jacobian lies over $\Delta$, since the additional substitution $v=y^q$ cannot remove ramification. Each root of $Q^2-P^3$ of order $e$ accounts for exactly $e-1$ zeros of the Jacobian counted with multiplicity, as seen at a general nonzero point of the corresponding line. Thus the binary sextic has exactly three distinct roots. Write $e$ for the order at $v=0$. The other two orders are at most two, and $qe=m$. Consequently the possible lists, starting at $v=0$, are
+\[
+                   (3,2,1),\qquad (4,1,1),\qquad (2,2,2).
+\]
+
+\clearpage
+The list $(3,2,1)$ is impossible. Translating $x$ by a multiple of $v$ gives
+\[
+      P=x^2+\alpha v^2,\qquad Q=x^3+\tfrac32\alpha xv^2+\beta v^3,
+                  \qquad\alpha\beta\ne0 .
+\]
+Here $\alpha=0$ would branch off $\Delta$ and $\beta=0$ would raise the order. The remaining Jacobian root is $x/v=\alpha^2/(2\beta)$. At that value, with $v=1$, the discriminant equals
+\[
+                         (4\beta^2+\alpha^3)^2/(16\beta^2).
+\]
+Its vanishing forces $P=Q=0$, a contradiction. Both remaining lists have $m=4$. The local degree in these cases is $6q$ by homogeneity and absence of common factors. We have proved the following table. The symbol $i_j$ counts points of index $j$ over a nearby general point of $\Delta$ within the germ.
+\[
+\begin{array}{c|c|c|cc|l}
+ m & p/q &\text{local degree}&i_1&i_2&\text{index-one curves at the point}\\ \hline
+ 3& 2/3&9&0&3&\text{none}\\
+ 4& 1&6&2&0&\text{two transverse lines}\\
+ 4& 1/2&12&0&4&\text{none}
+\end{array}
+\]
+In the second row each of the two lines is transverse to $C$, and each maps by degree one to the normalization of the cusp since the coordinate functions restrict to nonzero multiples of $x^2,x^3$ in a line parameter.
+
+\subsection*{The reduced index-one divisor}
+Let $D$ denote the sum of the index-one curves on $Y$ over $\Delta$, and $D_2$ the analogous sum for index two. The ramification divisor is
+\[
+               (m-1)C+D_2+E_{\rm exc}\sim -C+3H .
+\]
+The only singularities of the finite surface are the degree-two quotient singularities in the first table. Over them the local double-plane equation is $z^2=Y^2-X^3$. The pullback of the discriminant there is twice the divisor of $z$, and the ramification divisor on the resolution is the divisor of $z$. Indeed the resolution of this $A_2$ singularity is crepant, also immediate by adjunction for the blowup of a double point. Thus, with the same exceptional contribution,
+\[
+                D+mC+2D_2+2E_{\rm exc}\sim6H,\qquad D\sim mC .
+\]
+
+\clearpage
+Let $r$ count the cusps of the second row of the second table, so $r=0$ for $m=3$. Across all cusps let $n_i$ count points of local degree $i$ off $C$. By the two tables
+\[
+       m C^2=DC=2r,\qquad n_1+n_3=9m-2r .
+\]
+The normalizations of the components of $D$ are \'etale over the normalization of $\Delta$ by the local descriptions. Hence they have genus one. All their singularities together are $n_1$ cusps and $r$ nodes. Adjunction therefore gives
+\[
+          n_1+r=p_a(D)-1=\tfrac12 m(m-1) C^2=(m-1)r.
+\]
+In particular $n_1=(m-2)r$. Counting the points of index two in the two tables yields
+\[
+ n_2+n_3+3n_6=
+ \begin{cases}9a-27&m=3,\\9a-4(9-r)&m=4.\end{cases}
+\]
+
+\step{Euler characteristic} A smooth rational surface has Euler number $12-K_Y^2=12-C^2$. The complement of $\Delta$ has Euler number three, since the normalization of the cuspidal sextic is elliptic and bijective. The smooth part of $\Delta$ has Euler number $-9$. Over it there are $m+a+1$ points in the finite cover. The nine distinguished points are smooth, and over the others the Euler numbers are those of the first table. Additivity gives
+\[
+  12-C^2=3N-9(m+a+1)+9+n_1+3n_2+n_3+n_6.
+\]
+If $m=3$, then $C^2=n_1=0$, $n_3=27$. Substituting $N=6+2a$ and $n_2+27+3n_6=9a-27$ gives $8n_2=36$, impossible.
+
+If $m=4$, then $C^2=r/2$, $n_1=2r$, $n_3=36-4r$. Substituting $N=8+2a$ and the index-two count yields
+\[
+                    8n_2+7r/2=36 .
+\]
+The even integer $r$ is between zero and nine. Reduction modulo eight gives $r=8$ and $n_2=1$. In particular $a\ge1$, so $H^2=N\ge10$. The Hodge index theorem would give $36=(HC)^2\ge H^2 C^2\ge40$, impossible. This finishes \cref{th:cusps}.\hfill$\square$
+
+\smallnote{This argument uses a rational surface, the elliptic projection in a family, and degree three. It gives no automatic conclusion in higher degrees or when the elliptic quotient of a higher-dimensional Albanese variety fails to deform.}

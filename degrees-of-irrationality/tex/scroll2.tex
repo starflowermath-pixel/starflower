@@ -1,0 +1,80 @@
+\topic{Two marks on a cubic}\label{sec:scroll2}
+Retain \eqref{eq:scrollfiber}. Let $U_0=\{M(x)=0\}$, allowing the empty set. It has dimension at most $n-3$. Indeed the minors use only the linear entries of the matrix, and an integral nondegenerate codimension-two variety in at most a projective plane is impossible. Away from $U_0$ the rank-one locus $V$ is smooth. Record the left kernel of the matrix to see this. The resulting incidence is a $\PP^{n-2}$-bundle over $\PP^1$ by independence of the three entries of any row combination, and it maps isomorphically to $V$ over the rank-one open.
+
+We also record that $V$ is Cohen--Macaulay and
+$H^1(\cO_V(-d))=0$. Indeed its homogeneous ideal has the resolution
+\[
+   0\longrightarrow \cO_{\PP^{n+1}}(-3)^2
+       \xrightarrow{M^{\mathsf t}}\cO_{\PP^{n+1}}(-2)^3
+       \longrightarrow\cI_V\longrightarrow0 .
+\]
+To check exactness, a relation on the minors is a combination of the rows over the function field. The coefficients have no poles in codimension one, by solving wherever a minor is a unit. Thus over the polynomial ring the coefficients are polynomial. The assertions follow from the depth lemma and projective space cohomology.
+
+\subsection*{Restriction to the spaces of the family}
+The right-kernel incidence
+\[
+                  P=\{(x,u):M(x)u=0\}\longrightarrow\PP^2
+\]
+is a $\PP^{n-1}$-bundle and is birational to $\PP^{n+1}$. Near the rank-one locus it is the blowup along $V$. Indeed after inverting one entry, row and column operations reduce the matrix to a unit entry and the two remaining equations of $V$ on the other row. The kernel records their ratio. In particular $V\cap M_u$ is a quadric hypersurface for general $u$, since the minors restrict to three proportional quadrics there, not all zero.
+
+Under this restriction the two marks on $V$ each lose one unit of discrepancy. For an outside mark the original center is $V$ itself, $r=1$, and the ideal order is one. For an inside mark with center $S$, transversality from \cref{sec:plucker2} gives local normal parameters consisting of two equations of $V$ and the equation of $X$.
+
+\clearpage
+As $r=v+1$, the orders are $(1,1,v)$ and the ratio of the first two varies by the leading wedge equality. Thus this mark dominates the incidence of $(p,u)$ with $p\in S$ of rank one and $M(p)u=0$. All other original marks have centers $D$ that are divisors of $X$ and are off $V$ generically. None of the marks has general image in $U_0$ already by dimension.
+
+Resolve the map to $\PP^2$ on the parameter space of assigned lines, as in \eqref{eq:restriction}. The induced evaluation into $P$ is birational, with the same property on general fibers. The changes in discrepancy calculated above follow by adjunction and the local blowup description. Consequently all remaining exceptional centers on $M_u$ have codimension two. For $D$ they arise from moving intersections, the closures of $D\cap M_u$ off $V$. For $S$ they are the closures of $S\cap M_u$ off $U_0$, by dominance over the incidence. In both cases the total incidence giving this section is integral, so the components and weights group as in \eqref{eq:split}. We prove that every such group has total degree at least $d-1$. This suffices since the total discrepancy weight is $n-2$.
+
+\subsection*{When the vertex meets $X$ in dimension at most $n-4$}
+In this case $V\cap X$ is integral. It is Cohen--Macaulay by the resolution above and connected by $H^1(\cO_V(-d))=0$. On the rank-one locus any singularity requires failure of transversality to $X$. This happens in dimension at most one by the two-vector polar argument of \cref{sec:plucker2}, applied to any hypothetical surface of tangencies using gradients of two defining minors independent at its general point. With our bound on $U_0\cap X$, the singular locus has codimension at least two on $V\cap X$, giving normality and the claim.
+
+The intersection $X\cap V\cap M_u$ now has degree $2d$ and is generically reduced with all components conjugate over the parameter field. Indeed over the rank-one open the total incidence is a projective line bundle over an open of $V\cap X$, of dimension $n-1$. Its general fiber has dimension at most $n-3$. The part over $U_0$ has fiber dimension at most $n-4$. Thus the intersection on $M_u$ is proper and the assertion follows from the quadric equation and generic smoothness on the dense smooth locus of the incidence.
+
+\clearpage
+An inside center $S$ must be $V\cap X$ itself, so gives degree $2d$. For a divisor $D\sim aH$ on $X$, its complete intersection with $M_u$ has degree $ad$. Indeed the part off $V$ has expected dimension by dominance over the parameters, and the part on $V$ has just been bounded. The components supported on $V$ occur with equal multiplicity by conjugacy. Off $V$ the intersection is generically reduced by generic smoothness. Hence for some integer $l\ge0$ the moving degree is
+\[
+                             ad-2ld>0,
+\]
+which is at least $d$.
+
+\subsection*{When the vertex lies on $X$}
+There remains $U_0=\PP^{n-3}\subset X$. Then $n=5$ or $6$, since the four normal partials along $U_0$ have no common zero. The matrix uses just four independent coordinates. Projection from $U_0$ to $\PP^3$ identifies $V$ as the cone over a twisted cubic $\Gamma$. Write
+\[
+             L_t=\langle U_0,t\rangle\simeq\PP^{n-2},\qquad t\in\PP^3 ,
+\]
+using a complementary $\PP^3$. Each $M_u$ is the join of $U_0$ with a line in this $\PP^3$, and for general $u$ that line is a general secant of $\Gamma$. In fact two distinct general points of $\Gamma$ give two linear equations on $u$, so their secant occurs in some fiber. A line is determined by its intersections with the twisted cubic when there are two distinct points. Since these secants form a two-dimensional family the assertion follows. They sweep $\PP^3$ also by the right-kernel map.
+
+For every $t$ the hypersurface $X$ cuts $L_t$ in $U_0$ and a residual hypersurface $X_t$ of degree $d-1$. It cannot contain $L_t$ since $n-2\ge3$ and three normal derivatives would have a common zero. On $U_0$ this residual equation restricts to
+\[
+                   G_t(p)=\sum_{i=0}^3 t_i F_i(p),
+\]
+with $F_i$ the four normal partials. Their morphism $\gamma:U_0\to\PP^3$ is finite onto its image.
+
+\clearpage
+\step{The center on the cubic} Resolve the cone $V$ by recording $t\in\Gamma=\PP^1$. This gives the projective bundle of lines in $\cO^{n-2}\oplus\cO(-3)$. Write $H$ for the hyperplane pullback and $F$ for a fiber divisor. The divisor over $U_0$ is $E=U_0\times\PP^1\sim H-3F$, given by vanishing of the last component. Subtract it from the pullback of $X$. The resulting divisor $R$ has class
+\[
+                            (d-1)H+3F
+\]
+and is ample by the embedding in $\PP^{n+1}\times\PP^1$. Its section on $E$ has equation $G_t(p)=0$ for $t\in\Gamma$. For every $p$ this is a nonzero binary cubic, since $\Gamma$ spans and the partials have no common zero. For general $p$ it has distinct roots. To see this, the image of $\gamma$ cannot be contained in the discriminant of binary cubics. In dimension three it fills $\PP^3$, and in dimension two containment would give a finite surjection from $\PP^2$ onto the discriminant. This would lift to its normalization $\PP^1\times\PP^1$ (record the repeated factor and the remaining factor, a finite birational parametrization). A nonconstant morphism $\PP^2\to\PP^1$ is impossible by intersection of two fibers.
+
+It follows that $R|_E$ is generically reduced, since it is finite over $U_0$ and pure of dimension $\dim U_0$. In particular $R$ is regular in codimension one there. Off $E$ the same polar argument as above bounds its singular locus by dimension one. Thus $R$ is normal, and it is connected by ampleness. Hence it is integral, giving a unique component $S$ of $V\cap X$ off the vertex. On $M_u$ its intersection off $U_0$ includes the residual hypersurfaces at the two general endpoints of the secant. They contribute degree $2(d-1)$, since the generic fiber of $R$ over the twisted cubic is reduced in characteristic zero and contains no component in $U_0$.
+
+\clearpage
+\step{Centers that are divisors of $X$} Let $D\sim aH$ be any such center. Its projected image $J$ in $\PP^3$ has dimension at least two, since the residual fibers have dimension $n-3$. If $J=\PP^3$, blow up $X$ along $U_0$. Denote its exceptional divisor by $E_X$. This smooth blowup is the strict transform in the ambient blowup, and the fibers of its projection are the embedded residual hypersurfaces. Its general fiber $X_t$ is smooth by generic smoothness and integral by dimension. The strict transform of $D$ has class $aH-mE_X$ for an integer $m$, and $E_X$ cuts out a hyperplane on $X_t$. The moving intersection with a general fiber therefore has degree $(a-m)(d-1)\ge d-1$. Indeed the distinct divisors upstairs have no common component, and the generic section is reduced on the dense smooth open of the strict transform of $D$.
+
+This bounds from below the moving degree of $D$ on $M_u$. For a general secant take a general point $t$ of that secant. Such $t$ is general in $\PP^3$ by dominance. The hyperplane $L_t$ of $M_u$ cuts the moving part properly, since the pencil has base $U_0$ and the moving part has no component there. The intersection contains the above moving section off $U_0$.
+
+Suppose instead $J$ is a surface. We claim $X_t$ is integral for general $t\in J$. First, $G_t$ is nonzero and defines a reduced hypersurface on $U_0$ for such $t$. In fact the incidence of $(p,t)$ with $G_t(p)=0$ and vanishing differential on $U_0$ has dimension at most two. Stratify $U_0$ by smooth locally closed sets on which $\gamma$ is immersive, using finiteness and generic smoothness on successive images. On a stratum of dimension $b$ the relevant hyperplanes contain its image tangent space, leaving parameter dimension at most $2-b$. A nonreduced section or an identically zero section has a positive-dimensional singular set, so the bad parameters have dimension at most one.
+
+\clearpage
+Away from $U_0$, the singular locus of $X_t$ is at most finite for a general $t\in J$. Otherwise consider a component of the relative singular locus off $U_0$ dominating $J$ with positive-dimensional general fiber. At a general pair $(p,t)$ the tangent hyperplane $T_p X$ contains $L_t$ by singularity of the restriction. Differentiate along the two directions in $T_tJ$, lifting them on this component by generic smoothness. The images of the lifted tangent vectors modulo $L_t$ give precisely the two directions of motion of $t$, up to a common nonzero scalar since $p\notin U_0$. Thus $T_pX$ contains the join of $U_0$ with the embedded tangent plane of $J$ at $t$. This join is a hyperplane. The Gauss map would therefore be constant on a positive-dimensional subset of $X$, impossible.
+
+Now $X_t$ cannot be nonreduced by reducedness of $G_t$. If two components met, their intersection in $L_t$ would have dimension at least $n-4\ge1$. It must have a component of this dimension contained in $U_0$ by the preceding finiteness. This would give a common divisor of the two restricted equations on $U_0$, again contradicting reducedness of $G_t$. Since two hypersurfaces must meet, $X_t$ is integral as claimed.
+
+By dimension the general fiber of $D$ over $J$ thus contains $X_t$ off $U_0$. The right-kernel map on $D$ is dominant onto $\PP^2$, and factors through $J$ away from the cone. Hence on a general $M_u$ the moving section includes such an entire $X_t$ by closure and has degree at least $d-1$.
+
+\subsection*{Conclusion}
+In all cases each group from an inside center or a divisor has total degree at least $d-1$. Distinct groups are disjoint at their generic points by their total incidences. Applying \eqref{eq:square} and \eqref{eq:split} in $M_u$ gives
+\[
+                        1\le (n-2)^2/(d-1) ,
+\]
+a contradiction for large $d$. This finishes the cubic case, and hence the proof of \cref{th:twounits}.\hfill$\square$

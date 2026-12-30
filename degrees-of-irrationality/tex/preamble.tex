@@ -1,0 +1,73 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,top=26mm,bottom=26mm,headheight=23pt,headsep=13pt,footskip=28pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor,booktabs,tabularx,fancyhdr,enumitem,titlesec}
+\definecolor{ink}{HTML}{172A3A}
+\definecolor{teal}{HTML}{00665E}
+\definecolor{shade}{HTML}{ECF5F4}
+\definecolor{muted}{HTML}{495D6C}
+\usepackage[colorlinks,allcolors=teal,pdftitle={Covering gonality and degree of irrationality}]{hyperref}
+\usepackage[capitalise,noabbrev,nameinlink]{cleveref}
+\linespread{1.055}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.4em}
+\setlist{leftmargin=1.8em,itemsep=3pt,topsep=2pt,parsep=0pt}
+\renewcommand{\headrulewidth}{.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height\headrulewidth\hfill}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal}MEASURES OF IRRATIONALITY}
+\fancyhead[R]{\small\sffamily\color{muted}\nouppercase{\leftmark}}
+\fancyfoot[L]{\small\sffamily\color{muted}Research notes\quad\textbar\quad Complex projective varieties}
+\fancyfoot[R]{\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\enspace #1}{}}
+\titleformat{\section}{\LARGE\bfseries\color{ink}}{\color{teal}\thesection}{.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{teal}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{0pt}{8pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\newtheoremstyle{result}{6pt}{5pt}{\normalfont}{}{\bfseries\color{teal}}{.}{.45em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\step}[1]{\textbf{\color{ink}#1.}\enspace}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\CC}{\mathbf C}
+\newcommand{\AAf}{\mathbf A}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cY}{\mathcal Y}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\rat}{\dashrightarrow}
+\newcommand{\defeq}{\mathrel{:=}}
+\newcommand{\vf}{\varphi}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\gon}{\operatorname{gon}}
+\newcommand{\irr}{\operatorname{irr}}
+\newcommand{\cov}{\operatorname{cov.gon}}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Span}{\operatorname{Span}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\mfd}{\operatorname{mfd}}
+\newcommand{\stated}[1]{\par\noindent\begingroup\setlength{\fboxsep}{8pt}\colorbox{shade}{\parbox{\dimexpr\linewidth-16pt}{#1}}\par\endgroup}
+\newcommand{\smallnote}[1]{\par\begingroup\small\color{muted}#1\par\endgroup}
+\newcommand{\topic}[1]{\clearpage\section{#1}}
+\raggedbottom
+\begin{document}
+\color{ink}

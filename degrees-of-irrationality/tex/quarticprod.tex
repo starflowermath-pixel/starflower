@@ -1,0 +1,65 @@
+\topic{Using the plane quartic factor}\label{sec:quarticprod}
+\begin{theorem}\label{th:quarticprod}
+For two independently very general curves of genera $g\ge4$ and three, with $a=\lfloor(g+3)/2\rfloor$, one has
+\[
+                         U(B\times D)=S(B\times D)=I(B\times D)=3a.
+\]
+\end{theorem}
+The cases $g=5,7,9$ remain from \cref{th:variationproduct}. The proof occupies this section and the next two. It uses the two free directions of the parameter plane of the correspondence. Throughout this proof we keep that plane separate from the plane of the canonical model of $D$.
+
+Suppose a smaller correspondence exists. Retain the table and complete nets of \cref{sec:netsplus}. Work on dense smooth opens of the relevant parameter spaces. In particular $k=g+e$ and $t=h^0(K_B L^{-1})\ge1$.
+
+\subsection*{How the plane model varies}
+Over the parameter plane with coordinates $s=(s_1,s_2)$ the class $L$ is fixed. Indeed a rational map from a rational surface to a Picard variety is constant. Since the net is complete, the plane model varies by projectivities:
+\[
+              \phi_s=T_s\phi,\qquad T_s\in\mathrm{PGL}_3.
+\]
+Use a reference parameter $s_0$ with $T_{s_0}=1$, so that $\phi=\phi_{s_0}$. The projectivities are rationally determined, for example by four general points in projective frame position. This description is relative also when varying $B$ and keeping $D$ fixed, by choosing the reference parameter in a common local family.
+
+For a general $s$ the $k$ distinct marked points on $B$ satisfy
+\[
+                        \phi_s(x_i)=y_i\in D\subset\PP^2 .
+\]
+The $y_i$ are distinct too. Otherwise a moving $x_i$ would lie in a multiple fiber of the fixed birational plane model $\phi$. Such fibers occur over only finitely many singular points. For the same reason the selected points are immersed smooth points of the plane image.
+
+\clearpage
+\step{Transverse intersections} We claim $\phi_s(B)$ is transverse to $D$ at every selected point for general $s$. If not, by transitivity of the $k$ points over the parameter plane all are tangent. Fix $B$ and vary $D$ freely among plane quartics. This is allowed after adjoining a frame to its canonical system. At a general parameter every plane quartic deformation lifts to our family with $B$ fixed by generic smoothness. For $F$ the quartic equation, differentiating $F(\phi_s(x_i))=0$ then gives
+\[
+                 \dot F(y_i)+dF_{y_i}(\dot\phi_s(x_i))=0
+\]
+since the term from moving $x_i$ vanishes by tangency. The possible infinitesimal variations $\dot\phi_s$ for fixed $B$ span dimension at most
+\[
+                      8+\rho,\qquad \rho=3e-2g-6 .
+\]
+Indeed $\rho$ is the dimension of the locus of complete nets of degree $e$ by Brill--Noether, and projectivities add eight. Use the rank of the actual parameter map at a general point, so no smoothness assumption on this net locus is needed.
+
+On the other hand restrictions of $\dot F$ give all of $H^0(D,4K_D)$, of dimension 14. Subtracting the given $k$ points leaves degrees $5,2,-1$ respectively for the three rows. The remaining section spaces have dimensions $3$, at most $1$ and $0$ by Riemann--Roch and gonality. Thus the evaluations have ranks at least $11,13,14$, greater than $10,9,8$ respectively. This proves transversality.
+
+\step{Ramification of the net} Let $R_\phi$ be the divisor of zeros of the differential of $\phi$ and $r=\deg R_\phi$. Then
+\begin{equation}\label{eq:netram}
+                               r\le \rho\le 2.
+\end{equation}
+Here is the dimension argument. Allow all projectivities on the image plane and take the family of plane images resulting as $B$ varies. This has dimension at least $3g-3+8$, since the normalization determines the moduli point and projective stabilizers are finite. Its dimension is bounded above by $h^0(K_B+3L-R_\phi)$, using additive notation. Indeed the saturated tangent line in $\phi^*T_{\PP^2}$ is $T_B(R_\phi)$, giving this quotient line bundle by determinants.
+
+\clearpage
+Any first-order variation of the parametrization gives a global section of this quotient, since changes of local trivialization are tangent to the image. If this section is zero, the variation of the plane equation vanishes on the smooth locus of the curve, so the equation is stationary up to scalar. Thus the differential rank of the family of equations at a general parameter is bounded by the number of sections as asserted. If $r\ge3e$ this would be at most $g$ by Riemann--Roch or Clifford. Otherwise it is $g-1+3e-r$, proving \eqref{eq:netram}.
+
+\subsection*{Projective fields}
+At a general parameter let $H_1,H_2$ be the infinitesimal projective vector fields for the two parameter directions, in the plane of $D$. Use $\phi$ for the map at the current parameter, resetting the reference if needed. Identify
+\[
+     H_i\in H^0(\PP^2,T_{\PP^2}),\qquad
+     C_0=H_1\wedge H_2\in H^0(\PP^2,\cO(3)).
+\]
+The cubic $C_0$ is nonzero at the selected points. Indeed differentiating the intersection identity gives both $H_i$ as combinations of the two independent curve tangents, with coefficient matrix of rank two by the branch rank. In particular the family $T_s$ has rank two.
+
+Take the pencil on $B$ with coordinates
+\[
+                [H_1\wedge\phi': H_2\wedge\phi'] ,
+\]
+sections of $K_B+3L$ before canceling common zeros. Denote by $A$ the line bundle of its moving part. The common divisor is bounded by $R_\phi+\phi^*(C_0=0)$. Indeed locally remove the common zero of the derivative entries, take the resulting nonzero direction as a frame vector and expand the determinant $H_1\wedge H_2$. It follows that
+\[
+              \deg A\ge2g-2-r>0,\qquad h^0(K_B-A)\le1 ,
+\]
+since $r\le2<a$. The ratio describing the unique linear combination $H(p)$ of $H_1,H_2$ tangent at a general point $\phi(p)$ is this same pencil up to projectivity.
+
+These estimates hold before specifying any singularity types of $\Gamma$. In the next section they control the dimension lost when multiplying canonical evaluations by this pencil of directions.

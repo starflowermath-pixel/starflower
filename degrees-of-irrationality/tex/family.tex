@@ -1,0 +1,50 @@
+\topic{Families and specialization}\label{sec:family}
+Use a smooth projective family of connected varieties over a smooth connected complex curve, with marked point $0$. Write $F_{\rm vg}$ for the value of a measure on a very general fiber. All degrees are taken geometrically. Two questions need to be separated:
+\begin{enumerate}
+\item Does $F_0\le F_{\rm vg}$ hold?
+\item Is $\{t:F(X_t)\le d\}$ closed in the parameter space for every $d$?
+\end{enumerate}
+The second condition is stronger. It can fail even for the classical topology and even when the first condition holds.
+
+\step{Covering curves} One has $C_0\le C_{\rm vg}$. See \arx{1707.00853v3}{Gounelas--Kouvidakis, Proposition 2.2, pp.~5--6} for the specialization argument. Here is the very general version. Parameterize smooth models of covering curves and their pencils by countably many spaces of graphs. If degree at most $d$ works very generally, one component gives a family whose total evaluation is dense in the total space. Otherwise the closures of the images cannot cover a very general fiber at its very general points.
+
+Take limits of these maps to the fibers in the proper relative stable-map space. Properness of evaluation with a mark gives coverage on the special fiber. To obtain a nonconstant component through a chosen point, follow the connected source out of any contracted subtree containing the mark. The total degree in a relatively ample bundle is positive and fixed. Every component has normalization of gonality at most $d$. For stable genera this follows by also taking limits of the pencils as admissible covers, after base change. The stabilized source is the same by separatedness, and every positive-genus component of the stable source occurs in the admissible cover over a rational component, with degree at most $d$. Rational components cause no issue. Families of genus zero or one give the same assertion directly by arithmetic genus. Pass to images by the norm argument. A two-mark limit can instead have its marks on different components, so this proof does not establish the assertion for $T$.
+
+\step{Known cases for $I$} For surfaces with $q=0$ and for simply connected threefolds with trivial canonical bundle, $I_0\le I_{\rm vg}$ by \arx{1908.02803v1}{Chen--Stapleton, Proposition C, p.~2}. For surfaces the same proof works if $X_0$ has no map to a positive-genus curve. A degree-$d$ Galois map on very general surface fibers gives $I_0\le d$ even in a flat proper family of integral klt surfaces by \arx{2410.18427v1}{Chen--Esser, Theorem 1.2, p.~1}. Abelian surfaces were treated in \cref{sec:av}. The general specialization problem is formulated in \arx{2509.03783v1}{Chen--Martin, Question 4.5, p.~20}.
+
+\clearpage
+\subsection*{A bound for arbitrary smooth surface families}
+For a smooth curve $B$ let $d_e(B)$ be the least degree of a line bundle with at least $e+1$ independent sections.
+\begin{theorem}\label{th:special}
+If $I_{\rm vg}=d$ in a smooth projective family of surfaces, then
+\[
+                             I_0\le \left\lfloor (d+1)^2/4\right\rfloor.
+\]
+In fact if $I_0>d$, then $X_0$ maps rationally with degree $e$ to $B\times\PP^1$, $g(B)>0$, and
+\[
+ C_0\le e\le d-1,\qquad d_e(B)\le d,\qquad
+ d<I_0\le e\gon(B)\le e(d-e+1).
+\]
+In particular no jump up is possible if $C_0\ge d$.
+\end{theorem}
+
+\step{The limit of the target} Choose a degree-$d$ plane map on the generic fiber after a finite base change. This is possible by countably many spaces of graphs, followed by a closed point on a nonempty finite-type parameter space over the generic field. Work over a smooth pointed base after normalization and choose a local section of the family after an \'etale neighborhood. Denote the DVR by $R$ and its parameter by $t$.
+
+Use the valuation of the divisor $X_0$ on the total function field, restricted to the function field of the relative plane. The restricted valuation has value group $\ZZ$, since it takes $t$ to one. Its residue field has transcendence degree two, since the original function field is finite over the target field. The residue degree $e$ is at most $d$. The construction of \arx{1908.02803v1}{Chen--Stapleton, Theorem 1.1, pp.~3--4} realizes this valuation by a ruled component of a birational model of the plane, giving the asserted degree-$e$ map.
+
+In this setting there is a direct description. Starting on $\PP^2_R$, blow up successive centers of the restricted valuation. Work at the generic point of each center, resolving the closure of a curve center by point blowups if needed. If the center is not yet a divisor, the next exceptional surface is rational or ruled over the center curve. The process terminates: the order of a local generator of the canonical bundle pulled back to the original divisorial valuation on the smooth total space is nonnegative, and drops by at least one for every blowup of a smooth center of codimension at least two containing that valuation center. Indeed the Jacobian of the blowup vanishes to order $\operatorname{codim}-1$ on its exceptional divisor. The original rational map to each proper model is regular at the valuation point. The orders may be computed in an algebraic threefold neighborhood over the complex base curve.
+
+\clearpage
+Thus the final component is birational to $B\times\PP^1$. We have $C_0\le e$ by pulling back rulings. If $B$ is rational then $I_0\le e$. Otherwise the projection $\pi:X_0\to B$ is a morphism, by resolving indeterminacy and using that rational curves map to points on $B$.
+
+\step{Recovering a linear system on $B$} The degree-$d$ inverse cycle on the relative plane is a rational map to the proper relative symmetric power of the original smooth family. At the restricted valuation it specializes to a degree-$d$ cycle on $X_0$ defined over the residue field $\CC(B)(u)$. It contains the $e$ generic inverse points of $X_0\rat B\times\PP^1$. To see this, take the integral closure of the target DVR in the finite field extension. The local factor corresponding to $X_0$ has ramification index one and residue degree $e$. In the specialized cycle each residual point occurs with its ramification multiplicity, as can be seen by splitting over a finite extension of the completed field and reducing all sheets. Properness gives their centers on the original family.
+
+The sum of the points under the relative Albanese map is constant on the generic plane, since every rational map from a projective space to an abelian variety is constant. It is a section over the generic base point, extending by properness. On specialization it is therefore constant in the parameters of $B\times\PP^1$. Here one may take the relative Albanese to be the dual of the identity component of the relative Picard scheme, with origin fixed by the section. Applying the induced homomorphism $\Alb(X_0)\to\Jac(B)$ shows that after projection to $B$ these degree-$d$ divisors are all in a fixed complete linear system $|L|$ on $B$.
+
+Over a general $(b,u)$ the divisor contains $e[b]$. At a general point of $B$ the vanishing sequence of $|L|$ is $0,1,\ldots,\dim |L|$ by the nonvanishing Wronskian in characteristic zero. Thus $\dim|L|\ge e$. Removing $e-1$ points leaves a pencil or more, so
+\[
+                  \gon(B)\le d-e+1,\qquad I_0\le e\gon(B).
+\]
+Positive genus forces $e\le d-1$. Maximizing the quadratic proves \cref{th:special}.\hfill$\square$
+
+\step{The first possible jump} If $d=3$ and $I_0>3$, necessarily $I_0=4$, $e=2$, and a degree-three line bundle on $B$ has at least three sections. Riemann--Roch and Clifford force $B$ elliptic. The remaining single point of the inverse cycle is rational over $\CC(B)(u)$, and its projection to $B$ is $c-2b$ by the elliptic group law. Thus $X_0$ contains a curve dominated by $B$ mapping onto $B$, obtained by fixing general $u$. This curve is elliptic, with degree over $B$ dividing four.

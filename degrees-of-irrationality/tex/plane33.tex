@@ -1,0 +1,96 @@
+\topic{Two plane quartics and a projectivity}\label{sec:plane33}
+Let $B,D$ be independently very general curves of genus three, embedded as smooth plane quartics. Suppose there is an integral plane correspondence dominating $B\times D$ with $k<9$ points over the parameter plane. As in \cref{sec:deform}, use the span $W$ of the $k$ tensors of the paired canonical points.
+\begin{proposition}\label{pr:plane33}
+One must have $k=8$, with no repeated projections, and $\dim W=7$. In particular $U(B\times D)\ge8$.
+\end{proposition}
+We prove this proposition over this and the next two sections. The rank-six case requires a calculation with finite subschemes. It is important here that the parameter space is a rational surface.
+
+By \cref{sec:deformplus} each projection has at least $g+2=5$ distinct points, so no repetitions are possible by uniformity. The pencil projection in \cref{sec:deform} gives
+\[
+        k-1\ge\dim W\ge 2g-t+h-2=7-t\ge6 .
+\]
+If $\dim W=6$, then $t=h^0(K_B-L)=1$ for the plane map provided by the variation lemma. Since $h^0(L)\ge3$, this forces $L=K_B$, so the $k$ pairs are matched by a projectivity $T_s$ from the plane of $B$ to that of $D$, depending on the plane parameter $s$. The projectivity is unique, since the points span under quadrics. Indeed their rank on quadrics is exactly $\dim W=6$, and any nonscalar projectivity fixes only a subset of a conic, possibly reducible. This gives descent to the parameter plane. The function $s\mapsto T_s$ has differential of rank two. For fixed $T_s$ the intersections are finite by independence of the two moduli points, and each branch of our correspondence has rank two in $B\times D$.
+
+We work at a general $s$, identifying both planes by $T_s$. Let $H_1,H_2$ be the two infinitesimal projective fields there, a basis for the space of motions. All selected intersections are transverse. If tangency occurred, transitivity would give it at every selected point. Then varying the equation of $D$ while holding $B$ fixed forces all evaluation vectors of quartic deformations at the selected points to be produced by projective fields, as in \cref{sec:quarticprod}. Their dimension is $k$, by Riemann--Roch on $D$, since $16-k>4$. But the two independent $H_i$ are in the kernel of the map from the eight-dimensional field space by tangency. This is impossible since $k\ge7$.
+
+\clearpage
+\subsection*{The normal pencil has no canonical relation}
+Write $F$ for the equation of $B$, $G$ for that of $D$, $K=K_B$, and
+\[
+ C_0=H_1\wedge H_2,\qquad N_i=H_i(F)|_B .
+\]
+The determinant cubic $C_0$ is nonzero at all the selected points by transversality and branch rank. If $A$ is the moving part of the pencil of $N_i$, then $\deg A\ge4$ by the determinant bound of \cref{sec:quarticprod}, with no zeros of the derivative of the embedding. We claim
+\[
+                            h^0(K-A)=0 .
+\]
+Otherwise equality holds in degree, so the fixed divisor is the full restriction of $C_0$ and the residual sections are linear forms. Thus in homogeneous coordinates $x$, for matrix lifts $M_i$ of $H_i$ one has
+\[
+                    dF_x(M_ix)=C_0(x)l_i(x)+c_i F(x).
+\]
+Adjust the lifts by scalars so $c_i=0$, using Euler's identity. The determinant of $x,M_1 x,M_2 x$ is still $C_0$. Apply the adjugate identity to $\nabla F$ evaluated on these three columns. It implies that $C_0$ divides every entry of $4F(M_1x\times M_2x)$. Since $F$ is integral of degree four, $C_0$ divides the quadratic entries of the cross product. This contradicts $C_0\ne0$.
+
+\subsection*{Restriction to a divisor of degree three or four}
+Let $X_*$ be the selected divisor on $B$ of degree $k=7$ or $8$. We use the same symbols for divisors and, in line bundle expressions, their classes. Write
+\[
+ G|_B=E R,\qquad (E)=X_*,\quad (R)=Y_*,\qquad
+                    \Delta=X_*-K .
+\]
+The residual scheme $Y_*$ also lies on $D$, because the plane intersection is the disjoint union of $X_*$ and $Y_*$, allowing nonreduced points in the latter. There is no conic through $X_*$, so $h^1(\Delta)=0$ and $h^0(\Delta)=k-6$.
+
+\clearpage
+The two trace identities \eqref{eq:resnettwo} and their consequence \eqref{eq:meromorphicZ} apply with $\phi$ the plane embedding and $L=K$. Indeed multiplication of canonical sections gives all quadrics on a plane quartic, also with a zero imposed at the variable point $p$, and those proofs only need a choice of the section $\sigma$ giving the first identity. Thus
+\begin{align}
+ C_0|_{X_*}&=(R\sigma)|_{X_*}, \quad 0\ne\sigma\in H^0(\Delta),\\
+ \alpha_1 H_2-\alpha_2 H_1&=\sigma Z_p+E w,\qquad
+                 \alpha_i\in H^0(\Delta+p),\quad w\in\CC^3 .\label{eq:planeZ}
+\end{align}
+Here $\alpha_i$ are viewed as meromorphic sections with possible simple pole at $p$, and $Z_p$ is the displacement under the Schiffer deformation of $B$. The section $\sigma$ is unique for the given ordered pair of fields, by injectivity of restriction to $X_*$. Let $\Sigma=(\sigma)$, disjoint from $X_*$. For $k=8$ complete $\sigma$ to a basis $\sigma,\tau$ of $H^0(\Delta)$. In the case $k=7$ omit every term involving $\tau$.
+
+Trivialize the bundles on $\Sigma$. Write $V_\Sigma$ for the $\cO_\Sigma$-module generated by the two fields in the restriction of the plane tangent bundle, taking global sections. Write $U_\Sigma$ for the subspace from $E$ times constant vectors in \eqref{eq:planeZ}, and $W_\tau$ for the complex span of $\tau H_1,\tau H_2$ on $\Sigma$. Then
+\begin{equation}\label{eq:module33}
+                       V_\Sigma\subset U_\Sigma+W_\tau .
+\end{equation}
+Indeed the restriction of a simple-pole section $\widetilde\alpha_p$ modulo $\tau$ corresponds to the canonical evaluation $P(p)$ under the connecting isomorphism
+\[
+       H^0(\cO_\Sigma(\Sigma))/\langle\tau|_\Sigma\rangle
+                       \ \simeq\ H^1(\cO_B).
+\]
+Taking principal parts of \eqref{eq:planeZ} singles out the combination $H(p)$ tangent at $p$ as in \cref{sec:quartictrace}. The tensors $P(p)\otimes H(p)$ span the whole tensor product by $h^0(K-A)=0$ and the pencil sequence. This proves \eqref{eq:module33} by restricting \eqref{eq:planeZ} and allowing the ambiguity $W_\tau$.
+
+\clearpage
+\subsection*{Constant vectors and nonreduced schemes}
+The divisor $\Sigma$ spans the plane. This follows from $h^0(\Sigma)=1$ in degree three, and $\Delta\ne K$ in degree four. A nonzero constant vector in $U_\Sigma$ vanishes on at most a subscheme of length one, because its zero scheme before the factor $E$ is a single plane point by the Euler sequence.
+
+For $k=7$, $V_\Sigma\subset U_\Sigma$ implies $V_\Sigma=0$. Here are details. Let $A_0$ be the algebra of functions of $\Sigma$, of length three. Trivializing by a nonvanishing linear form identifies the linear forms with all of $A_0$. Thus point vectors in the plane belong to $A_0^*$ and the tautological vector over $\Sigma$ is the identity $A_0\to A_0$. Divide through by $E$ on $\Sigma$. If the class of a constant vector $v$ belongs to a submodule of the constant-vector space, for each $c\in A_0$ there exist $w_c\in A_0^*$ and $b_c\in A_0$ such that
+\[
+            w_c(a)=c\,v(a)+b_c a \qquad(a\in A_0).
+\]
+Setting $a=1$ gives $b_c=w_c(1)-c v(1)$. If $v(1)=0$, reducing modulo constants shows $w_c(1)[a]=-[c]v(a)$. Take a nonconstant $c$ and use $\dim A_0/\CC=2$ to get $v=0$. Otherwise put $a=c$ to get $c^2\in\Span(1,c)$ for every $c$. This fails for a generator of $A_0$, which exists since a finite divisor on a smooth curve has local rings $\CC[u]/(u^l)$ and one may choose distinct constant terms on the different factors.
+
+With $V_\Sigma=0$ the vector $w$ in \eqref{eq:planeZ} is zero. Thus the two fields vanish on the fixed $\Sigma$ and \eqref{eq:motionZ} holds. The stationarity and jet argument of \cref{sec:fixedzero,sec:quarticdetails} gives the same contradiction as there. To specify its hypotheses, the algebra preserving the three coordinates is now all of $A_0$, the map to the plane is the embedding, the class $\Delta$ is fixed over the rational plane and $h^0(\Delta)=1$. The two fields span the two-dimensional quotient of the algebra by scalars. These are all the properties used from the step on stationarity onward. This rules out $k=7$.
+
+\clearpage
+\subsection*{The two-dimensional space of sections}
+Assume now $k=8$. Let $J$ be the common zero scheme of the fields on $\Sigma$, of length $j$. We claim
+\begin{equation}\label{eq:van33}
+   1\le j\le3,\qquad \dim V_\Sigma=4-j,\qquad
+                 \operatorname{div}(C_0|_B)\ge\Sigma+J .
+\end{equation}
+The dimension is at least $4-j$ by multiplication by a general combination. Locally, in $\CC[u]/(u^l)$, write $a$ for the minimum of the two orders of the fields truncated at $l$. Equality in dimension means that the local module is generated by one vector of order $a$ if $a<l$, with dimension $l-a$. In that case the determinant has order at least $l+a$ in the full local ring. The same is true for $a=l$.
+
+If $j=0$ then $\dim V_\Sigma\le5$ by \eqref{eq:module33}. Dimension five would give $U_\Sigma\subset V_\Sigma$, impossible since constant vectors generate the entire rank-two bundle as a module. In dimension four at least two independent constant vectors belong to $V_\Sigma$, so their projected wedge vanishes on $\Sigma$ by local cyclicity. Up to units this wedge is a nonzero linear equation, impossible. For $j=1$ at most one dimension of constants can occur, and for $j\ge2$ no nonzero constant occurs. Thus in these cases
+\[
+                   4-j\le\dim V_\Sigma\le
+             \begin{cases}3&j=1,\\2&j\ge2.\end{cases}
+\]
+When $j=3$ the remaining length-one module after division by the local common orders is the span at a single residual point of the two leading vectors. We must still check that its dimension is one. If the two leading vectors are independent there, the two fields vanish on the length-three $J$ but have independent first remaining values at the fourth condition. We treat this possibility immediately below.
+
+The case $j=4$ cannot occur. For any plane scheme of length at least four spanning the plane, two independent projective fields cannot vanish on it. Indeed, as in \cref{sec:fixedzero}, the algebra preserving the three coordinates would have to be three-dimensional, making the coordinates a subalgebra and forcing the embedded scheme to have length at most three.
+
+\clearpage
+\subsection*{A useful consequence of the moving pole}
+For $j\ge2$ the vector $w$ in \eqref{eq:planeZ} is zero, since it vanishes on $J$ as a plane section of $T_{\PP^2}(-1)$. On the whole curve $B$, the common zero divisor of the two fields is then exactly $J$. Indeed the identity shows that $\sigma Z_p$ vanishes on that divisor for every general $p$, forcing the divisor to be contained in $\Sigma$.
+
+Here and below we use the following justification of the last inference, including multiplicities. On the product with the moving point $p$, the section $Z_p(x)$ has a simple pole along the diagonal with nonzero principal vector proportional to the tangent of $B$ at $x=p$. The construction in \cref{sec:deform} gives holomorphic dependence after multiplication by a local equation of the diagonal. Restrict to any fixed finite divisor in $x$. A vanishing there for general $p$ persists for the product after clearing the pole. Set $p=x$ on the divisor, using the diagonal even on the nonreduced scheme. The tangent vector is nowhere zero. In particular, no line can be fixed pointwise by both fields when $j\ge2$, since it would cut a divisor of length four on $B$, which would have to be contained in the noncanonical $\Sigma$.
+
+Suppose $j=3$ and the two leading vectors above are independent at $r=\Sigma-J$. The scheme $J$ spans the plane, since fields vanishing on a collinear scheme of length three vanish on its line. Indeed the normal component of a field on that line has degree one, and the tangent component after normal vanishing has degree two. Now $h^0(J)=1$ by Riemann--Roch. Its class is fixed as $s$ varies, since the common zero scheme on the source descends to the rational parameter plane and gives a rational map to the Picard variety. Thus $J$ itself is fixed. Dividing \eqref{eq:planeZ} locally by the common order at $r$ shows by independence that both $\alpha_i$ vanish at $r$. Divide the whole identity by a section of divisor $r$. We obtain precisely the single-section situation on $J$ as in degree seven, with right side $\sigma_J Z_p$ and coefficients in $H^0(J+p)$. The principal part argument gives \eqref{eq:motionZ} for $J$. Stationarity and the jet contradiction apply again. This finishes the proof of \eqref{eq:van33}.

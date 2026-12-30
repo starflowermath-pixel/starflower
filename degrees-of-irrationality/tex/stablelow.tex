@@ -1,0 +1,45 @@
+\topic{Degree three after stabilization}\label{sec:stablelow}
+\begin{theorem}\label{th:stablelow}
+Let $X$ be a smooth projective complex surface. If $S(X)=3$, then $I(X)=3$ under any of the following hypotheses:
+\begin{itemize}
+\item $p_g\ge2$,
+\item $q\ge2$,
+\item $p_g\ge1$ and $q\ge1$,
+\item $T\ge3$.
+\end{itemize}
+Thus a strict drop to three would require $T=2$ and $(p_g,q)$ among $(0,0),(0,1),(1,0)$.
+\end{theorem}
+Here $p_g=h^0(K_X)$ and $q=h^0(\Omega_X^1)$. Use \cref{th:stable} for the last case and the ruled formula if $X$ is uniruled. Suppose $I>3$ and take the inverse cycles as in \cref{sec:stable} for a degree-three stabilized map. There must be three distinct marks since otherwise the rational target dominates $X$. The incidence of a mark is integral and its fiber over general $x\in X$ is irreducible and unirational. The dimension of the unirational cycle image $A$ must be greater than two by descent. With $x$ fixed, the remaining pair must then move and cannot split into distinguished individual points, since those could not move rationally through general points of $X$.
+
+\subsection*{A pencil of canonical divisors}
+When $p_g\ge2$, write the canonical trace as in \cref{pr:stable}. Unless the three canonical images coincide, the pullbacks of the local volume forms are proportional, forcing image dimension two. If the canonical map is generically finite we are done by that proposition. Otherwise let $f:X\rat B$ be its connected-fiber part after resolution. With $x$ fixed, the three marks have only finitely many possible $f$-values, so their unordered base cycle is fixed. The other two marks must be in the same fiber or they would be distinguished. By transitivity this holds for every pair, so all three belong to one fiber. In particular $B$ is rational since $A$ dominates it.
+
+\clearpage
+The relative Abel argument in \cref{sec:stable} now gives a pencil of degree at most three on the generic fiber and hence $I\le3$. In detail, with any one of the marks fixed the Abel class on the normalized fiber is fixed. As a partner sweeps that fiber it gives the same class. This makes the class constant along the fiber, hence defined over $\CC(B)$, and we use Tsen's theorem as before.
+
+\subsection*{Surfaces mapping to curves of positive genus}
+Maximal Albanese dimension is already covered by \cref{th:minimal}. For the remaining irregular surfaces take the connected fibration $f:X\to B$ obtained from the Albanese map, with $g(B)=q$. Indeed the normalized Albanese image generates the Albanese variety, while all forms on the Stein factor pull back to $X$. The triples on $B$ move in a fixed degree-three system since $A$ is unirational.
+
+Their image must have dimension two. In dimension one, fixing a general mark $x$ leaves only finitely many possible triples on $B$. The other two marks then have to belong to the same fiber as above, forcing all three to do so and making $B$ rational. Dimension zero cannot cover $B$. Therefore the complete linear system has dimension at least two, which for positive genus requires $g(B)=1$ by Riemann--Roch and Clifford. In particular $q=1$. The projection of $A$ dominates the plane of degree-three divisors with prescribed sum on $B$.
+
+Suppose $p_g>0$. Choose a nonzero two-form $\omega$ on $X$ and an invariant differential $\alpha\ne0$ on $B$. On the smooth locus of the fibration write
+\[
+                           \omega=f^*\alpha\wedge\eta
+\]
+with $\eta$ a relative differential, inducing a nonzero form $\eta_b$ on the general fiber $F_b$. For a general ordered triple denote the three pullback base differentials by $\alpha_i$. They have just the relation $\sum\alpha_i=0$ by dominance on the plane. Contract the two-form trace with a tangent $v$ fixing the three base points. It gives
+\[
+                  \sum_{i=1}^3\eta_i(v)\alpha_i=0,\qquad
+                         \eta_1(v)=\eta_2(v)=\eta_3(v).
+\]
+Here $\eta_i$ denotes the corresponding pullback evaluated in the fiber direction.
+
+\clearpage
+The kernel of the base triple differential is nonzero since $\dim A>2$. Each of the three evaluations of $\eta$ is nonzero on the corresponding vertical tangent line at a general mark. Joint injectivity of the three branch differentials therefore makes the common value injective on the kernel. Hence the kernel is one-dimensional. For general $b,c\in B$ the normalization of an ordered fiber component gives a curve mapping nonconstantly to $F_b,F_c$, with the pullbacks of $\eta_b,\eta_c$ equal. We are using the third base point determined by their sum. The statement holds on a dense open of pairs, by dominance and constructibility.
+
+\step{Periods} The $\mathbb Q$-spans of the periods of $\eta_b$ and $\eta_c$ are equal as subspaces of $\CC$. Indeed a finite map of smooth projective curves induces a surjection on rational first homology by transfer, so pulling back the differential does not change that span.
+
+Fix general $b$. As $c$ varies locally over a smooth open of the base, the periods of $\eta_c$ against flat integral cycles are continuous and lie in the same countable set for general $c$. They are therefore constant, shrinking to an open on which the preceding conclusion holds for every $c$. This makes the class of the relative form a single-valued flat section of $R^1 f_*\CC$ there.
+
+By the global invariant cycle theorem, in the form of \href{https://www.imo.universite-paris-saclay.fr/~francois.charles/AH.pdf}{Charles--Schnell, Theorem 33, p.~21}, this class comes from $H^1(X,\CC)$, since the smooth family over the open has smooth compactification $X$. Its $(1,0)$ part supplies a global holomorphic one-form restricting nontrivially to a general fiber. This contradicts $q=1$, as the form from $B$ restricts to zero. This proves \cref{th:stablelow}.\hfill$\square$
+
+\stated{\textbf{Two different questions.} This addresses descent from a map on $X\times\PP^a$. A degree-three map on an arbitrary surface dominating $X$ is a weaker hypothesis. Abelian surfaces with $U=3$ and $S=I=4$ already show the difference.}

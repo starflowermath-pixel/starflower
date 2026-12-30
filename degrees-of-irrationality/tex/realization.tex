@@ -1,0 +1,51 @@
+\topic{Realization in every dimension}\label{sec:real}
+Write $I_j(X)$ for the least degree of irrationality of an integral $j$-fold through a general point of $X$. Define $U_j$ by replacing $I$ with $U$. Thus $I_1=U_1=C$, and $I_n=I$, $U_n=U$. These conventions are those of \arx{2010.00469v2}{Bastianelli--Ciliberto--Flamini--Supino, p.~2} and \arx{1906.11309v1}{Colombo--Martin--Naranjo--Pirola, p.~2}.
+
+\begin{theorem}[Prescribing the degrees]\label{th:sequence}
+Given integers $1\le a_1\le\cdots\le a_n$, there is a smooth complex projective $n$-fold $X$ with
+\[
+  I_j(X)=U_j(X)=a_j\quad(1\le j\le n),\qquad
+  T(X)=U(X)=S(X)=I(X)=a_n.
+\]
+A single affine equation gives the required function field. In coordinates $x_0,\ldots,x_n$, put
+\[
+ t_0=x_0,\qquad t_i=x_i^{a_i}-t_{i-1}^{a_i+1}\quad(1\le i\le n),
+ \qquad X\ \text{a smooth projective model of }\ t_n=1 .
+\]
+\end{theorem}
+
+\step{A curve bound} If a variety $V$ dominates a smooth projective curve $B$, then $T(V)\ge\gon(B)$. Indeed a connecting curve maps nontrivially to $B$. Under a nonconstant map of curves $A\to B$, pushing a gonal pencil on $A$ to $B$ gives a moving family of linearly equivalent divisors of the same degree. Linear equivalence follows by the norm of a function. The divisors move because their supports cover $B$. A pencil in the resulting linear system, after removing base points, proves $\gon(B)\le\gon(A)$.
+
+\step{The base curves} For $a\ge1$ and $c\ne0$ let $B_a(c)$ be the plane curve
+\[
+                 X^a Z=Y^{a+1}+cZ^{a+1}.
+\]
+It is smooth on the affine chart and at its unique point at infinity $[1:0:0]$, where the $Z$-derivative is nonzero. Hence it is integral. The function $Y/Z$ has degree $a$. For $a\ge2$ adjunction gives $K_B=\cO_B(a-2)$. Any $r\le a-1$ distinct points impose independent conditions on $K_B$, by multiplying lines through all but one point and adding extra linear factors. Riemann--Roch then gives $h^0(B,\cO_B(D))=1$ for their sum $D$. A pencil of degree $<a$ would contradict this on a reduced general fiber. This proves $\gon B_a(c)=a$, also immediate for the conic $a=1$.
+
+\step{The levels} Write $V_i(c)=\{t_i=c\}\subset\AAf^{i+1}$ for $c\ne0$, with $V_0(c)$ a point. These levels are smooth and integral. Inductively, at a root $r$ of $r^{a_i+1}=-c$ the polynomial $t_{i-1}-r$ is prime and occurs only once in $t_{i-1}^{a_i+1}+c$. Eisenstein in $x_i$ applies. If the $x_i$-derivative vanishes, then $x_i=0$ and $t_{i-1}\ne0$, so the other partial derivatives cannot all vanish by induction. For $a_i=1$ the $x_i$-derivative is already a unit.
+
+\clearpage
+\subsection*{Why the intermediate degrees are exact}
+Forgetting $x_i$ is finite of degree $a_i$ on $V_i(c)$ by its monic irreducible equation. On the other hand, the map
+\[
+ V_i(c)\ \longrightarrow\ B_{a_i}(c),\qquad
+ (x_0,\ldots,x_i)\ \longmapsto\ [x_i:t_{i-1}:1]
+\]
+dominates the curve. Over $[u:v:1]$ with $v\ne0$ its fiber is $V_{i-1}(v)$ with $x_i=u$. It follows already that $T=U=S=I=a_i$ on a smooth projective model of $V_i(c)$.
+
+Choose a compactification and resolution that leave the smooth affine open unchanged. The following stronger pointwise assertion removes any generality issue in passing to a fiber. For \emph{every} $c\ne0$ and point $p\in V_i(c)$ with $t_0(p)\cdots t_i(p)\ne0$, every integral $j$-fold $W$ through $p$ satisfies $T(W)\ge a_j$. This open condition is nonempty since one may prescribe all the nonzero $t_l$ and solve successively for the $x_l$.
+
+Work on the affine open, which meets $W$ densely. If $W$ dominates $B_{a_i}(c)$, the curve bound gives $T(W)\ge a_i\ge a_j$. Otherwise it lies there in the fiber $V_{i-1}(t_{i-1}(p))$, so $j\le i-1$ and the assertion follows by induction. The induction starts on a curve. Conversely, successively taking the indicated fibers down to dimension $j$ gives a $j$-fold through $p$ of degree of irrationality $a_j$. Closing it in the chosen model does not change its function field. This proves \cref{th:sequence}.\hfill$\square$
+
+\begin{corollary}[All pairs]\label{cor:pairs}
+For curves exactly $(a,a)$ occur. In every fixed dimension $n\ge2$, the set of pairs $(C,I)$ is exactly
+\[
+                   \{(a,b)\in\ZZ^2:1\le a\le b\}.
+\]
+Indeed $C\le I$ always, and we can set $a_1=a$, $a_2=\cdots=a_n=b$.
+\end{corollary}
+
+\stated{\textbf{A surface with $(C,I)=(2,7)$.} Take $z^7-(y^2-x^3)^8=1$. Projection to $(x,y)$ has degree seven. Projection to $(z,y^2-x^3)$ has base a smooth plane octic of gonality seven and general fiber an elliptic curve. Thus the surface has $(C,T,U,S,I)=(2,7,7,7,7)$.}
+
+\subsection*{A variant of general type}
+For any pair $2\le a\le b$ there is even a smooth surface of general type with these invariants. Choose a smooth curve $B$ of gonality $b$ and genus at least two, with a gonal map $f=[s_0:s_1]$ (use $B_b(1)$ or a genus-two curve when $b=2$). In $B\times\PP^1\times\PP^1$ use the equation $s_0 F+s_1 G=0$ with general biforms $F,G$ of bidegree $(a,m)$, $m\ge\max(a,3)$. This base-point-free system has three-dimensional image, so Bertini gives a smooth integral surface. The last two coordinates give degree $b$. The general fiber over $B$ has gonality $a$ by projection and the same canonical separation argument using $\cO(a-2,m-2)$. The curve bound gives the claimed invariants. Adjunction gives the restriction of $(K_B\otimes f^*\cO(1))\boxtimes\cO(a-2,m-2)$. It is big even if $a=2$, since projection to $B$ times the last factor is generically finite.

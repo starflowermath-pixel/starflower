@@ -1,0 +1,65 @@
+\topic{The common fixed scheme}\label{sec:fixedzero}
+We finish the proof of \cref{th:quarticprod}. All statements about vanishing on a divisor in this argument include its scheme structure.
+
+\subsection*{An algebra of matrices}
+The image of $\Sigma$ by the net is not contained in a line. Otherwise $L-\Sigma$ would be effective of degree $e-g\le1$, giving $h^0(\Sigma)\ge h^0(L)-1=2$, impossible. Trivialize $L$ on $\Sigma$ using a section of the net nonzero everywhere there. Let
+\[
+               A_0=H^0(\cO_\Sigma),\qquad
+               V_0=\mathrm{im}\big(H^0(L)\to A_0\big).
+\]
+Then $\dim V_0=3$ and $1\in V_0$. The matrices in $\mathrm{End}(\CC^3)$ whose projective vector field vanishes on $\Sigma$ are precisely those acting on a vector representative of $\phi|_\Sigma$ by a scalar function in $A_0$. By the Euler sequence this means exactly that the scalar function preserves $V_0$ under multiplication. The matrix is unique for each such function because the three coordinates are independent. Thus these matrices form a commutative algebra
+\[
+                    R_0=\{c\in A_0:c V_0\subseteq V_0\}.
+\]
+Since $1\in V_0$, this algebra lies in $V_0$. It contains the three independent elements corresponding to the identity and lifts of the two fields just obtained. Hence $R_0=V_0$ has dimension three, and the projective fields vanishing on $\Sigma$ are exactly its two-dimensional quotient by scalars.
+
+The map of $\Sigma$ to the plane now factors through $\mathrm{Spec}(R_0)$, whose embedding is given by the complete space of functions on this length-three scheme. In particular its image has length three, and $\Sigma$ has length at most six by \eqref{eq:fiblen}. Indeed over any local factor of $R_0$ the corresponding part of $A_0$ has at most two generators as a module, by applying Nakayama to the fiber at the closed point. Thus $g=7,9$ are excluded, leaving $g=5$.
+
+\clearpage
+\subsection*{Stationarity under changes of the curve}
+We give details because vanishing of fields for the two plane parameters alone would not suffice. Fix a reference parameter $s_0$ as in \cref{sec:quarticprod}, and use the corresponding $\phi$ and algebra $R_0$. The group $G$ of invertible matrices of $R_0$ modulo scalars is the group fixing the plane image scheme pointwise. It is open in $\PP R_0$. As $s$ varies, $T_s^{-1}d_s T_s$ has values in the space of fields of $R_0$ by the vanishing on $\Sigma$, which is fixed on this parameter plane. Hence $T_s$ belongs to $G$. Indeed the images of all points of the finite scheme under $T_s$, including their jets, have zero derivative in both parameters, and $T_{s_0}=1$. The $T_s$ fill a dense subset of $G$ by rank two.
+
+Allow $B$ to vary as well, with the plane quartic fixed. After shrinking and finite base change one can take the fixed divisors and their supports in families with constant multiplicities, and the algebras as a family of three-dimensional matrix spaces. For instance the unique section defining $\Sigma$ is given by its one-dimensional space of sections and the condition on a matrix is linear restriction on the finite divisor. Work at a general member of this family.
+
+Take a variation of $B$ at a general $p$, keeping $s$ fixed, with the same lift to the family for all $s$. Write $Z_s$ for the displacement of $\phi_s$ in that direction. By \eqref{eq:motionZ},
+\[
+                     T_s^{-1} Z_s=h_p H_p+H_{0,s}
+\]
+with the fields on the right in the reference space $R_0/\CC$. We can use the same $h_p$ for every $s$, since $\Sigma$ is fixed and any change of the simple-pole generator is affine. Moreover $H_p$ is identical for all $s$. Its value at $\phi(p)$ is prescribed by the principal part of the left side at $p$, which is the same for every $s$. Indeed subtracting $Z_{s_0}$ leaves only the regular displacement of a projectivity. Evaluation of the two-dimensional space of fields is injective there, since its determinant cubic misses the general point of $\Gamma$.
+
+\clearpage
+It follows that $T_s^{-1}\dot T_s$ belongs to $R_0$ modulo scalars, where the dot is the chosen variation of $B$. Its restriction to the curve determines the projective field, since a nonscalar matrix cannot have a nondegenerate integral curve of eigenlines. Thus $\dot T_s\in R_0$ for any local matrix lifts, since $R_0$ is an algebra. Choose three values of $s$ for which these lifts span $R_0$. The derivative of the matrix space $R_0$ itself in the Grassmannian is therefore zero in the chosen deformation direction.
+
+\subsection*{The possible local actions}
+For precision, the matrices act on point vectors by the dual of the regular representation of $R_0$ on its three-dimensional space of functions. This follows from the coordinate description by multiplication. A three-dimensional commutative complex algebra with identity is one of
+\[
+      \CC^3,\qquad
+      \CC[\epsilon]/(\epsilon^2)\times\CC,\qquad
+      \CC[\epsilon]/(\epsilon^3),\qquad
+      \CC[u,v]/(u,v)^2 .
+\]
+Indeed split into local factors and consider the square of the maximal ideal. In the last case the dual action has no open orbit. The two generators of the maximal ideal have images in a common one-dimensional subspace in the dual representation. This would make the determinant cubic identically zero. Thus only the first three cases remain.
+
+Locally in the family choose coordinates putting the algebra in one fixed normal form. This is legitimate after choosing the generic type, since each type is one conjugacy orbit and the orbit map admits local holomorphic sections. Choose the conjugating matrix as a function of the algebra alone, so its derivative is zero along the variations under consideration. This changes neither the asserted form of the infinitesimal motion nor the orders of its poles. The finite image scheme is now fixed. In these coordinates mark a point $z$ of the support of $\Sigma$ with multiplicity $l\ge1$. After a finite base change the marked point stays over one fixed point of the image scheme.
+
+For fixed local plane coordinates $(x,y)$ centered at that image, write $a_0,b_0$ for the orders of $x,y$ along the branch of $\phi$ at $z$. Both are finite for the affine linear coordinates used below. Take the general parameter so these orders are locally constant on the family, as we may simultaneously for its finitely many marks.
+
+\clearpage
+In a local parameter centered at the moving mark, the two displacement coordinates have orders at least $a_0,b_0$. Changing the trivialization of the varying curve only adds a vector tangent to the branch, which drops out of the determinant. Thus at $z$ a Schiffer displacement at a general $p$ satisfies
+\[
+                    \operatorname{ord}_z\det(\phi',Z)\ge a_0+b_0-1 .
+\]
+Since $Z=h_p H_p+H_0$ with $h_p$ of pole order $l$ at $z$, we obtain for \emph{every} field $H$ of $R_0$
+\begin{equation}\label{eq:fixedjet}
+                 \operatorname{ord}_z\det(\phi',H)
+                          \ge a_0+b_0-1+l .
+\end{equation}
+Indeed if the minimum of the orders for the pencil were lower, a general $H_p$ would attain that minimum since its direction moves. The leading term of $h_p H_p$ in the determinant could not cancel against the term from $H_0$.
+
+In the split case $\CC^3$ take an eigenpoint and the other two affine coordinates. There is a field $(0,y)$, contradicting \eqref{eq:fixedjet} since $x'y$ has order $a_0+b_0-1$. For the length-two and length-one factors take the point over the length-two factor. With $x$ the nilpotent coordinate and $y$ the coordinate from the simple factor, the field $(0,y)$ again occurs. There is a mark over this point since the algebra injects into $A_0$.
+
+For the length-three local algebra take the affine coordinates given by $\epsilon,\epsilon^2$. On $\Sigma$ they satisfy $y=x^2$, $x^3=0$, and at least one mark has $x^2\ne0$ in its local Artin ring, by injectivity. At that mark $2a_0<l$ and $b_0=2a_0$. Multiplication by $\epsilon$ gives the affine field
+\[
+                              H=(y-x^2,-xy) .
+\]
+Here $-x'xy$ has order $4a_0-1$, strictly smaller than the order of $y'(y-x^2)$ since $y-x^2$ vanishes to order at least $l$. This contradicts \eqref{eq:fixedjet}, which requires order at least $3a_0-1+l$. This is the final contradiction and proves \cref{th:quarticprod}.\hfill$\square$

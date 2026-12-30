@@ -1,0 +1,140 @@
+\topic{Varying a curve in moduli}\label{sec:deform}
+This section uses first-order variations of pointed curves. Here $B,D$ have genera $g,h\ge2$ and gonalities $a,b$. The generality of a pair refers to the product of the two moduli spaces.
+
+\begin{theorem}\label{th:variationproduct}
+If $B$ is very general and $D$ is any fixed hyperelliptic curve, then
+\[
+                       U(B\times D)=S(B\times D)=I(B\times D)=2a .
+\]
+If $B,D$ are independently very general with $g\ge h\ge3$, put
+\[
+                             N=2g-\lfloor g/h\rfloor+h-1 .
+\]
+Then
+\[
+  I(B\times D)\ge \min(ab,N),\qquad
+  U(B\times D)\ge \min(ab,N,2g+2).
+\]
+Consequently $U=S=I=ab$ for every such pair with $h=4$, and with $h=3$ except possibly for $g=3,5,7,9$.
+\end{theorem}
+The first assertion means that for each fixed $D$ a countable exceptional union is allowed for $B$. For instance the conclusion for independently very general pairs of genera $(g,2)$ follows also by spreading over both moduli spaces. The numerical assertions for $h=3,4$ follow by substituting $a=\lfloor(g+3)/2\rfloor$ and $b=3$. We will use the \href{https://arxiv.org/pdf/1001.2774\#page=1}{Brill--Noether theorem, Cools--Draisma--Payne--Robeva, p.~1} for these values and for the inequality
+\begin{equation}\label{eq:bn}
+                  h^0(L)\,h^0(K_B\otimes L^{-1})\le g
+\end{equation}
+on a general curve, by Riemann--Roch. The results address cases of \arx{2509.03783v1}{Chen--Martin, Conjecture 4.1, p.~18}.
+
+\subsection*{A tensor space from an inverse fiber}
+Suppose an integral correspondence as in \cref{th:two} has degree $k<ab$ over a rational plane with coordinates $s=(s_1,s_2)$. Over a general $s$ write its $k$ branches in $B\times D$ as $(x_i,y_i)$, with both coordinates viewed also as local functions of $s$. They have rank two branch by branch. Put $P=H^0(K_B)^*$ and $Q=H^0(K_D)^*$, and denote canonical evaluation vectors by $P(x),Q(y)$, in chosen local parameters.
+
+\clearpage
+Set
+\[
+              W=\Span\{P(x_i)\otimes Q(y_i):1\le i\le k\}
+                          \ \subseteq\ P\otimes Q .
+\]
+By trace of two-forms, using the nonzero Jacobians of the branches, $\dim W\le k-1$. The reduced $x$ and $y$ sets have sizes at least $a,b$ respectively by one-form trace, as in \cref{sec:prod}. Their multiplicities are uniform in each factor by integrality of the correspondence. In particular the number of points with a given $x$ is $<b$ and the number with a given $y$ is $<a$.
+
+\begin{lemma}\label{le:schiffer}
+Suppose the correspondence spreads as $B$ varies freely in moduli and $D$ is held fixed. Then at a general parameter:
+\begin{enumerate}
+\item The $P(x_i)$ span $P$. There are at least $g+1$ distinct $x_i$.
+\item There is a morphism $v:B\to\PP Q$ such that $P(p)\otimes v(p)\in W$ for every $p$. Membership here and below means membership for any vector representing the indicated projective point. If the $x_i$ are distinct, $v(x_i)=[Q(y_i)]$.
+\end{enumerate}
+\end{lemma}
+
+\step{Spreading and regularity} We explain precisely the variation being used. By countably many spaces of graphs, a correspondence of degree $k$ for a very general point gives a family over a base dominating the corresponding moduli space. If the other curve varies too, one can take tangent directions with that other curve fixed, by taking a slice through a general parameter. Use smooth families of embedded curves or a level structure on the moduli space. The Kodaira--Spencer map to $H^1(B,T_B)$ is surjective at a general parameter, by generic smoothness and versality of deformations of curves. Choose a linear right inverse. The argument applies also when the graphs are required to give rational maps. These quantifiers suffice for lower bounds on very general pairs. They make no assertion that every particular correspondence deforms.
+
+We will trace absolute forms restricted to a single general fiber of this family, including forms evaluated on a first-order thickening in one parameter direction. The following detail ensures this does not require extending such forms to all nearby fibers.
+
+\clearpage
+Over a smooth base $M$ resolve a projective compactification of the family of correspondences, with its maps to the relative product and to $M\times\PP^2$. We can work at a general parameter where the resolved family is smooth over $M$. Near the general points of all divisors of that parameter's plane, its map to the plane family is finite and locally on each branch of the form
+\[
+                     (t,u,z)\longmapsto(t,u^e,z)
+\]
+in analytic coordinates preserving the base variables $t$. Indeed the image of the nonfinite locus has codimension at least two. Remove also the images of singular loci of the reduced branch and ramification divisors and the loci where their generic finite maps or maps to $M$ are not smooth as appropriate. These discarded loci have codimension at least two on a general plane. The asserted form follows by extracting the root of a unit in the pulled-back branch equation and using the other parameters as coordinates.
+
+Thus the sum over branches of a regular absolute two-form along the central fiber, on one chosen base direction and the plane directions, is regular in codimension one on the plane. To see it in the display, take local regular extensions of its coefficients for this computation. Upon summing over roots, $u^j$ contributes only if $e\mid j$, and $u^j du$ only if $e\mid j+1$, always with nonnegative order in $u^e$. Restriction to the fiber depends only on the original form there. Extension across the remaining points follows from local freeness. The mixed component of this sum is a regular one-form on $\PP^2$, so is zero. This proves the trace rule we need.
+
+\subsection*{Proof of the variation lemma}
+For a moving $p$ on $B$, use a local coordinate $z$ and the deformation class $\xi_p$ given by the vector field
+\[
+                            \frac{1}{z-z(p)}\,\partial_z
+\]
+on a punctured disk. Take the chosen lift to a tangent vector of $M$. Trivialize the first-order deformation on the complement of $p$ using this description. Write $\dot x_i(p)$ for the displacement of $x_i$ in this trivialization at fixed plane parameter $s$, and $\dot y_i(p)$ for the displacement of $y_i$ on the fixed curve $D$.
+
+For clarity, in a small disk of possible $p$ around a point $x$ of the projected set, $\dot y_i(p)$ is holomorphic, and $\dot x_i(p)$ is holomorphic unless $x_i=x$.
+
+\clearpage
+For $x_i=x$ the latter displacement has a simple pole with common nonzero principal part, using the same coordinate for all such $i$. Indeed use a larger coordinate disk and its exterior with annular overlap, moving the pole in the smaller disk. The cocycle depends holomorphically on $p$ on the overlap. One can compare with the deformation pulled back from $M$ holomorphically in $p$. The cocycles have equal classes, and the splitting of their difference is unique since $H^0(T_B)=0$. More explicitly, on $B$ times the small parameter disk these differences define an extension class for the pullback of $T_B$. Its class vanishes by projection to the disk, since the fiber classes are zero and $H^0(T_B)=0$. Thus the branch coordinates in the disk trivialization are holomorphic in $p$, and changing to the exterior trivialization adds the indicated simple pole with a common sign. Elsewhere the same argument gives holomorphy. Replacing the coordinate used at $p$ rescales the deformation and the exterior displacements by a common unit, since the two principal parts differ after rescaling by a regular vector field on the disk.
+
+If $\omega\in H^0(K_B)$ vanishes at $p$, it lifts to an absolute one-form along the fiber for this deformation, with no base component in the exterior trivialization. Indeed the needed transition is contraction with the displayed vector field, which is regular on the disk since $\omega(p)=0$. Wedge with any $\eta\in H^0(K_D)$ and apply the mixed trace rule. For a tangent vector $a_0$ to the parameter plane let $x_i',y_i'$ be the derivatives in that direction. We get
+\[
+     \sum_i \omega(x_i)\eta(y_i)
+                   \big(\dot x_i(p)y_i'-x_i'\dot y_i(p)\big)=0
+                       \qquad(\omega(p)=0).
+\]
+Therefore the meromorphic tensor
+\begin{equation}\label{eq:schiffertensor}
+      \sum_i \big(\dot x_i(p)y_i'-x_i'\dot y_i(p)\big)P(x_i)\otimes Q(y_i)
+                   \ \in\ W\cap\big(\CC P(p)\otimes Q\big)
+\end{equation}
+has the indicated rank-one form wherever nonzero. Use a general $a_0$ so all $y_i'$ are nonzero. At $x$ the residue, up to a common nonzero scalar, is
+\[
+                       P(x)\otimes\sum_{i:x_i=x}y_i' Q(y_i).
+\]
+The second factor is nonzero, since these are fewer than $b$ distinct points on $D$, hence impose independent conditions on canonical forms.
+
+\clearpage
+In particular the tensor is nonzero generically. Its second factor defines a meromorphic map to $\PP Q$, extending to a morphism on the compact smooth curve. The residue calculation proves the interpolation assertion. The first factor gives $P(p)$ in the span of the $P(x_i)$ for general $p$, so that span is $P$. The evaluation vectors of the distinct projected points have a nontrivial relation by one-form trace, differentiating in a general direction so every $x_i'\ne0$. Thus at least $g+1$ distinct points occur. This proves \cref{le:schiffer}.\hfill$\square$
+
+\subsection*{Two independent sections}
+Let $V$ be the span of the second factor of the resulting graph, in vector notation. When the $x_i$ are distinct it is exactly the span of the $Q(y_i)$, by the interpolation assertion and \eqref{eq:schiffertensor}. Suppose $\dim V\ge2$. Put $L=v^*\cO(1)$. Project $V$ onto a two-dimensional quotient whose projective center avoids the image of $v$. Then the projected $W$ contains the span of the graph tensors. The dimension of this last span is exactly
+\begin{equation}\label{eq:rankpencil}
+                        2g-t,\qquad t=h^0(K_B\otimes L^{-1}).
+\end{equation}
+Indeed this is the rank of the multiplication of $H^0(K_B)$ with the two sections of $L$ defining that projection. The two sections generate $L$, so the kernel is $H^0(K_B\otimes L^{-1})$ by tensoring the pencil sequence with $K_B$. In particular $t\le g+1-a$, since removing $h^0(L)-2$ points leaves at least a pencil.
+
+For $D$ hyperelliptic, the $x_i$ are distinct because their multiplicity is $<b=2$. If $V$ has dimension one, then the $y_i$ lie in one hyperelliptic fiber. There must be two distinct values by trace. Each has fewer than $a$ points of $B$ above it. One-form trace on $B$ and two-form trace using the opposite canonical values at the two sheets give zero wedge of the common pencil differential with each row sum, as in \eqref{eq:rows} for one fiber. This is impossible by independence of the evaluations within a row and rank two of each branch. Thus \eqref{eq:rankpencil} gives
+\[
+                       k\ge 1+2g-t\ge g+a\ge 2a ,
+\]
+a contradiction. This proves the hyperelliptic assertion for $U$, and hence for $S,I$ too by the product upper bound.
+
+\clearpage
+\subsection*{Using the second curve}
+Now both curves are independently very general and $g\ge h\ge3$. If some $x_i$ coincide the uniform multiplicity gives $k\ge2(g+1)$ by \cref{le:schiffer}. For an ordinary map of degree $k<ab$ they cannot coincide. Otherwise for general fixed $x$ the rational map from $D$ to the normalization of its image in the plane has degree the common multiplicity $q$, with $1<q<b$. This normalization is not rational by gonality, and a very general curve admits no multiple covering of a positive-genus curve.
+
+For the last assertion use the dimension count for covers. For degree $q\ge2$ and target genus $r\ge2$, Riemann--Hurwitz bounds the number of branch points by $2h-2-q(2r-2)$. For fixed branch points the covering has finitely many choices by monodromy. Adding $3r-3$ parameters still gives less than $3h-3$. For $r=1$ the bound is $2h-2$ after using translations. The spaces of such maps give countably many constructible images. Also $B$ does not map nontrivially to $D$, using the same count and independence in moduli in case of degree one.
+
+Assume therefore that the $x_i$ are distinct. By \cref{le:schiffer} in both directions $V=Q$ and there is also a graph of projective tensors in $W$ projecting onto the canonical curve of $D$ in $\PP Q$. The curve $v(B)$ is nondegenerate and differs from that canonical curve by the preceding nonexistence. We will project $Q$ to dimension two with center the span of $h-2$ general canonical points of $D$, avoiding $v(B)$. Thus at least $h-2$ dimensions are lost in $W$, one for each of the independent tensors over these points.
+
+Here is the avoidance assertion. In projective dimension at least three let $A_1,A_2$ be two distinct integral nondegenerate curves. Projection from a general point of $A_1$ keeps the images distinct. Otherwise for general $p\in A_1$, $q\in A_2$, the line $pq$ meets $A_1$ at a further point $r$ distinct from $p$. The tangent exception at $p$ does not occur for general $q$. After a generically finite base change $r$ varies with both points, since fixing either and $r$ would constrain the other to a line.
+
+\clearpage
+Differentiating the collinearity separately in each parameter modulo the line shows that the tangents at $p,q$ are coplanar with this line. Indeed their directions modulo the line are each proportional to the same nonzero direction at $r$. Thus projection of $A_1$ from the tangent line at a fixed general $q$ has zero differential, so is constant. This would put $A_1$ in a plane. This contradiction proves the assertion. Successively project from general points of $A_1$, keeping nondegeneracy and avoiding $A_2$. In the resulting plane the last center is a general point on the first curve, off the second, giving the required projection.
+
+We conclude by \eqref{eq:rankpencil} and \eqref{eq:bn} that
+\[
+          k-1\ge \dim W\ge 2g-t+h-2,\qquad
+                         t\le\lfloor g/h\rfloor ,
+\]
+since $h^0(L)\ge h$. This proves the two lower bounds of \cref{th:variationproduct}.\hfill$\square$
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+$(g,h)$ & $ab$ & $N$ & $2g+2$\\
+\midrule
+$(3,3)$ & 9 & 7 & 8\\
+$(4,3)$ & 9 & 9 & 10\\
+$(5,3)$ & 12 & 11 & 12\\
+$(7,3)$ & 15 & 14 & 16\\
+$(9,3)$ & 18 & 17 & 20\\
+$(5,4)$ & 12 & 12 & 12\\
+$(6,6)$ & 16 & 16 & 14\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular $I=16$ for two independently very general genus-six curves. For $h=3,4$ the assertion about all larger genera can also be checked by increasing $g$ by $2h$, under which $N$ increases by $4h-2$ while $ab$ increases by $3h$.
+
+\smallnote{The deformation argument uses rationality of the parameter plane through vanishing of the mixed trace. No similar vanishing for a base of positive irregularity is assumed. All lower bounds for $U$ concern integral correspondences dominating the product.}

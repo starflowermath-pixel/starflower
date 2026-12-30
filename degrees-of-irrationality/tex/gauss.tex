@@ -1,0 +1,43 @@
+\topic{A test on symmetric powers}\label{sec:gauss}
+\begin{theorem}\label{th:smallSym}
+For a smooth projective curve $B$ of genus $g$ and $2\le n<g$ one has
+\[
+                    U(\sym^n B)\ge n+2 .
+\]
+In particular for hyperelliptic $B$ of genus at least three, $U=S=I=4$ on $\sym^2 B$.
+\end{theorem}
+
+For the last assertion the upper bound is the symmetric square of the degree-two pencil. The value of $I$ alone here is due to Bastianelli, as recalled in \arx{2612.00298v1}{Izadi--Martin--Zhang, p.~2}. The proof below also excludes degree-$n+1$ correspondences.
+
+Write $X=\sym^n B$. The differential of the Abel map at $x_1+\cdots+x_n$ with distinct general points has image the span of the $n$ canonical evaluation vectors in $H^0(K_B)^*$. Indeed pullback of a form from the Jacobian is the sum over the slots. These vectors are independent at general points by nondegeneracy of the canonical image. Thus the proof of \cref{th:minimal} applies using these forms. In a correspondence of degree $k=n+1$ over $\PP^n$, all the divisors over a general parameter must span the same canonical $(n-1)$-plane. They are distinct, since passing to the image in $\PP^n\times X$ could otherwise reduce $k$, contradicting the first bound in \cref{th:minimal}.
+
+\step{Hyperelliptic case} A span of $n$ distinct points of the rational normal curve contains no other points of the curve since $n+1\le g$. Each divisor therefore consists of choices of sheets at the same $n$ distinct hyperelliptic values. Order the values locally. At any one slot two divisors choose the same sheet, as $n+1\ge3$. Their local Abel differentials then differ only in the other $n-1$ slots, so the difference has rank at most $n-1$. This contradicts the difference rank in \cref{sec:alb}.
+
+\step{Nonhyperelliptic case} When $n\le g-2$, a general span of $n$ canonical points contains just those points of the curve. Indeed a general hyperplane section is in linear general position in the hyperplane. Take $n$ of its points. They realize a general tuple on the curve since the parameter space has dimension $g-1$ and the hyperplanes through an independent tuple have dimension $g-1-n$. No further point in the section can be in their span. Thus there is no room for a second divisor with the same span.
+
+For completeness, the monodromy of a general canonical hyperplane section is doubly transitive by irreducibility of the incidence of hyperplanes through two ordered distinct points. It contains a transposition by simple tangency, so is the full symmetric group. The points span the hyperplane since two canonical sections with the same divisor are proportional. By monodromy every subset of $g-1$ points spans it.
+ 
+\clearpage
+For the assertion about tangency, the incidence of a point and a tangent hyperplane is a projective bundle over the curve, generically finite over its image. At a general point the contact is exactly two by the ordinary vanishing sequence of the canonical series in characteristic zero. At a general smooth point of the dual hypersurface, differentiating the incidence says that its tangent space is the hyperplane of variations vanishing at the contact point. This determines that point uniquely. Around a simple tangency the two colliding roots exchange. This proves the monodromy assertion.
+
+\subsection*{The limiting case of a theta divisor}
+Suppose $n=g-1$. The common span is now a general hyperplane $H$ with $2n$ points on the curve. Label them by $1,\ldots,2n$. A configuration of $k=n+1$ divisors is a collection of $n$-element subsets $S_1,\ldots,S_k$ of these labels. The parameter plane $\PP^n$ dominates the dual space generically finitely, since it dominates the space of cycles and a finite cover dominates $X$, whose span map is generically finite. We may differentiate locally with respect to $H$.
+
+Write $V_0=H^0(K_B)^*$, and write $F\subset V_0$ for the vector hyperplane corresponding to $H$. In affine coordinates around $H$ identify tangent vectors with $\ell\in F^*$ by normalizing an equation for $H$. The derivative of the Abel image of point $a$ has the form
+\[
+               R_a(\ell)=\lambda_a\ell(v_a)v_a,\qquad
+               0\ne v_a\in F,\quad \lambda_a\ne0 .
+\]
+Here $[v_a]$ is its canonical point. Indeed varying the equation by $\ell$ moves a transverse root by a nonzero multiple of $\ell(v_a)$, and the Abel differential at that root has image $\CC v_a$.
+
+Now $A_i=\sum_{a\in S_i}R_a$ are the isomorphisms of \cref{sec:alb}. The sum over all $2n$ points is zero since hyperplane sections have fixed Abel class. So the complementary subset represents $-A_i$. Both subsets give bases of $F$, since the corresponding sums have rank $n$. In a basis given by either subset the matrix of that sum is diagonal. Consequently
+\[
+             (A_i^{-1}v_a)(v_a)=
+             \begin{cases}
+                1/\lambda_a & a\in S_i,\\
+               -1/\lambda_a & a\notin S_i .
+             \end{cases}
+\]
+For fixed $a$ the left side is evaluation of a linear function on the distinct $A_i^{-1}$, which lie on an affine line. Such a function taking at most two values at $n+1\ge3$ distinct points must be constant there. Thus every label has constant membership, contrary to distinctness of the divisors. This proves \cref{th:smallSym}.\hfill$\square$
+
+\step{Endpoints} For $n=1$ the answer is the gonality of $B$, possibly two. For $n=g\ge1$ the Abel map is birational to the Jacobian, so the common tangent space imposes no restriction. For $n>g\ge1$ Riemann--Roch and a Poincar\'e bundle give a projective bundle over an open in the Jacobian. Thus $C=1$ and $T,U,S$ are those of the Jacobian by the product rules.

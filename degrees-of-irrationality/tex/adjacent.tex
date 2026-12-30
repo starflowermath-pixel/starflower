@@ -1,0 +1,181 @@
+\topic{The degree with finitely many lines}\label{sec:adjacent}
+\begin{theorem}\label{th:adjacent}
+Let $X_d\subset\PP^{n+1}$ be very general, with $d=2n-1$.
+\[
+     U(X_d)=d-2\quad(n\ge4),\qquad S(X_d)=I(X_d)=d-1\quad(n\ge5).
+\]
+For $n\ge5$ all minimal correspondences come from lines on $X_d$ via their tangent hyperplanes, up to base change on the parameter side.
+
+For $d\ge2n$ and $n\ge4$, and for $n=3$, $d\ge7$, all degree-$(d-1)$ correspondences arise by base change from projection at a fixed point of $X_d$. In particular every minimal map to $\PP^n$ is a projection up to birational target change.
+\end{theorem}
+
+A correspondence here is integral over a dense open, of the indicated degree over $\PP^n$, with dominant projection to $X_d$. The statement about base change concerns its cycles at the generic point. For $d\ge 2n+2$ the projection description for maps is in \arx{1511.01359v2}{BDE, Theorem C}. We include the details of the extensions.
+
+\subsection*{The lines and the upper bound}
+At $d=2n-1$ a general hypersurface has a nonempty finite collection of lines. Indeed the incidence has the dimension of equation space. At a specified line choose the $n$ normal derivatives to be
+\[
+                 s^{2(n-1-i)}t^{2i},\qquad 0\le i<n.
+\]
+Multiplication by the two linear coordinates gives a basis of the binary forms of degree $2n-1$. This proves dominance by the differential and then generic finiteness. Conics contained in $X$, even double lines, are excluded by $4n-1>3n+2$ for $n\ge4$ since all plane conics impose $2d+1$ conditions.
+
+Fix such a line $L$. Consider
+\[
+             W_L=\{(z,x)\in L\times X:x\in T_zX\}.
+\]
+For a smooth hypersurface the Gauss morphism is finite by ampleness. Hence the hyperplane section at each $z$ has finite singular locus and is integral, since its dimension is at least two. Thus $W_L$ is integral, by the pure dimension of this divisor and the generically reduced fibers. Projection to $X$ has degree $d-1$ by the binary polar equation. Indeed at general $x$ it is a nonzero binary form of that degree since $X$ spans.
+
+\clearpage
+Projection from $z$ on each tangent section has degree $d-2$ onto the space of tangent directions. A general hypersurface has no point with identically zero second fundamental form, by the $\binom{n+1}2>n$ independent second-jet conditions after fixing a nonzero first jet. The direction spaces form a rational projective bundle over $L$. This gives $U\le d-2$.
+
+We will use the following property of $X$. A rational map from $\PP^n$ to $X$ has image of dimension at most one. For $n\ge5$ all rational curves are lines by \arx{2602.13083v1}{Bastianelli--Pacienza, Theorem C, p.~3}, applied in ambient dimension $n+1$ with $a=0$, $c=1$, so the assertion follows from finiteness. For $n=4$ it follows by the argument of \cref{pr:marked}. We spell out the specialization of that argument to one equation of degree seven on $\PP^5$.
+
+Here $t=7-6=1$. Lines sweep dimension one. If a family of nonlinear rational curves sweeps dimension at least two over general equations, the universal one-mark locus has codimension $k\le2$. The generation argument forces $s\ge2$ and hence $s=k=2$. The rank-one maps $m_P$ single out a line through the mark and $j=0$. The bracket argument applies verbatim to the one summand. In the flag count replace $D$ by seven and the number of equations by one. The restrictions at a fixed flag have dimension at most $t+2-s=1$. If nonzero, they are seventh powers by the shear calculation. The canonical class on that incidence is $5H_1+(28-7-5)P$, generated, and the graph has codimension zero. The same obstruction to rational curves applies. Zero restriction would already put the marks on the finite set of lines. This proves the property, as a higher dimensional rational image would be swept by rational curves.
+
+\subsection*{One more point in the small-set bound}
+For $p\ge2$ let a transitive Cayley--Bacharach set in degree $p$ have $k=2p+3$ points. Transitivity here means monodromy of a general configuration, so it preserves all generic incidence relations. We claim that it is collinear, lies on a smooth conic, or spans a plane with $p=2,3$. Four or more collinear points in a noncollinear set leave at most $2p-1$ points with the property in degree $p-1$, hence at least $p+1$ points on another line. These are the only two lines with triples. A marked intersection is distinguished, and otherwise the counts differ, both impossible.
+
+\clearpage
+Three collinear points leave $2p$ points on a conic for $p\ge3$, and four in a plane for $p=2$. At $p\ge4$ removing the conic leaves at most three points with the property in degree $p-2$, hence none. Here one may use a general quadric through the conic. A reducible conic is impossible by the same two-line argument, or by the maximum of three points per line.
+
+For $p=2,3$ suppose the plane of the remaining $2p$ points misses some of the original triple. It must miss at least $p+1$ points by the lower bound in degree $p-1$. This forces $p=2$ and all three points outside. No mixed triple is collinear, since the outside points are on a line with just those three marks and a line through two inside points stays inside. Transitivity forces a partition into triples, impossible for seven points.
+
+If there are no collinear triples and the span has dimension at least three, fix $x$ and cover the others by two triples with independent directions from $x$, then $p-2$ pairs. Indeed after the first triple the directions still span at least three dimensions. Otherwise a plane through $x$ leaves at most three points with the property in degree $p-1$, impossible even at $p=2$ since three such points would be collinear. This covering by $p$ hyperplanes missing $x$ is a contradiction. Finally in the plane with $p\ge4$ and no collinear triple, remove a conic through five. A nonempty remainder lies on a second conic by the bound $2p-2$ in degree $p-2$. Removing the second leaves at most $5\le 2p-3$ points, necessarily collinear or empty, hence empty. This proves the claim.
+
+\subsection*{Excluding planar sets off conics}
+Continue with $p=2,3$ and $k=2p+3$, in a correspondence of the theorem. Let the points span a plane $\Pi$ and lie on no conic. Write $V=T_y\PP^n$. Recall the maps $B_i$ on $M(x_i)$ from \cref{sec:conics}. Let $R\subset\CC^k$ be the space of values of linear forms, and use the nondegenerate pairing with diagonal coefficients $c_i$ given by top trace, in fixed trivializations.
+
+\clearpage
+For $p=3$ each component of the values $B_i(\sigma(x_i))$ for $\sigma\in H^0(M(1))$ is orthogonal to all quadrics. Thus it belongs to $R$, since quadrics have evaluation rank six and $k=9$. For $p=2$ each component belongs to $R^\perp$, where $R$ is isotropic by top trace and $R^\perp/R$ is a nondegenerate line. Fix a representative $h$ spanning this quotient. Modulo linear values the lifts of $\sigma$ thus have the form $h\otimes w(\sigma)$ with $w(\sigma)\in V$, since the equation components are linear. Contract two sections $\sigma,\tau$ into the volume form. As $p=2$ no further twist is required. Trace, projected onto $\bigwedge^2 V$, gives
+\[
+     0=\sum_i c_i\, B_i^V(\sigma(x_i))\wedge B_i^V(\tau(x_i))
+       =\langle h,h\rangle w(\sigma)\wedge w(\tau).
+\]
+In particular all $w(\sigma)$ belong to a fixed subspace $V_0\subset V$ of dimension at most one. Use $V_0=0$ for $p=3$.
+
+Modulo $V_0$ the inverse lifts interpolate on $\Pi$. Indeed the quadratic relations in the proof of \eqref{eq:interpolate} vanish there since no conic contains the marks. The interpolated map on $M|_\Pi$ to the constant space $(S\oplus V)/V_0$ extends to a constant linear map on $S$ by dualizing the evaluation sequence and using $H^1(\Pi,\cO(-d))=0$.
+
+Write $U_0$ for the three-space of $\Pi$ and $A=\CC^{n+2}/U_0$. Compose with plane motion to obtain a linear map
+\[
+    T:S\to\Hom(U_0,A)
+\]
+after lifting from the quotient by the motion of $V_0$, spanned by a map $D:U_0\to A$ (possibly zero). The composite has first equation coordinate $G$ before taking plane motion, since the extension of the first component is uniquely the identity. Consequently
+\[
+       \dim\big(\operatorname{im}T+\CC D\big)\ge 3(n-1)-n=2n-3.
+\]
+Indeed the full differential to the Grassmannian is onto by the group action, and the $y$ variations contribute at most $n$. Moreover $T(G)x_i\in \CC D x_i$ whenever $G(x_i)=0$, because a plane motion fixing $x_i$ evaluates to zero there.
+
+\clearpage
+The space $S$ is spanned by forms vanishing at all but at most one mark, since $d\ge k-1$ in the cases here. For each such $G$ the quadratic vector
+\[
+                      T(G)x\wedge D x
+\]
+vanishes throughout $\Pi$. Indeed it vanishes on all but at most one mark, hence on all by the property in degree two, and no conic contains them. The property in degree $p$ implies it in smaller degrees by multiplication. If $\rk D\ge2$ this makes every $T(G)$ a multiple of $D$. If $\rk D\le1$, the remaining marks still span $\Pi$, since no conic contains even those marks. Thus $T(G)$ takes values in $\operatorname{im}D$. Both possibilities give dimension at most three, contradicting $2n-3$ since $n\ge4$ in these planar cases.
+
+\subsection*{Interpolation with an extra mark}
+We need a line or smooth conic $Q$ of degree $\delta=1,2$ supporting
+\[
+               k=\delta p+2+a,\qquad a=0,1 .
+\]
+For lines take $k\ge3+a$, and for conics $k\ge6+a$. We use only cases where $Q$ is determined, equivariant and not contained in $X$. When $\delta=2$, $a=1$ take $p\ge2$.
+
+Reuse $\mathcal T,I,J,\mathcal N$ from \cref{sec:conics} for the corresponding parameter space of curves. In binary coordinates on $Q$ write
+\[
+       q=\dim S/I=\dim H^0(\mathcal N(-1))
+              =\begin{cases} n&(\delta=1),\\ 2n+2&(\delta=2).\end{cases}
+\]
+The proof of this equality uses the dimension of the parameter space, dominance of the marks and finite intersection as in that section. Choose nonzero weights $w_i$ annihilating values of $V_{k-2}$. Then $c_i=w_i\lambda(x_i)$ for some $\lambda\in V_a$ nonzero at all marks. Indeed the space of relations on $V_{\delta p}$ has dimension $a+1$ and these weights give that many. Take $\lambda=1$ when $a=0$.
+
+By first contraction $\lambda(x_i)B_i(\sigma(x_i))$ interpolate by $V_{\delta+a}$. Their weighted pairing with $V_{\delta(p-1)}$ vanishes, and evaluation of that latter space has rank $\delta(p-1)+1$. The same evaluation-kernel argument works because $2\delta+a<k$. It gives
+\[
+     \widetilde B:M|_Q\to(S\oplus T_y\PP^n)\otimes\cO(a),\qquad
+                     \widetilde B_{x_i}=\lambda(x_i)B_i .
+\]
+
+\clearpage
+The first component is $\lambda$ times inclusion. Compose with $Q$ motion to get $\tilde s$. Its normal evaluation at the argument is zero identically since the entries have degree at most $\max\deg\mathcal N+1+a<k$, using the largest summand degree. Thus with $V'=H^0(\mathcal N(-1))$ we get
+\[
+ \tilde s_x(G)=l_x A_x(G),\qquad J(\tilde s_x(G))=\lambda(x)[G],\qquad
+               A:M|_Q\to V'\otimes\cO(a-1).
+\]
+Here $l_x$ depends linearly on the homogeneous coordinates of $x$ as in \cref{sec:sixx}.
+
+If $a=1$ write $z$ for the zero of $\lambda$. For a smooth conic the rank of $\widetilde B_z$ is at most one. Indeed second contraction with $\sigma,\tau\in H^0(M(1))$, multiplying by arbitrary forms of degree $p-2$, shows that
+\[
+   \lambda(x_i) B_i(\sigma(x_i))\wedge B_i(\tau(x_i))
+\]
+interpolates by $V_{2\delta+1}$. Multiplying this interpolant by $\lambda$ gives $\widetilde B(\sigma)\wedge\widetilde B(\tau)$, since they agree at $k>2\delta+2$ points. At $z$ these wedges vanish, proving the claim by generation. For a line we will bound the rank of $A_z$ directly when needed.
+
+For $a=1$ put $D=\operatorname{im} A_z\subset V'$ and $L=J(V_1D)$. Since $J(l_z D)=0$, we have $f=\dim L\le e=\dim D$. For $a=0$ put $D=L=0$. On the constant summand of $M|_Q$, consisting of equations through $Q$, $A$ is zero if $a=0$ and constant with values in $D$ otherwise. Hence there is a quotient
+\[
+                \phi: V_{\delta d}\twoheadrightarrow (S/I)/L.
+\]
+On the moving summand $V_{\delta d-1}\otimes\cO(-1)$, modulo $D$, the map $A$ is $\lambda$ times a constant map $A':V_{\delta d-1}\to V'/D$, by vanishing at $z$ when $a=1$. Consequently
+\[
+                \overline J(l A'(P))=\phi(lP).
+\]
+For general $l$ the right side spans as $\ker\phi\ne0$. Thus $q-e\ge q-f$, proving $e=f$ and surjectivity of $A'$.
+
+\clearpage
+We have $V_1\ker A'\subseteq\ker\phi$, with dimensions of $\ker A'$ and $\ker\phi$ differing by one. By the binary growth argument,
+\[
+              \ker\phi=H V_{\delta d-q+e},\qquad \deg H=q-e .
+\]
+Again the stabilizer puts $F|_Q$ and its infinitesimal changes in this kernel, bounding the number of distinct roots by $\delta d-q+e=k-a+e$. In particular, when $e\le a$ there can only be the $k$ marks and transitivity forces $k\mid\delta d$.
+
+\subsection*{The conic conclusions for at least six marks}
+For $d=2n-1$ and $n\ge5$, we must treat $k\le d-2=2p+3$. At $d=2n$ and $d=2n+1$ it suffices to test $k=d-1$, respectively $2p+3$ and $2p+2$. At yet higher degrees the points are already collinear. For smooth conics, the divisibility just proved excludes all these possibilities at $k=2p+2,2p+3$ except
+\[
+                         n=5,\quad d=9,\quad k=6 .
+\]
+Indeed $k=d-1,d-2,d-3$ would respectively divide $2,4,6$. The exceptional restriction is a cube, with six triple roots.
+
+Here the cube-locus proof of \cref{sec:sixx} works on $\operatorname{Gr}(3,7)$, now with $Z=\PP(E_3)$ and target $\PP(E_9)$. The incidence has dimension $N+5$, and
+\[
+      K=61L+27\zeta-7\alpha+K_{\widetilde Z/Z},\qquad 3\alpha=D
+\]
+over the conic-free open. Indeed the conic bundle contributes $-11L-6\zeta$, $E_3$ subtracts $9L+3\zeta$, and $E_9$ adds $81L+36\zeta$. The same derivative at $G=lm$, now $m$ quadratic nonzero modulo $l$, gives discrepancy at least $3b-1$ for base order $b$. This suffices for $b\ge2$ since $3(3b-1)\ge7b$. For $b=1$ the smooth reduced base locus has codimension seven, three from the double line and four from requiring $G$ divisible by $l$ modulo $l^2$. The differential wedge thus gives discrepancy at least six. Consequently $3K$ has sections on the relevant components since $61L+27\zeta=7L+27(\zeta+2L)$. This again rules out the required unirational component.
+
+\clearpage
+For two lines at $k=2p+2$ use the vertex argument in \cref{sec:conics}. No component can be contained in $X$, since each has marks dominating $X$ and at most finitely many lines lie on $X$. There are at least three marks on each line. The argument up to $\rk A_i=n$ applies without change. The vertex is in $X$, so the $y$ variations have vertex motion in a space of dimension at most one by the rational-image property just proved or by absence of rational curves. Therefore for $P(o)=0$, the vector $l_x(o) A_1(P)$ lies in the projection to the normal space of that same subspace of vertex motions. This gives $\rk A_1\le2<n$, a contradiction.
+
+\subsection*{The collinear analysis at $d=2n-1$}
+Here $n\ge4$. We assume $k\le d-2$ and analyze the residual intersection of degree $r=d-k\ge2$. The lower bound is $k\ge n-1$. At $k=n-1$ use the interpolation calculation with $a=0$, now on a line. It would require $n-1\mid 2n-1$, impossible. Thus $r\le n-1$.
+
+In the notation of \cref{sec:residual}, a moving component with $j<n$ satisfies $l\ge j$. Indeed $l=1$ forces $j=1$ by the rational-image property, while for $l\ge2$ the proof of \eqref{eq:strictres} gives this bound. For $j=n$ we have $l\ge n-1$, and equality is impossible. It would itself give an integral degree-$(n-1)$ correspondence on the same lines, already excluded. Fixed points consume $n$ in the ramification budget, ruling out other components, and multiplicity at a fixed point of at least two is impossible.
+
+Summing $l(n-j)$ over distinct reduced residual components gives at most $n$. It excludes $2\le j\le n-2$ for $n\ge5$. For $n=4$, $j=2$ forces $l=2$, consuming the entire budget and leaving only $r=2$. This already gives $k=d-2$ in a dimension where we need only the numerical lower bound. For $j=1$ only $l=1$ is possible, with no other component. Thus the entire residual cycle is $r$ times a varying point of a rational curve. Order at least three is impossible, since at each point the second form cuts a proper quadric among the $\PP^{n-1}$ of tangent directions. This would give a line family of dimension at most $n-1$. Hence $r=2$, and for $n\ge5$ this point lies on one of the fixed lines of $X$.
+
+\clearpage
+It remains to exclude $j=n-1$, $l=r=n-1$, so $k=n$. Apply the line calculation with $a=1$. The point $z$ cut out by the extra linear factor $\lambda$ is rational on the generic line over the parameter field. Indeed the trace relation is intrinsic and the linear factor is uniquely recovered projectively by pairing against the one-dimensional space of relations on degree $k-2$ values. This construction works over the parameter field by using a rational binary coordinate and a local trivialization of the differential forms. Thus $z$ is distinct from all residual points, which form a transitive orbit of size $n-1$.
+
+At $z$ the line motions $l_z D$ arise at fixed equation since the equation component of $\widetilde B_z$ is zero. They have dimension $e$ and fix $z$ to first order as a point of the line. Therefore the evaluation of the universal line has corank at least $e$ there. Indeed each such parameter tangent lifts to a tangent on the universal line with zero point motion, using the freedom to move along the ruling. The determinant vanishes to order at least $e$ at $z$ on that ruling. The $n-1$ residual points each already use at least one in the degree-$n$ ramification divisor. Thus $e\le1$, and the line calculation gives $n\mid 2n-1$, a contradiction. This proof of the rank bound also works when $p=1$.
+
+For $d\ge2n$ in the projection assertion, we have already reduced to collinear points. The unique residual point for $k=d-1$ is a rational map into a hypersurface without rational curves, hence constant. The directions give a generically finite rational map from the parameter space to the space of lines through that point. For the inverse graph of a map from $X$ the direction map is birational by comparing degrees with projection.
+
+\subsection*{The remaining four-point case for $n=4$}
+Take $d=7$, $p=1$, $k=4$ and a noncollinear correspondence. We adapt \cref{sec:sixx}, recording the changes so as to address also the lines contained in the hypersurface. The four points are a frame in a plane. The space of frames has dimension $9+8=17$. Thus $I_\Gamma$ has codimension thirteen and the differences of lifts on septics through the frame have rank nine. The first and second contractions on the plane give the same distinguished conic, now with $D$ acting on octics. The rank-nine assertion excludes the common image line just as before.
+
+\clearpage
+For a smooth conic the bracket argument still uses an image of dimension two on the conic, since $15-13=2$. The varying multipliers are plane quintics, giving eleven independent restrictions. Thus the tangent $W$ to allowed restrictions belongs to $V_{14}$ and has dimension $15-(14-4)=5$. The four-point interpolation argument uses $H\otimes HR$ spanning $V_1\otimes V_{13}$ with $R\in V_{12}$. Now $\mathcal N=\cO(4)\oplus\cO(2)^3$, so $\dim\mathcal L=12$, and the maps from $V_{13}$ have rank at least $14-b$. The obstruction has rank at most $b-2$ in $V_{15}/V_1W$. Changing the quintic varies $g$ in $V_{10}$, improving the same dimension bounds. Thus $b=4$ and the fixed factor of $W$ has degree ten. There are just the four marked roots, impossible since $4\nmid14$.
+
+For a reducible conic the line orbit argument applies to binary septics. The two marks on each line dominate $X$ so neither line is contained. The restriction locus has dimension $8-4=4$. Each designated root still dominates $X$, using the four normal derivatives. No multiplicity is at least four since it would distinguish a unique root and give a degree at most two correspondence. Use the same blowup of the parametrizations of a binary form. Write $\rho=7\xi-\sum m_iD_i$ and $B$ for the divisor of the restriction of $F$ as a section of the selected line, of class $-\rho$. Unlike for the sextic this divisor cannot be discarded. The incidence canonical class is
+\[
+                       20L-4\xi+\sum D_i-B ,
+\]
+using $-6L-2L+28L=20L$. Now $\lambda=f(A)/F|_{\ell}$ has divisor $\sum m_iD_i-B$. Use
+\[
+                   \frac{(\det A)^{12}}{\lambda^4}
+\]
+times the canonical exceptional section, the inverse divisor section for $B$, and a section of $8L$. This yields regular canonical forms, since $13-4m_i\ge1$ at the exceptional divisors and $4-1=3$ along $B$. Here divisors may be computed on the total smooth incidence before restricting to general fibers. The character on $f$ has fourth power one, by the same diagonal calculation and since an antidiagonal element squares to $-1$. Thus the invariant trace contradiction still applies. Together with the collinear analysis this gives $U=5$ for this fourfold.
+
+\clearpage
+\subsection*{Why stabilization does not give degree $d-2$}
+Let $n\ge5$ and $d=2n-1$. For a correspondence at the lower bound the residual $2z$ determines the point $z$ on one of the finitely many lines $L$ on $X$. The marked line through it is tangent to $X$ there. The resulting map into the tangent direction bundle over $L$ is generically finite since the lines vary in dimension $n$. Its degree-$(d-2)$ cycles are the residual intersections defining $W_L$.
+
+Now suppose $X\times\PP^m\rat\PP^{n+m}$ has degree $d-2$. Consider its inverse graph projected to $\PP^{n+m}\times X$. Restrict the parameter space to a general linear $\PP^n$. Some component dominates $X$. Indeed for general $x$ the image of $\{x\}\times\PP^m$ has dimension $m$, by generic finiteness. It meets the slice away from every exceptional subset, by taking first the dense open of good pairs and applying the dimension theorem to general linear sections. This gives dominance on the sliced graph. Take the intersection over the finite \'etale open of the original graph, so each component dominates the slice as well.
+
+The bound $U=d-2$ forces all sheets to give distinct points on $X$ and belong to a single correspondence on that slice. By the classification, general cycles of the original map must also be collinear with residual $2z$. Indeed the incidence of general slices with points on them dominates the full parameter space. The uniquely reconstructed $z$ belongs to a fixed line $L$, since only finitely many are possible. Thus over $\PP^{n+m}$ we can choose $z$ rationally from the cycle.
+
+Composing with the original map gives a rational point of the generic fiber of $W_L\to X$ over $\CC(X)(t_1,\ldots,t_m)$. This is impossible. The generic fiber is the spectrum of a field of degree $d-1>1$, whereas $\CC(X)$ is algebraically closed in its purely transcendental extension. Hence $S>d-2$ and projection gives $S=I=d-1$. This proves \cref{th:adjacent}.\hfill$\square$
+
+\stated{\textbf{Examples.} A very general degree-nine hypersurface in $\PP^6$ has $U=7$, $S=I=8$. A very general degree-ten hypersurface in the same space has $U=S=I=9$ and all minimal maps arise from projection.}

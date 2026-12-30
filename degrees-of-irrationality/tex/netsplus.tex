@@ -1,0 +1,82 @@
+\topic{A stronger bound from a plane net}\label{sec:netsplus}
+Keep the notation of \cref{sec:joint} for two independently very general curves, $g\ge h\ge3$. Use $k=T(B\times D)$ or the degree of a plane correspondence and assume $k<ab$. The same tensor space $W$ has dimension at most $k-1$. If the first coordinates repeat with multiplicity $q$, the proof of \cref{co:deformplus} gives
+\begin{equation}\label{eq:rep}
+                k\ge q(g-1)+h+1,\qquad q\mid k.
+\end{equation}
+
+\begin{proposition}\label{pr:netplus}
+If $h\ge5$ and all first coordinates are distinct, put $t_0=\lfloor g/h\rfloor$. Then
+\[
+  k\ge N+\min\left\{\left\lfloor\frac{h-2}{2}\right\rfloor,\ h-4,\
+             g-1+t_0-\lfloor g/2\rfloor-\lfloor g/3\rfloor\right\}.
+\]
+Consequently $T=U=S=I=ab$ for the following additional pairs:
+\[
+     h=5,\quad g=6,8,\qquad
+     h=6,\quad g=7,9,11,12,14,16,18,20,22 .
+\]
+\end{proposition}
+For instance when $h=6$ and $g$ is odd in this list, multiplicity two in \eqref{eq:rep} gives $k\ge2g+5$ and even, hence $k\ge 2g+6=ab$. The other checks follow directly from the displayed formulas.
+
+\subsection*{The rank calculation}
+Use the projection argument of \cref{sec:deform} but stop at a three-dimensional quotient of $Q$, losing at least $h-3$ dimensions. The resulting free net $V\subset H^0(B,L)$ defines a map $\phi:B\to\PP^2$. Write
+\[
+ \ell=h^0(L)\ge h,\quad t=h^1(L),\quad e=\deg L,\qquad
+ E=\ker(V\otimes\cO_B\to L)^*,\quad s=h^0(E).
+\]
+Here $E$ is generated of rank two with determinant $L$, and $H^0(E^*)=0$ by the independence of the sections. Tensoring the defining sequence by $K_B$ and using Serre duality shows that the cokernel of multiplication $V\otimes H^0(K_B)\to H^0(K_B L)$ has dimension $s-3$.
+
+\clearpage
+Thus the projected graph span has dimension
+\[
+                 g-1+e-(s-3)=2g+1+\ell-t-s .
+\]
+As a result
+\begin{equation}\label{eq:nettally}
+                  k\ge 2g+h-1-t+\ell-s .
+\end{equation}
+
+Suppose first no two independent sections of $E$ wedge to zero. Then the center of the exterior product map
+\[
+             \PP\big(\textstyle\bigwedge^2 H^0(E)\big)\rat\PP H^0(L)
+\]
+misses the Grassmannian of two-dimensional subspaces. Since this Grassmannian has dimension $2(s-2)$, we get $\ell\ge2s-3$. Thus $\ell-s\ge\lfloor(h-2)/2\rfloor$.
+
+Otherwise two independent sections give a saturated subline bundle $A$ with at least two sections. The quotient $A'$ is generated and has at least two sections too, since $E$ has no trivial quotient. If $s\le4$ use $\ell-s\ge h-4$. If $s\ge5$, one of the two line bundles has at least three sections. Riemann--Roch and \eqref{eq:bn} give
+\[
+ \begin{aligned}
+    \ell-s&\ge g-1+t-h^1(A)-h^1(A')\\
+           &\ge g-1+t-\lfloor g/2\rfloor-\lfloor g/3\rfloor .
+ \end{aligned}
+\]
+Using \eqref{eq:nettally} and $t\le t_0$ proves the proposition.\hfill$\square$
+
+\subsection*{A consequence for genus three}
+Take now $h=3$ and $g=5,7,9$. If $k<3a$ then \eqref{eq:rep} excludes repeated first coordinates and the previous bounds force
+\[
+\begin{array}{c|c|c|c|c|c}
+g & k & \dim W & t & \ell & e\\ \hline
+5 &11&10&1&3&6\\
+7 &14&13&2&3&7\\
+9 &17&16&3&3&8
+\end{array}
+\]
+Indeed equality is necessary in the projection to a pencil, giving $t=\lfloor g/3\rfloor$. For $g=7,9$ the bound $t\ell\le g$ suffices.
+
+\clearpage
+For $g=5$ we have $e=\ell+3\le8$ by Riemann--Roch and $t=1$. Equation \eqref{eq:nettally} forces $s\ge\ell$. If $\ell\ge4$, the exterior product bound is impossible. In the subline bundle case both factors have degree at least four by gonality. Then $e=8$, $\ell=5$, and each line factor has only two sections by \eqref{eq:bn}. This contradicts $s\ge5$. Thus $\ell=3$ also here.
+
+In all three cases $v=\phi$ is given by the complete net $|L|$, and multiplication satisfies
+\begin{equation}\label{eq:netmult}
+                  H^0(K_B)H^0(L)=H^0(K_B L).
+\end{equation}
+In fact $W$ is exactly the span of the graph tensors, since they belong to $W$ and include all the generators. Hence the rank of multiplication is $\dim W=k-1=g-1+e$, the dimension of the target. The map $\phi$ is birational onto its plane image $\Gamma$. A multiple cover of a positive-genus normalization is impossible for a very general $B$. A map to a rational normalization would have degree at least $a$ and the plane curve has degree at least two, while $e<2a$. In particular
+\begin{equation}\label{eq:fiblen}
+    \text{the inverse image on $B$ of a point of $\PP^2$ has length at most }
+                           e-a=2 .
+\end{equation}
+Indeed lines through the point cut a pencil after subtracting that inverse image.
+
+\step{Uniqueness of the graph} For general $p$, $W\cap(\CC P(p)\otimes Q)$ has dimension one. For a nonzero $\omega\in H^0(K_B L^{-1})$, the dual of multiplication by $\omega$ sends $P(p)$ to a nonzero multiple of $\phi(p)$ in $Q$. Applying that dual in the first factor sends $W$ into the symmetric square of $Q$ by the graph description. Thus the second vector in a tensor with first vector $P(p)$ is necessarily proportional to $\phi(p)$.
+
+Consequently the morphisms $\phi$ vary algebraically with our parameters on a dense open, being uniquely determined by linear equations generically on $B$. The rational family so obtained can be taken as a family of morphisms there. For example extend the morphism over the generic parameter, using properness of the smooth projective source curve, and spread it out, shrinking the parameter space. In particular one may differentiate these morphisms.

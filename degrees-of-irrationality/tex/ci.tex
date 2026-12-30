@@ -1,0 +1,177 @@
+\topic{Complete intersections with one large degree}\label{sec:ci}
+Let $n\ge2$, $s\ge1$, $m_i\ge2$ and $d\ge2n$. In $\PP^{n+s+1}$ take a very general complete intersection
+\[
+                X=Y\cap X_d,\qquad Y=Y_{m_1}\cap\cdots\cap Y_{m_s}.
+\]
+Use the numbers
+\[
+ H_j=\binom{j+1}2,\quad e=\sum_i(m_i-1),\quad M=\sum_i H_{m_i},
+ \; w=\sum_i\left(\binom{m_i+2}2-3\right)=M+e-s,\; L=2n-w .
+\]
+
+\begin{theorem}\label{th:ci}
+If $L\ge2$, put $h=\max\{j:H_j\le L\}$. Then
+\[
+ C(X)=d-h
+\]
+except for $n=4$ with $(m_i)=(2)$ or $(2,2)$, when $C(X)=d-h-1$. Independently of $L$, one has $U(X)\ge d$. If all $m_i=2$ and $2(n+1)\ge s(s+2)$, then $U(X)=S(X)=I(X)=d$.
+\end{theorem}
+
+\stated{\textbf{A divisor of degree $d$ on a smooth quadric.} Here $s=1$ and $L=2n-3$. In dimension two $C=d-1$. In dimension three $C=d-2$, and in dimension four $C=d-3$. For $n\ge5$,
+\[
+ C=d-\left\lfloor\frac{\sqrt{16n-23}-1}{2}\right\rfloor .
+\]
+In all these cases $U=S=I=d$. The equality for $I$ is \arx{1803.02957v1}{Stapleton--Ullery, Theorem A, p.~1}. The threefold value of $C$ also appears in \href{https://www.math.stonybrook.edu/alumni/2017-David-Stapleton.pdf}{Stapleton's thesis, Example 3.10, p.~24}.}
+
+\subsection{Collinearity}
+Adjunction gives $K_X=\cO_X(d+e-n-2)$. Thus $C\ge d+e-n$ by canonical separation. Here is the relevant trace argument, also for a correspondence over $\PP^n$ dominant over $X$. For a covering family use a general slice of the parameter base of dimension $n-1$ retaining dominant evaluation. The trace of top forms to the base times $\PP^1$ vanishes. In either setting the general $k$ points of a fiber have a relation among canonical evaluations with all coefficients nonzero, given by the branch Jacobians. Use distinct points, as holds for an integral correspondence or for curves mapping birationally to their images.
+
+Write $p=d+e-n-2$. The relation implies $k\ge p+2$, using products of hyperplanes. If $k\le d-1\le 2p+1$, the points are collinear. Indeed to isolate any one point $x$, pair the others on different lines through $x$. If no line through $x$ contains more than $p$ other points, they can be grouped into at most $p$ such pairs or singletons, each group lying in a hyperplane missing $x$. To see the grouping, pad the list to $2p$ with dummy singleton classes, sort by line, and pair opposite positions. Thus every $x$ lies on a line with at least $p+2$ points, and two such lines are impossible. The common line is in $Y$ since $k\ge n+e>\max_i m_i$. It is not in $X$, which has no lines by the incidence count $2n-e-d-1<0$.
+
+\clearpage
+\subsection{The lower bound on covering gonality}
+Assume $C=c<d$ and put $r=d-c$. Then $c\ge n+e$ and $1\le r\le n-e$. We specify the changes to the line-section argument of \cref{sec:lines}. Use the Grassmannian of lines in $\PP^{n+s+1}$, and impose that all $s$ earlier equations vanish on the line, in addition to recording the two factors of the last equation. Vary all equations independently. In this calculation write $P$ for the Pl\"ucker class. The earlier equations impose $e+2s$ conditions with determinant $MP$. The dimension of the incidence over the equation space is $2n-e$ and
+\[
+                 K_R=(cr+M-n-s-2)P-c\alpha-r\beta.
+\]
+The vertical space $D$ in the exact sequence gains the kernels for the earlier equations, still generated after twisting by $P$. The swept locus has codimension $k\le n-e$. All arguments for taking closures, gluing local forms and using the stabilizer apply to this simultaneous parameter space.
+
+The right side of \eqref{eq:budget} is unchanged. Replace its left side by $cr+M-n-s-2$. For $p_0=n-e$, the two parts of its right side are bounded by
+\[
+ c(p_0-c+r)-\tbinom{p_0}2,\qquad
+ p_0+cr-H_r-\tbinom{r-b}2-\tbinom{a+1}2-ra .
+\]
+The first suffices since $c(c-p_0)\ge2e(n+e)\ge n+s+2-M$. The second suffices if $H_r\ge L+2$. Consequently
+\begin{equation}\label{eq:ci-bound}
+                          H_r\le L+1 ,
+\end{equation}
+with equality forcing a pure residual power by the same stabilizer argument.
+
+Suppose $L\ge2$ and $H_r=L+1$. In particular $r\ge2$. The tuple defining the directions of lines through $p\in X$ contained in $Y$ and of contact at least $r$ with $X_d$ consists, in $\PP^{n+s}$, of the Taylor coefficients of degrees
+\[
+          (1,\ldots,m_1),\ldots,(1,\ldots,m_s),\ (1,\ldots,r-1).
+\]
+The expected dimension $f$ and canonical exponent $t$ are
+\[
+     f=n+1-e-r,\qquad t=M+H_{r-1}-n-s-1=f-1,\qquad
+     2f=\sum_i\binom{m_i}2+\binom{r-1}2 .
+\]
+The last equality follows from $H_r=L+1$. Thus $f\ge1$. If $f=1$, the only possibilities are two quadrics and $r=2$, or one quadric and $r=3$, both with $n=4$. These are exactly the exceptions in the theorem.
+
+\clearpage
+\subsection*{Excluding equality when $f\ge2$}
+First, $p$ is constant along a general pencil because $X$ contains no rational curve. For example apply \arx{2602.13083v1}{Bastianelli--Pacienza, Theorem A, p.~2} with ambient dimension $n+s+1$, codimension $s+1$, subvariety dimension one and twist zero. Indeed $n=f+e+r-1\ge s+3$, and $d+\sum m_i\ge2n+s$. Thus the directions at these centers sweep out a family of marked rational curves as in \cref{sec:lines}.
+
+For clarity, the one-mark estimate of \cref{pr:marked} applies with the displayed list of degrees. Here are all the numerical and equivariance changes. For a list of $c'$ degrees $d_i'$ in $\PP^\nu$, write
+\[
+ \sigma=\sum d_i',\quad Z_0=\sum H_{d_i'},\quad
+ f=\nu-c',\quad t=\sigma-\nu-1,\quad u=\max d_i'\ge2.
+\]
+The codimension from lines is $t+2$ because the restrictions have dimension $\sigma+c'$. Use the kernel of evaluation in the indicated degree for each row of the tuple and multipliers of degree $d_i'-1$. The multiplier argument and normal-derivative calculation apply row by row, with the bundle of linear forms vanishing at the point as the source of each multiplier map. No distinctness of degrees is needed.
+
+If $s'$ general multipliers are needed to span the quotient, the restriction-image dimension over a flag is bounded by $\sigma-\nu+1-s'=t+2-s'$ as before. Independent scalings and additions between any rows of weakly increasing degree force a possible nonzero restriction to lie in a unique row of maximal degree, and then to be a pure power of degree $u$. The canonical coefficients for $J$ are now $u-2$ and $Z_0-u-\nu$. The former is nonnegative and the latter is at least $t-1$ since $Z_0-\sigma\ge\binom u2\ge u-2$. For $W'$ the coefficient $Z_0-\nu-1$ suffices as well. This proves the same nonlinear estimate.
+
+With the center fixed, all listed Taylor coefficients are independent. Letting it vary adds $n+s+1$ parameters and imposing membership in $X$ costs $s+1$. Thus, as for hypersurfaces, the direction locus must have codimension at most $f$ to yield a covering family. But $t=f-1$ and $f\ge2$, so both lower bounds exceed $f$. This excludes equality. Together with \eqref{eq:ci-bound} this proves $r\le h$ outside the two exceptions and $r\le h+1$ in them.
+
+\subsection{Constructing the plane sections}
+We claim that for general equations and a general $q\in X$ there is a plane $\Pi$ through $q$ in $Y$ with a point $p\ne q$ at which $X_d|_\Pi$ has multiplicity at least $h$. The cases below use $L\ge2$. Fix $q$ in the ambient space and vary equations through $q$. By transitivity it suffices to show dominance for this fixed $q$.
+
+If $h\ge2$, then $e+h\le n$. Indeed
+\[
+ 2(n-e-h)\ge \sum_i\binom{m_i}{2}+H_h-2h\ge0.
+\]
+Here the sum is at least one and $H_h-2h\ge-1$ for $h\ge2$. If $h=1$, then $n-e\ge2$ since $2(n-e)\ge 2+\sum_i\binom{m_i}2$. In this latter case we first seek just a plane in $Y$ through $q$.
+
+\clearpage
+\step{A surjective differential} Fix $\Pi,p$ as above and start at equations satisfying the required linear restrictions. Use plane coordinates $[x:y:z]$ with $p=[1:0:0]$, $q=[0:1:0]$. For $h\ge2$ take the order-$h$ leading part of the last equation at $p$ to be $y^h+z^h$ on the affine chart $x=1$. This is possible since $d>h$. Let $J_p$ denote the jet space $\cO_{\Pi,p}/\mathfrak m_p^h$ in that chart. Moving $p$ accounts for the two independent vectors spanning $U=\langle y^{h-1},z^{h-1}\rangle$ in $J_p$. The remaining target of the differential is
+\[
+             T=\bigoplus_i H^0(\Pi,\cI_q(m_i))\ \oplus\ (J_p/U).
+\]
+When $h=1$ omit the last summand and all jet conditions. Put $l=n+s-1$, the number of independent normal coordinates of the plane. Its infinitesimal motions through $q$ are $l$ copies of $\langle x,z\rangle$. The differential sends these to
+\[
+           \sum_{\lambda=1}^l L_\lambda P_\lambda,\qquad
+           L_\lambda\in\langle x,z\rangle,\quad
+           P_\lambda\in
+           \bigoplus_i H^0(\Pi,\cO(m_i-1))\ \oplus\ J_p .
+\]
+Again the last summand is omitted for $h=1$. The $P_\lambda$ are the independently prescribable first normal derivatives of the equations. For the last equation its degree-$(d-1)$ derivatives realize all jets since $d\ge h$. We have $\dim T\le 2l$ by $H_h\le L$ for $h\ge2$, and by $L\ge2$ for $h=1$.
+
+For a nonzero functional $\xi$ on $T$, each $P_\lambda$ must satisfy one or two independent conditions for $\xi$ to kill both $xP_\lambda$ and $zP_\lambda$. The rank cannot vanish since the products span $T$. Rank two imposes $2l$ conditions, greater than $\dim\PP(T^*)$. For rank one, $\xi$ annihilates all multiples of a fixed nonzero $L'\in\langle x,z\rangle$.
+
+For each earlier equation the cokernel of multiplication by $L'$ has dimension $m_i$. The jet cokernel vanishes unless $L'$ is proportional to $z$. In that case it has dimension $h-1$ after quotient by $U$. Thus the rank-one projective locus has dimension at most $\sum m_i=e+s<l$ for $L'$ varying away from $z$, and at most $e+s+h-2<l$ at $z$ for $h\ge2$. For $h=1$ the first bound applies everywhere. Hence a general list $P_\lambda$ avoids all nonzero annihilators. This proves surjectivity and therefore dominance by the implicit function theorem and constructibility.
+
+A general restricted equation is nonzero, and the conditions allow us to keep this open condition. Projecting the plane section from $p$ gives total degree at most $d-h$ on its components. For $h=1$ choose a point of the section different from $q$. Since $X$ has no lines, the component through $q$ maps nontrivially. This proves the required upper bound.
+
+\clearpage
+\subsection{The two exceptional fourfolds}
+For type $(2,d)$ put $r=3$ and for type $(2,2,d)$ put $r=2$. In both cases the directions with residual order $r$ at a center form an intersection of two quadrics in $\PP^3$ after the linear conditions. We construct a center for a general marked point $q$ such that this curve is integral with a node, and the direction to $q$ belongs to it. Its normalization is then rational.
+
+Use affine coordinates $u=(a,b,x,y,z)$ and extra normal coordinates $v_1$ or $v_1,v_2$ in the ambient projective space. The center starts at the origin. Take $q$ at infinity in direction $A=(1,0,0,0,0)$ with normal coordinates zero. Write $B=(0,1,0,0,0)$ and
+\[
+                 Q_1=ab+x^2+y^2+z^2,\qquad Q_2=ax+x^2+2y^2 .
+\]
+Use homogeneous equations obtained by homogenizing the following affine expressions to their indicated degrees. The chosen data are only for a differential test. Smoothness of the global complete intersection is required on the resulting general member.
+
+On $z=0$ the intersection $Q_1=Q_2=0$ is smooth at $[A]$ and has an ordinary node at $[B]$. On $a\ne0$ eliminate $b$ to obtain the smooth affine conic $x+x^2+2y^2=0$ with $a=1$. At $a=0$ only $[B]$ remains, and eliminating $a$ with $b=1$ gives leading quadratic $x^2+2y^2$. This proves the assertions about the curve. For a nearby intersection the condition of retaining a node near $[B]$ is one equation. After eliminating the linear conditions and the first quadric, solve the two critical-point equations by the nonsingular Hessian, then set the critical value to zero. Its differential is the variation of the second quadric evaluated at $B$, since its gradient in the free direction variables vanishes there.
+
+\step{One quadric} Take $v_1=Q_1(u)$ and let the last equation have Taylor terms through order three
+\[
+                         F=z+Q_2(u)+a^3+b^2y .
+\]
+At the starting center, lines in the quadric are parameterized by their $u$-directions satisfying $Q_1=0$, with zero normal direction. Contact at least three imposes $z=Q_2=0$. The line toward $q$ is included. For a moving center on the quadric the condition that its line toward $q$ stay in the quadric has differential $db$. On the remaining center coordinates, the conditions $F=0$, $\partial_A F=0$, $\partial_A^2 F=0$ have differentials $dz,dx,6\,da$, respectively. The variation of the second direction quadric at $B$ is $dy$ from the term $b^2y$. In this calculation the quadric is a graph, the normal direction is $dQ_1(u)$ applied to the direction vector, and $F$ is independent of the normal coordinates. The five conditions are independent.
+
+\clearpage
+\step{Two quadrics} This time take
+\[
+                  v_1=Q_1(u),\qquad v_2=Q_2(u)+b v_1,
+                  \qquad F=z+ay+a^3 .
+\]
+At the initial center the two equations for directions in $Y$ are again $Q_1=Q_2=0$, and the first-order contact condition is $z=0$. Keeping the line toward $q$ in both quadrics gives differentials $db,dx$. The conditions $F=\partial_A F=0$ give $dz,dy$. On the moving tangent space the second quadric in a direction $w$ is
+\[
+                Q_2(w)+b(w)\,dQ_1(u)(w).
+\]
+Its variation at $w=B$ is $da$. Thus the five conditions are again independent.
+
+In each case these calculations on $Y$ are legitimate near the chosen data since the normal linear equations defining $Y$ have invertible Jacobian in the $v$-coordinates. The differential calculation shows dominance over the equations through $q$. More explicitly, solve the two critical-point equations and the five center equations analytically near this solution for every sufficiently close tuple of equations through $q$. These are algebraic incidence conditions with open restrictions, so the image contains a Zariski open set. Integrality and the smoothness at $[A]$ persist on an open set, and the complete intersection curve has arithmetic genus one. Varying $q$ by projective transformations gives the claim for a general point on a general complete intersection.
+
+On the family of lines over the normalization of this nodal curve, pull back $X_d$ and remove $r$ times the center section. The remaining effective divisor has degree $d-r$ over the rational base, with no vertical line since $X$ contains none. It contains the marked point over $[A]$, different from the center. A component through this point maps to a curve through $q$ in $X$, because two distinct lines through the center meet only there. Away from the center and the finitely many exceptional directions of the normalization the map on this component is birational onto its image. Its gonality is at most $d-r$. This gives both exceptional upper bounds.
+
+\subsection*{The surface on a quadric}
+For $n=2$ and $Y$ a smooth quadric threefold the lower bound $C\ge d-1$ follows from adjunction. For general $q\in X$, take $p\ne q$ on $X\cap T_qY$. Then the line $pq$ lies on $Y$, by the polar identity. The lines in $Y$ through $p$ are parameterized by a smooth conic. Apply the same residual construction with $r=1$ over this conic. It gives $C\le d-1$.
+
+For a threefold on a quadric the plane construction gives $C\le d-2$, matching adjunction. In particular no high-contact analysis is needed for either of these low-dimensional cases.
+
+\clearpage
+\subsection{Lower bounds for correspondences}
+We prove $U(X)\ge d$ for the full range of \cref{th:ci}, without a condition on $L$. We use the ramification argument in \arx{1511.01359v2}{BDE, pp.~17--19}, \arx{1803.02957v1}{Stapleton--Ullery, pp.~8--9} and \arx{1803.07704v2}{Yang, \S3}. We give the details since the map to the ambient variety need only be generically finite.
+
+\step{Subvarieties} For every integral $Z\subset X$ of dimension $j\ge1$,
+\begin{equation}\label{eq:subci}
+                          C(Z)\ge d+e-2n+j .
+\end{equation}
+Here is the spread argument. Work over the open set of smooth tuples in the affine equation space of dimension $N$. If a violation occurs on a very general $X$, parameterize the subvariety together with a covering family and its pencils, using countably many families of graphs. A component must dominate the equation space. Slice to get a generically finite dominant parameter space, shrink to make it \'etale, and resolve the total family of subvarieties. By generic smoothness and shrinking we have a smooth projective family of models of dimension $j$ over that base, generically immersed into the universal complete intersection $\cX$.
+
+On each fiber $T_{\cX}(1)$ is generated. The vertical tangent for the projection to projective space is a sum of the kernels of evaluation of the equations at a point, generated after twist one as in \cref{sec:directions}. Infinitesimal linear transformations of the ambient space span the remaining directions. Hence
+\[
+ \Omega_{\cX}^{N+j}\big|_X\simeq
+ \left(\bigwedge^{n-j}T_{\cX}\otimes K_{\cX}\right)\big|_X
+\]
+is generated after twisting by $\cO_X(2n+2-d-e-j)$, since $K_{\cX}|_X=K_X$. Restriction to the spread and then to a general fiber gives a nonzero section of $K_{\widetilde Z}(-(d+e-2n+j-2)H)$, with $H$ the pulled-back hyperplane class. The twist subtracted is nonnegative. Thus $K_{\widetilde Z}$ separates $d+e-2n+j-1$ distinct points off a proper closed set. The covering trace argument proves \eqref{eq:subci}.
+
+\step{A family of lines} A putative correspondence over $\PP^n$ of degree $c<d$ yields collinear fibers as above. Resolve the rational map from the parameter plane $\PP^n$ to the space of lines. On the resulting smooth rational $n$-fold $B$, take the $\PP^1$-bundle $\pi:W\to B$ of those lines with evaluation $\mu:W\to Y$. Its image contains $X$ and is not contained in $X$, so it is all of $Y$. Thus $\mu$ is generically finite. In $\mu^*X$ remove the $c$ marked points over the generic point of $B$. There is an effective residual divisor of degree $d-c\ge1$ there.
+
+\clearpage
+Choose an integral residual component $E$ dominant over $B$, of degree $l\le d-c\le n-e$. Write $Z=\mu(E)$, $j=\dim Z$. The case $j=0$ would give a fixed point of $Y$ on all the lines. Their union would lie in its tangent space, impossible for the smooth nondegenerate $Y$ of positive codimension. For $j>0$ a general $j$-plane in the original parameter space gives a component dominating $Z$ of degree at most $l$ over the plane. Indeed the preimage in $E$ of a general point of $Z$ has an $(n-j)$-dimensional image in the parameter space, after shrinking to where $E$ is finite over an open in that space. A general complementary plane meets the closure of the image and avoids its boundary of strictly smaller dimension. This proves $C(Z)\le l$ by taking inverse images of general lines through variable points of the plane.
+
+By \eqref{eq:subci}, $l\ge e+j$, excluding $j=n$. The relative canonical divisor $K_{W/Y}$ has degree $n-e$ on a ruling line since $K_Y=\cO_Y(-n-2+e)$. Its multiplicity along $E$ is at least $n-j$. Indeed $n+1-j$ local parameters vanishing on $Z$ pull back to functions divisible by an equation for $E$, and their wedged differentials retain at least $n-j$ factors of that equation. Thus
+\[
+                     n-e\ge l(n-j)\ge(e+j)(n-j).
+\]
+The last expression exceeds $n-e$ at both endpoints $j=1,n-1$ and is concave between them. This contradiction proves $U\ge d$.
+
+\subsection{When the earlier equations are quadrics}
+For $m_i=2$ and $2(n+1)\ge s(s+2)$ a general $Y$ contains a linear $\PP^s$. Here is a direct incidence proof. Fix a candidate $\PP(E)$ with $\dim E=s+1$. At a tuple containing it the normal derivatives are $n+1$ freely chosen tuples of $s$ linear forms on $E$. The infinitesimal variations of the restrictions arising by moving the plane are the sums of these tuples multiplied by arbitrary linear forms, with target $(\sym^2 E^*)^s$.
+
+A possible nonzero annihilator is a tuple of symmetric matrices $E^*\to E$ whose images together span a space of dimension $l$. It imposes $l$ conditions on each of the $n+1$ tuples. The projective family of such annihilators has dimension at most $l(s+1-l)+sH_l-1$, strictly below $l(n+1)$. Indeed $(s+1-l)+s(l+1)/2$ is maximal at $l=s+1$ for $s\ge2$, and for $s=1$ it is at most two. The differential is therefore surjective for a general tuple. This proves dominance of the plane incidence.
+
+Project from that $\PP^s$ onto $\PP^n$. On a general $\PP^{s+1}$ through the center the quadrics have a common linear factor defining the center, leaving $s$ independent linear equations. Their residual line is not in the center. These are open conditions evident by prescribing the normal derivatives at a fixed plane and a fixed extension. A general last equation cuts this line in $d$ points away from the center. We obtain $I\le d$, which finishes \cref{th:ci}.\hfill$\square$

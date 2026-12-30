@@ -1,0 +1,13 @@
+\topic{Removing the extra degree threshold}\label{sec:pluckerplus}
+\begin{corollary}\label{co:pluckerplus}
+For any smooth hypersurface $X\subset\PP^{n+1}$ of dimension $n\ge3$ and degree $d\ge2n+1$ one has $I(X)\ge d-n+2$.
+\end{corollary}
+Here is a short improvement to the proof in \cref{sec:plucker}. The hypotheses for $n=3,4$ have not changed, so suppose $n\ge5$.
+
+\step{Outside center} In the proof leading to the outside linear center, the estimate $m_Z/k\ge1-(n-1)/d>1/2$ suffices. Every secant of $Z$ lies in the common zero locus, which has dimension at most $n-1=\dim Z$. Hence the irreducible secant variety is $Z$ and $Z$ is linear.
+
+\step{Inside center} For the codimension-three alternative the same estimate \eqref{eq:smallspan} works. The hypersurface $X$ contains no linear space of dimension $n-2$ since the three normal derivatives would have a common zero. Thus in both alternatives we reach the pencil through $\Pi$ of dimension $n-1$.
+
+\step{An integral section} Every codimension-two subvariety of $X$ has degree divisible by $d$ by integral weak Lefschetz in degree four. Thus $D=X\cap\Pi$ is integral and reduced by degree. In the second alternative $S=D$, which contributes at most $v/d$ in the first inequality of \eqref{eq:square} by \eqref{eq:cipler}. To check the dominance over $S$ times the pencil used there, write the two equations of $\Pi$ as $tA,tB$ along the exceptional divisor with uniformizer $t$. If $B/A$ were constant over a geometric generic point of $S$, $A\,dB-B\,dA$ would vanish modulo base differentials on the divisor, contradicting the leading wedge equality $r=v+1$.
+
+Work over the function field of the pencil. Each other center $Z\sim aH$ gives an integral moving section $C$ over this field, the generic fiber of its strict transform. On the normal generic $\Sigma$ we have $Z|_\Sigma=C+lD$, whence $C\sim(a-l)H$. Thus $C$ is itself a complete intersection of degrees $d,a-l$ over this field. The argument of \eqref{eq:cipler} uses only the prime ideal over the ground field, so the entire group contributes at most $w_Z/d$. The total is at most $(n-1)/d<1$, impossible. This proves the corollary.\hfill$\square$

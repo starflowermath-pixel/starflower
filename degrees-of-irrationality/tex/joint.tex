@@ -1,0 +1,38 @@
+\topic{Connecting and common curves for two factors}\label{sec:joint}
+Write $J(B,D)$ for the least gonality of a smooth curve admitting nonconstant maps to both $B,D$, the joint covering gonality of two curves in \href{https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.Martin.MOA.pdf}{Lazarsfeld--Martin, Definition 1.10}. One always has
+$J(B,D)\le T(B\times D)\le ab$.
+The curve giving $J$ need not move for fixed $B,D$.
+
+\begin{theorem}\label{th:joint}
+For independently very general $B,D$ of genera $g\ge h\ge3$ set $N=2g-\lfloor g/h\rfloor+h-1$ as before. Then
+\[
+         T(B\times D)\ge\min(ab,N),\qquad J(B,D)\ge\min(ab,N-1).
+\]
+In particular all the equalities $U=ab$ in \cref{th:variationproduct,co:deformplus} for $g\ge h\ge3$ hold also for $T$.
+
+For a very general $B$ of genus $g\ge2$ and any fixed hyperelliptic $D$ of genus $h\ge2$ we have
+\[
+        T(B\times D)=2a,\qquad J(B,D)\ge\min(2a,g+a-1).
+\]
+Thus $J(B,D)=2a$ if $g\ge4$. For $g=2$ or $3$ this same conclusion holds if $h\ge3$.
+\end{theorem}
+
+\subsection*{Which traces survive}
+Replace the plane in \cref{le:schiffer} by a projective line, the target of a pencil on a common curve. By the norm argument we can assume our common curve maps birationally to its image in $B\times D$. For $T$ use the connecting family with a chosen pencil. For $J$ choose simply a curve and pencil spreading over a dominant family in the indicated moduli spaces. All choices can again be made using countably many graph spaces. Both projections are nonconstant, so at a general parameter of the pencil each branch has nonzero derivatives $x_i',y_i'$ along the line. The two-form trace on a base direction and the line is zero, exactly as before since the line has no one-forms. In the proof of \eqref{eq:schiffertensor} the Schiffer displacement is a base direction. The lemma thus applies unchanged for $k<ab$.
+
+\clearpage
+For $T$ we have $\dim W\le k-1$. Indeed use one additional direction moving the curve while keeping $B,D$ fixed. The evaluation is dominant onto the product, so a general such direction together with the line direction gives rank two on all the branches simultaneously. Apply \eqref{eq:trace}. For $J$ we only have $\dim W\le k$, since that extra direction may be absent. This is the reason for the loss of one in the bound. The two rank arguments in \cref{sec:deform,sec:deformplus} now prove the assertions for independent general moduli with $h\ge3$.
+
+\subsection*{A fixed hyperelliptic factor}
+In this case we vary $B$ only and $k<2a$ again gives distinct $x_i$. If $v$ is nonconstant the pencil bound \eqref{eq:rankpencil} gives $\dim W\ge g+a-1$. Thus there cannot be such a connecting family and the indicated lower bound for $J$ follows as well.
+
+It is important to handle a constant $v$ separately since the full one-form trace on the parameter space is no longer available. Constancy would put every $y_i$ in a single hyperelliptic fiber depending on the pencil parameter. There must be two distinct values, each with the same number $q=k/2<a$ of partners. Marking one of them gives an integral double cover $H$ of the pencil line by irreducibility of the original curve. It dominates $D$, hence is hyperelliptic. On $H$ the $q$ associated points of $B$ give an effective divisor of degree $q$. These divisors move since the original curve dominates $B$. As $q<a$, their Abel images move too. For $g\ge3$ this is impossible by \href{https://www.boa.unimib.it/retrieve/e39773b1-75ea-35a3-e053-3a05fe0aac26/remarks\%20on\%20the\%20nef\%20cone\%20on\%20symmetric\%20products\%20of\%20curves.pdf\#page=5}{Bastianelli, Remarks on the nef cone on symmetric products of curves, Proposition 2.3, p.~5}, excluding hyperelliptic curves in the Jacobian of a very general curve. The normalization of a nonconstant image here has gonality at most two and cannot be rational. For $g=2$ the only even possibility below four is two, excluded by the $g+1$ distinct first coordinates of \cref{le:schiffer}.
+
+\clearpage
+For completeness, when $h\ge3$ the two small-genus conclusions for $J$ follow by a slight refinement. If $g=2$ or $3$, the only possible value just below $2a$ left by the preceding argument is $k=3$ or $5$, respectively. These are prime, so the $y_i$ too are all distinct by uniform multiplicity and nonconstancy of their reduced divisor. For $k=5$ there are at least three distinct hyperelliptic values. For $k=3$ all three are distinct as well. Indeed the map from the integral incidence to the line times the hyperelliptic base has uniform multiplicity and no fiber over a general pair can have more than two points, because the $y_i$ are distinct.
+
+Thus the canonical evaluation vectors $Q(y_i)$ span a space of dimension at least three by the Veronese model. We have $h^0(L)\ge3$. In genus two this gives $t=0$, hence $\dim W\ge4$ by \eqref{eq:rankpencil}, impossible. In genus three the same argument gives $\dim W\ge6$ unless $t>0$. Then $L=K_B$ and the system defining $v$ is the full canonical system. The graph tensors span the symmetric square, of dimension six, since the plane quartic lies on no conic. This also contradicts $k=5$.\hfill$\square$
+
+\stated{\textbf{Examples.} For genera $(g,2)$ with $g\ge4$ and independently very general curves, every common curve has gonality at least $2\lfloor(g+3)/2\rfloor$, attained by a fiber product of pencils. For $(3,2)$ we obtain $5\le J\le6$, and for $(2,2)$ we obtain $3\le J\le4$. In both of these latter examples $T$ is the larger number.}
+
+\smallnote{For comparison, \href{https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.Martin.MOA.pdf}{Lazarsfeld--Martin, Theorem 4.3, pp.~27--28 of the published article} treat two very general hyperelliptic curves, with the answer four whenever the larger genus is at least three. Their setting allows the higher genus factor to be hyperelliptic. The full moduli of curves is what gives the Schiffer directions used above.}
